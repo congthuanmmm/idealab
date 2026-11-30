@@ -1,0 +1,68 @@
+import fs from "node:fs";
+import path from "node:path";
+import { ideaSchema, PRODUCTS_PER_IDEA, type Idea, type Product } from "./schema";
+
+const DIR = path.join(process.cwd(), "content", "ideas");
+
+export function parseIdeas(raw: unknown[]): Idea[] {
+  const ideas = raw.map((r, i) => {
+    const res = ideaSchema.safeParse(r);
+    if (!res.success) throw new Error(`Idea #${i} invalid: ${res.error.message}`);
+    return res.data;
+  });
+  const ideaSlugs = new Set<string>();
+  const productSlugs = new Set<string>();
+  for (const idea of ideas) {
+    if (ideaSlugs.has(idea.slug)) throw new Error(`Duplicate idea slug ${idea.slug}`);
+    ideaSlugs.add(idea.slug);
+    if (idea.status === "published" && idea.products.length !== PRODUCTS_PER_IDEA)
+      throw new Error(`${idea.slug} must have ${PRODUCTS_PER_IDEA} products`);
+    for (const p of idea.products) {
+      if (productSlugs.has(p.slug)) throw new Error(`Duplicate product slug ${p.slug}`);
+      productSlugs.add(p.slug);
+    }
+  }
+  return ideas;
+}
+
+let cache: Idea[] | null = null;
+
+function load(): Idea[] {
+  if (cache) return cache;
+  const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".json")).sort();
+  cache = parseIdeas(files.map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8"))));
+  return cache;
+}
+
+export type ProductWithIdea = Product & { idea: Pick<Idea, "slug" | "title" | "emoji"> };
+
+export function listIdeas(): Idea[] {
+  return load().filter((i) => i.status === "published");
+}
+
+export function getIdea(slug: string): Idea | undefined {
+  return listIdeas().find((i) => i.slug === slug);
+}
+
+export function listProducts(): ProductWithIdea[] {
+  return listIdeas().flatMap((idea) =>
+    idea.products.map((p) => ({ ...p, idea: { slug: idea.slug, title: idea.title, emoji: idea.emoji } })),
+  );
+}
+
+export function getProduct(slug: string): ProductWithIdea | undefined {
+  return listProducts().find((p) => p.slug === slug);
+}
+
+export function monthlyRevenue(p: Product): number {
+  return p.revenue?.period === "month" ? p.revenue.amountUsd : p.revenue?.period === "year" ? p.revenue.amountUsd / 12 : 0;
+}
+
+export function ideaStats(idea: Idea) {
+  const revenues = idea.products.map(monthlyRevenue);
+  const traffic = idea.products.reduce((s, p) => s + (p.traffic?.unit === "visits" ? p.traffic.value : 0), 0);
+  const top = [...idea.products].sort((a, b) => monthlyRevenue(b) - monthlyRevenue(a))[0];
+  return { topRevenue: Math.max(0, ...revenues), totalRevenue: revenues.reduce((a, b) => a + b, 0), totalTraffic: traffic, top };
+}
+
+export { visitHref, visitRel } from "./links";

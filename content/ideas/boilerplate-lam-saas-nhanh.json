@@ -1,0 +1,262 @@
+{
+  "slug": "boilerplate-lam-saas-nhanh",
+  "status": "published",
+  "title": "Boilerplate làm SaaS nhanh",
+  "tagline": "Bộ code mẫu có sẵn đăng nhập, thanh toán, SEO để dev ra mắt sản phẩm trong vài ngày.",
+  "emoji": "⚡",
+  "color": "purple",
+  "platform": "saas",
+  "monetization": [
+    "subscription",
+    "one_time"
+  ],
+  "devTimeWeeks": {
+    "min": 1,
+    "max": 4
+  },
+  "markets": [
+    "US",
+    "SG",
+    "CA",
+    "DE",
+    "KZ"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "Các boilerplate này giúp các nhà phát triển xây dựng nhanh các sản phẩm SaaS hay AI, từ web, mobile đến desktop, bằng việc tái sử dụng các thành phần cơ bản như xác thực, thanh toán, đa ngôn ngữ hay quản lý trạng thái. Nhờ đó, họ không mất nhiều thời gian cho việc tích hợp nhiều dịch vụ bên ngoài hay lập trình lại nhiều lần cho từng nền tảng. Sản phẩm đang có sức hút nhờ khả năng giúp startup ra mắt nhanh, tiết kiệm chi phí và tiếp cận thị trường số một cách chuyên nghiệp ngay từ đầu.\nĐiểm khác biệt của các sản phẩm trong nhóm là việc hỗ trợ đa nền tảng: từ chỉ web (Next.js) đến cả iOS, Android, desktop và các trình bao làm việc với AI. Ngoài ra, có những boilerplate còn tích hợp sẵn các tính năng phục vụ SaaS phổ biến như newsletter, blog, dashboard, giúp người mới càng dễ dàng bắt đầu mà không phải thiết kế phần backend từ đầu.",
+    "audience": "Các nhà phát triển indie, startup founder, freelancers muốn làm SaaS hoặc app AI nhanh, hoặc dev muốn có template hoàn chỉnh cho mobile React Native, hoặc những người cần mở rộng sản phẩm từ web sang app đa nền tảng mà không muốn làm loạn nhiều codebase khác nhau. Nhóm này thường đặt mục tiêu xây MVP hoặc sản phẩm đầu tiên trong tuần, không có nhiều nguồn lực hoặc muốn tập trung phát triển phần mềm cốt lõi thay vì xây dựng hạ tầng.",
+    "retention": "Người dùng quay lại và trả tiền vì sản phẩm giúp họ tiết kiệm đến hàng tuần hoặc hàng tháng thời gian phát triển, giảm chi phí thuê dev cho phần lặp lại (xác thực, thanh toán, đa ngôn ngữ), đồng thời cung cấp bộ khung chuyên nghiệp, cập nhật và dễ mở rộng. Với subscription hoặc mua một lần có thể dùng luôn nhiều lần, các boilerplate này là công cụ chiến lược giúp người dùng duy trì lợi thế cạnh tranh trong phát triển SaaS với tốc độ nhanh."
+  },
+  "keywords": {
+    "store": [
+      "SaaS boilerplate",
+      "AI SaaS starter",
+      "Next.js SaaS template",
+      "React Native templates",
+      "Expo starter kit",
+      "cross-platform SaaS"
+    ],
+    "google": [
+      "build SaaS fast",
+      "AI SaaS boilerplate",
+      "Next.js starter kit",
+      "React Native boilerplate",
+      "multi platform SaaS",
+      "startup boilerplate",
+      "SaaS template with payments",
+      "boilerplate for AI app"
+    ]
+  },
+  "products": [
+    {
+      "slug": "shipfast",
+      "name": "ShipFast",
+      "tagline": "Boilerplate NextJS giúp ra mắt startup trong vài ngày nhanh chóng",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://shipfa.st/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/shipfast",
+      "iconPath": "/icons/shipfast.png",
+      "screenshots": [],
+      "country": "SG",
+      "traffic": {
+        "value": 42400,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/shipfa.st/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 548.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/shipfast",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 1273440.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/shipfast",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "mksaas",
+      "name": "MkSaaS",
+      "tagline": "Boilerplate Next.js đầy đủ cho SaaS AI, tích hợp auth, thanh toán, i18n...",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://mksaas.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/mksaas",
+      "iconPath": "/icons/mksaas.png",
+      "screenshots": [],
+      "country": "US",
+      "traffic": {
+        "value": 5386,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/mksaas.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 1386.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/mksaas",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 110420.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/mksaas",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "native-templates",
+      "name": "Native Templates",
+      "tagline": "Bộ template React Native production-ready cho app iOS/Android đa dạng",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.native-templates.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/native-templates",
+      "iconPath": "/icons/native-templates.png",
+      "screenshots": [],
+      "traffic": {
+        "value": 3682,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/native-templates.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 1350.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/native-templates",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 88469.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/native-templates",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "supastack",
+      "name": "Supastack",
+      "tagline": "Boilerplate Turborepo đa nền tảng web, mobile, desktop, không lo code drift",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.supastack.dev/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/supastack",
+      "iconPath": "/icons/supastack.png",
+      "screenshots": [],
+      "country": "CA",
+      "traffic": {
+        "value": 915,
+        "unit": "visits",
+        "period": "month",
+        "source": "TrustMRR (Google Analytics)",
+        "sourceUrl": "https://trustmrr.com/startup/supastack",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 1168.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/supastack",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 1168.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/supastack",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "nativelaunch",
+      "name": "Nativelaunch",
+      "tagline": "Starter kit React Native + Expo giúp dev build app nhanh với nhiều tính năng",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://nativelaunch.dev/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/nativelaunch",
+      "iconPath": "/icons/nativelaunch.png",
+      "screenshots": [],
+      "country": "KZ",
+      "traffic": {
+        "value": 2280,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/nativelaunch.dev/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 354.0,
+        "period": "month",
+        "publishedAt": "2026-10-08",
+        "sourceUrl": "https://trustmrr.com/startup/nativelaunch",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 13550.0,
+        "period": "total",
+        "publishedAt": "2026-10-08",
+        "sourceUrl": "https://trustmrr.com/startup/nativelaunch",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "launchrepo",
+      "name": "LaunchRepo",
+      "tagline": "Boilerplate AI agent tự động submit SaaS lên 220+ thư mục launch sản phẩm",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://launchrepo.dev/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/launchrepo",
+      "iconPath": "/icons/launchrepo.png",
+      "screenshots": [],
+      "country": "DE",
+      "traffic": {
+        "value": 5941,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/launchrepo.dev/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 267.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/launchrepo",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 6678.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/launchrepo",
+        "sourceLabel": "TrustMRR"
+      }
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

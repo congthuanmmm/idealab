@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --background: oklch(0.97 0 0);
+  --foreground: oklch(0.2 0 0);
+  --card: #ffffff;
+  --muted: oklch(0.55 0 0);
+  --border: oklch(0.9 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --font-mono: var(--font-inconsolata), ui-monospace, monospace;
+  --font-sans: var(--font-inconsolata), ui-monospace, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inconsolata), ui-monospace, monospace;
+}

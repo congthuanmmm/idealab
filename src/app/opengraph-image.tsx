@@ -1,0 +1,17 @@
+import { ImageResponse } from "next/og";
+
+export const size = { width: 1200, height: 630 };
+export const contentType = "image/png";
+
+export default function OG() {
+  return new ImageResponse(
+    (
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 80, background: "linear-gradient(135deg,#e0f2fe,#fce7f3,#fef3c7)", fontFamily: "monospace" }}>
+        <div style={{ fontSize: 40, fontWeight: 700 }}>IdeaLab</div>
+        <div style={{ fontSize: 68, fontWeight: 700, marginTop: 24 }}>Ý tưởng app &amp; SaaS có doanh thu thật</div>
+        <div style={{ fontSize: 32, marginTop: 24 }}>8 ngách · 48 sản phẩm · traffic + revenue có nguồn</div>
+      </div>
+    ),
+    size,
+  );
+}

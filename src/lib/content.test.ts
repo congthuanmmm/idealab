@@ -1,0 +1,50 @@
+import { describe, expect, it } from "vitest";
+import { getProduct, ideaStats, listIdeas, listProducts, parseIdeas, visitRel } from "./content";
+import { recordClick, resolveVisit } from "./redirect";
+
+describe("content", () => {
+  it("has 8 published ideas with 6 products each", () => {
+    expect(listIdeas()).toHaveLength(8);
+    expect(listProducts()).toHaveLength(48);
+  });
+  it("every revenue has a source and date", () => {
+    for (const p of listProducts()) if (p.revenue) expect(p.revenue.sourceUrl && p.revenue.publishedAt).toBeTruthy();
+  });
+  it("rejects duplicate product slugs", () => {
+    const idea = listIdeas()[0];
+    const dup = { ...listIdeas()[1], products: listIdeas()[1].products.map((p, i) => (i === 0 ? idea.products[0] : p)) };
+    expect(() => parseIdeas([idea, dup])).toThrow(/Duplicate product/);
+  });
+  it("rejects published idea without 6 products", () => {
+    const idea = listIdeas()[0];
+    expect(() => parseIdeas([{ ...idea, products: idea.products.slice(0, 5) }])).toThrow(/6 products/);
+  });
+  it("computes top revenue", () => {
+    const i = listIdeas()[0];
+    expect(ideaStats(i).topRevenue).toBe(Math.max(...i.products.map((p) => p.revenue?.amountUsd ?? 0)));
+  });
+});
+
+describe("visit redirect", () => {
+  const base = getProduct(listProducts()[0].slug)!;
+  it("falls back to homepage", () => {
+    const v = resolveVisit({ ...base, affiliateUrl: undefined }, "/", "VN")!;
+    expect(v.target).toBe(base.homepageUrl);
+    expect(v.click.is_affiliate).toBe(false);
+    expect(visitRel({ ...base, affiliateUrl: undefined })).not.toContain("sponsored");
+  });
+  it("prefers affiliate url", () => {
+    const p = { ...base, affiliateUrl: "https://example.com/?ref=idealab" };
+    expect(resolveVisit(p, "/", null)!.target).toBe(p.affiliateUrl);
+    expect(visitRel(p)).toContain("sponsored");
+  });
+  it("returns null for unknown product", () => {
+    expect(resolveVisit(undefined, "/", null)).toBeNull();
+  });
+  it("ignores non-path referrers", () => {
+    expect(resolveVisit(base, "https://evil.com", null)!.click.referrer_path).toBeNull();
+  });
+  it("does not throw when click insert fails", async () => {
+    await expect(recordClick(resolveVisit(base, "/", null)!.click, () => Promise.reject(new Error("db down")))).resolves.toBeUndefined();
+  });
+});
