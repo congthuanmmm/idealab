@@ -6,6 +6,11 @@ export function adminClient(): SupabaseClient | null {
   if (client !== undefined) return client;
   const url = process.env.SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-  client = url && key ? createClient(url, key, { auth: { persistSession: false } }) : null;
+  try {
+    client = url && key ? createClient(url, key, { auth: { persistSession: false } }) : null;
+  } catch (e) {
+    console.error("supabase client init failed", e);
+    client = null;
+  }
   return client;
 }
