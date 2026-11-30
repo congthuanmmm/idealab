@@ -15,15 +15,23 @@ export default async function ClicksPage({ searchParams }: { searchParams: Promi
   let error: string | null = null;
   if (!db) error = "Chưa cấu hình SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY.";
   else {
-    let q = db.from("clicks").select("product_slug,is_affiliate").limit(100000);
-    if (days) q = q.gte("created_at", new Date(Date.now() - days * 864e5).toISOString());
-    const { data, error: e } = await q;
-    if (e) error = e.message;
-    for (const r of data ?? []) {
-      const c = counts.get(r.product_slug) ?? { total: 0, affiliate: 0 };
-      c.total++;
-      if (r.is_affiliate) c.affiliate++;
-      counts.set(r.product_slug, c);
+    const since = days ? new Date(Date.now() - days * 864e5).toISOString() : null;
+    const PAGE = 1000;
+    for (let from = 0; ; from += PAGE) {
+      let q = db.from("clicks").select("product_slug,is_affiliate").order("id").range(from, from + PAGE - 1);
+      if (since) q = q.gte("created_at", since);
+      const { data, error: e } = await q;
+      if (e) {
+        error = e.message;
+        break;
+      }
+      for (const r of data ?? []) {
+        const c = counts.get(r.product_slug) ?? { total: 0, affiliate: 0 };
+        c.total++;
+        if (r.is_affiliate) c.affiliate++;
+        counts.set(r.product_slug, c);
+      }
+      if (!data || data.length < PAGE) break;
     }
   }
   const rows = listProducts()
