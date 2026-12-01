@@ -27,6 +27,6 @@ export const COLOR_BG = {
 } as const;
 
 export const COLOR_CARD = {
-  blue: "dark:bg-[#1a223a]", green: "dark:bg-[#1a3a2a]", pink: "dark:bg-[#3a1f3a]",
-  purple: "dark:bg-[#3a1f3a]", yellow: "dark:bg-[#3a2f1a]", orange: "dark:bg-[#3a2f1a]",
+  blue: "dark:bg-[#161a30]", green: "dark:bg-[#13201f]", pink: "dark:bg-[#1f1628]",
+  purple: "dark:bg-[#1c1730]", yellow: "dark:bg-[#1f1c1b]", orange: "dark:bg-[#1f1a1b]",
 } as const;

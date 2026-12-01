@@ -5,7 +5,7 @@ export function Header() {
   return (
     <header className="mx-auto flex max-w-5xl items-center justify-between px-4 py-5">
       <Link href="/" className="flex items-center gap-2 font-bold">
-        <span className="grid size-7 place-items-center rounded-md bg-foreground text-sm text-background">IL</span>
+        <span className="btn-primary grid size-7 place-items-center rounded-md bg-foreground text-sm text-background">IL</span>
         IdeaLab
       </Link>
       <nav className="flex items-center gap-4 text-sm">

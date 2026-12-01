@@ -11,7 +11,7 @@ export function VisitButton({ product, from, size = "sm" }: { product: Product; 
       href={visitHref(product, from)}
       target="_blank"
       rel={visitRel(product)}
-      className={`inline-flex items-center gap-1 whitespace-nowrap rounded-md bg-foreground font-bold text-background transition hover:opacity-85 active:scale-95 ${cls}`}
+      className={`inline-flex items-center gap-1 whitespace-nowrap btn-primary rounded-md bg-foreground font-bold text-background transition hover:opacity-85 active:scale-95 ${cls}`}
     >
       Visit Site <span aria-hidden>↗</span>
     </a>

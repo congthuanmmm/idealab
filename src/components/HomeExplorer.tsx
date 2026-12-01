@@ -76,7 +76,7 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
           <h2 className="text-lg font-bold">Top sản phẩm</h2>
           <div className="flex flex-wrap gap-2 text-xs">
             {(["all", "app", "saas"] as const).map((k) => (
-              <button key={k} onClick={() => setKind(k)} className={`rounded-md border px-3 py-1 transition active:scale-95 ${kind === k ? "border-foreground bg-foreground text-background" : "border-input bg-card hover:border-foreground/40"}`}>
+              <button key={k} onClick={() => setKind(k)} className={`rounded-md border px-3 py-1 transition active:scale-95 ${kind === k ? "btn-primary border-foreground bg-foreground text-background dark:border-transparent" : "border-input bg-card hover:border-foreground/40"}`}>
                 {k === "all" ? "Tất cả" : k === "app" ? "App" : "SaaS"}
               </button>
             ))}

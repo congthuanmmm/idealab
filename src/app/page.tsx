@@ -20,12 +20,13 @@ export default function Home() {
     inLanguage: "vi",
   };
   return (
-    <div>
+    <div className="relative">
+      <div aria-hidden className="hero-glow pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px]" />
       <Header />
       <main className="mx-auto max-w-5xl px-4">
         <section className="pt-10 text-center">
           <p className="text-xs uppercase tracking-widest text-muted">Miễn phí · cập nhật hằng tháng</p>
-          <h1 className="mx-auto mt-3 max-w-2xl text-3xl font-bold leading-tight sm:text-4xl">
+          <h1 className="text-gradient mx-auto mt-3 max-w-2xl text-3xl font-bold leading-tight sm:text-4xl">
             Ý tưởng app &amp; SaaS đã có người trả tiền thật
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-sm text-muted">

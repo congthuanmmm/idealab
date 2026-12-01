@@ -43,7 +43,7 @@ export default async function ClicksPage({ searchParams }: { searchParams: Promi
       <h1 className="text-2xl font-bold">Click Visit Site</h1>
       <div className="mt-4 flex gap-2 text-sm">
         {Object.keys(RANGES).map((k) => (
-          <a key={k} href={`?range=${k}`} className={`rounded-md border px-3 py-1 ${k === rangeKey ? "border-foreground bg-foreground text-background" : "border-border bg-card"}`}>
+          <a key={k} href={`?range=${k}`} className={`rounded-md border px-3 py-1 ${k === rangeKey ? "btn-primary border-foreground bg-foreground text-background dark:border-transparent" : "border-border bg-card"}`}>
             {k === "all" ? "Tất cả" : `${k} ngày`}
           </a>
         ))}

@@ -6,7 +6,7 @@ export const contentType = "image/png";
 export default function OG() {
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 80, background: "linear-gradient(135deg,#0a0a0a 0%,#171717 55%,#1a223a 100%)", color: "#fafafa", fontFamily: "monospace" }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 80, background: "linear-gradient(160deg,#0b0c14 0%,#141622 60%,#1e2147 100%)", color: "#fafafa", fontFamily: "monospace" }}>
         <div style={{ fontSize: 40, fontWeight: 700 }}>IdeaLab</div>
         <div style={{ fontSize: 68, fontWeight: 700, marginTop: 24 }}>Ý tưởng app &amp; SaaS có doanh thu thật</div>
         <div style={{ fontSize: 32, marginTop: 24 }}>8 ngách · 48 sản phẩm · traffic + revenue có nguồn</div>

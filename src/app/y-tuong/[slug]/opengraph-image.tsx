@@ -14,7 +14,7 @@ export default async function OG({ params }: { params: Promise<{ slug: string }>
   const s = idea ? ideaStats(idea) : null;
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "linear-gradient(135deg,#0a0a0a 0%,#171717 55%,#1a223a 100%)", color: "#fafafa", fontFamily: "monospace" }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "linear-gradient(160deg,#0b0c14 0%,#141622 60%,#1e2147 100%)", color: "#fafafa", fontFamily: "monospace" }}>
         <div style={{ fontSize: 32, fontWeight: 700 }}>IdeaLab</div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 84 }}>{idea?.emoji}</div>
