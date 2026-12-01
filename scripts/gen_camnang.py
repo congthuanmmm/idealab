@@ -29,11 +29,14 @@ Quy tắc nội dung:
 - related: 3-5 mục chọn trong danh sách hợp lệ: {", ".join(VALID)}
 - ideas: 0-2 slug ngách IdeaLab thật sự liên quan, chọn trong: {json.dumps(IDEAS, ensure_ascii=False)}
 - sources: 1-3 link tài liệu chính thức có thật (vd https://modelcontextprotocol.io). Không thêm link Build to Own.
-Quy tắc ảnh (3 ảnh: cover + 2 ảnh trong bài, ít nhất 1 ảnh là "screenshot" nếu chủ đề có công cụ/trang web công khai liên quan):
+Quy tắc ảnh (3 ảnh: cover + 2 ảnh trong bài):
+- cover (thumbnail) BẮT BUỘC là ảnh thật: kind "photo" hoặc "screenshot", không dùng "illustration".
 - kind "screenshot": chụp màn hình thật một trang công khai minh hoạ đúng section (trang docs chính thức, trang sản phẩm, trang directory...). url: link có thật, ổn định, không cần đăng nhập.
-- kind "photo": ảnh chụp thật từ Pexels/Pixabay. query: từ khoá tiếng Anh 2-4 từ, cụ thể, hợp section (vd "developer laptop code", "team whiteboard planning").
+- kind "photo": ảnh chụp thật từ Pexels/Pixabay. query: từ khoá tiếng Anh 2-4 từ, cụ thể, hợp chủ đề (vd "developer laptop code", "team whiteboard planning").
+- kind "illustration": ảnh minh hoạ vẽ, vui kiểu meme. scene: mô tả cảnh bằng tiếng Anh 1-2 câu, cụ thể, có nhân vật và hành động thể hiện đúng ý của section, không có chữ trong ảnh.
+- 2 ảnh trong bài: ít nhất 1 ảnh "illustration"; ảnh còn lại là "screenshot" nếu section có công cụ/trang web công khai liên quan, nếu không thì "illustration".
 - caption: chú thích ngắn tiếng Việt cho ảnh. alt: mô tả ảnh tiếng Việt.
-Trả về JSON object: {{"title","description"(140-160 ký tự),"answer","sections":[{{"heading","paragraphs":[],"bullets":[]}}],"faq":[{{"q","a"}}],"related":[],"ideas":[],"sources":[{{"label","url"}}],"cover":{{"kind","url","query","caption","alt"}},"images":[{{"section"(index từ 0),"kind","url","query","caption","alt"}}]}}"""
+Trả về JSON object: {{"title","description"(140-160 ký tự),"answer","sections":[{{"heading","paragraphs":[],"bullets":[]}}],"faq":[{{"q","a"}}],"related":[],"ideas":[],"sources":[{{"label","url"}}],"cover":{{"kind","url","query","caption","alt"}},"images":[{{"section"(index từ 0),"kind","url","query","scene","caption","alt"}}]}}"""
 
 REVIEW = """Bạn là biên tập viên trưởng, khó tính, kiểm duyệt bài trước khi đăng lên IdeaLab. Đọc tiêu đề và bài (JSON). Chấm theo tiêu chí:
 1. Bài đi thẳng vào chủ đề tiêu đề? Có section, đoạn, câu nào lạc đề hoặc không giúp hiểu chủ đề không? (lỗi nặng)
@@ -92,6 +95,8 @@ def check(d):
     if re.search(r"\bSơn\b|Piaz", t): errs.append("có tên người")
     if re.search(r"buổi học|bài giảng|trong buổi|khóa học", t, re.I): errs.append("nhắc buổi học/khóa học")
     if not d.get("cover") or len(d.get("images", [])) < 2: errs.append("thiếu kế hoạch ảnh")
+    elif d["cover"].get("kind") not in ("photo", "screenshot"): errs.append("cover phải là ảnh thật")
+    elif not any(i.get("kind") == "illustration" and i.get("scene") for i in d["images"]): errs.append("cần ít nhất 1 ảnh illustration có scene")
     return errs
 
 def gen(group, slug, title, lessons, force):

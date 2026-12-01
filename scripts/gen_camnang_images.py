@@ -2,7 +2,7 @@
 Dùng: PEXELS_API_KEY=... PIXABAY_API_KEY=... python3 scripts/gen_camnang_images.py [slug ...] [--force] [--replan]
 --replan: hỏi lại Vertex kế hoạch ảnh từ nội dung bài (cần GOOGLE_VERTEX_SA_JSON).
 """
-import concurrent.futures as cf, io, json, os, pathlib, subprocess, sys, tempfile, urllib.parse, urllib.request
+import concurrent.futures as cf, io, json, os, re, pathlib, subprocess, sys, tempfile, urllib.parse, urllib.request
 from PIL import Image, ImageStat
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -51,10 +51,41 @@ def save(raw, rel):
     im.save(out, "WEBP", quality=82)
     return im.width, im.height
 
+FLOW = pathlib.Path(os.environ.get("FLOW_OUT", "/home/ubuntu/flow-out/gen"))
+STYLES = [
+    ("flat vector illustration with bold shapes", "teal and coral"),
+    ("soft watercolor illustration with loose brush strokes", "warm peach and sage green"),
+    ("3D clay render, cute claymation characters", "pastel mint and butter yellow"),
+    ("retro 1980s comic book style with halftone dots", "red, cream and navy"),
+    ("isometric 3D illustration, clean and detailed", "sky blue and orange"),
+    ("paper cut-out collage illustration with layered paper", "mustard yellow and forest green"),
+    ("hand-drawn doodle sketch with crayon texture", "black ink with bright yellow highlights"),
+    ("16-bit pixel art scene", "vibrant neon pink and cyan on dark background"),
+    ("mid-century modern poster illustration", "burnt orange, olive and beige"),
+    ("Japanese anime style illustration", "fresh spring blue and cherry pink"),
+    ("minimal line art with a single accent color", "charcoal lines on off-white with emerald green accent"),
+    ("chunky cartoon meme comic style with thick outlines", "bright lime green and hot pink"),
+]
+
+def style_for(slug):
+    cat = json.load(open(ROOT / "scripts/camnang-catalog.json"))
+    slugs = [e[0] for g in cat.values() for e in g]
+    return STYLES[(slugs.index(slug) * 5) % len(STYLES)] if slug in slugs else STYLES[0]
+
+def flow_prompt(slug, scene):
+    st, pal = style_for(slug)
+    return f"{st}, {pal} color palette, humorous and friendly mood, 16:9 composition. Scene: {scene} Absolutely no text, no letters, no words, no numbers, no logos."
+
 def make(spec, rel, used):
     base = {"src": rel, "alt": spec["alt"]}
     if spec.get("caption"):
         base["caption"] = spec["caption"]
+    if spec.get("kind") == "illustration":
+        f = FLOW / (pathlib.Path(rel).stem + "-a")
+        if f.exists():
+            w, h = save(f.read_bytes(), rel)
+            return {**base, "width": w, "height": h}
+        print(f"  thiếu ảnh Flow {f.name}, dùng ảnh stock", flush=True)
     if spec.get("kind") == "screenshot" and spec.get("url"):
         try:
             w, h = save(screenshot(spec["url"]), rel)
@@ -102,6 +133,31 @@ def run(job, force, re_plan):
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     jobs = [json.load(open(p)) for p in sorted(JOBS.glob("*.json")) if not args or p.stem in args]
+    if "--covers" in sys.argv:
+        used = set()
+        for j in jobs:
+            path = ROOT / "content/cam-nang" / j["group"] / f"{j['slug']}.json"
+            e = json.load(open(path))
+            if e.get("cover", {}).get("creditUrl"): used.add(e["cover"]["creditUrl"])
+        for n, j in enumerate(jobs):
+            path = ROOT / "content/cam-nang" / j["group"] / f"{j['slug']}.json"
+            e = json.load(open(path))
+            q = j["cover"]["query"]
+            hit = (pixabay(q, used) or pexels(q, used)) if n % 3 == 2 else (pexels(q, used) or pixabay(q, used))
+            hit = hit or pexels(" ".join(q.split()[:2]), used)
+            raw, credit, url = hit; used.add(url)
+            rel = f"/cam-nang/{j['group']}/{j['slug']}-cover.webp"
+            w, h = save(raw, rel)
+            e["cover"] = {"src": rel, "alt": j["cover"]["alt"], "caption": j["cover"]["caption"], "width": w, "height": h, "credit": credit, "creditUrl": url}
+            json.dump(e, open(path, "w"), ensure_ascii=False, indent=2)
+            print("cover", j["slug"], credit, flush=True)
+        sys.exit(0)
+    if "--flow-jobs" in sys.argv:
+        out = [{"name": f"{j['slug']}-{n}", "prompt": flow_prompt(j["slug"], sp["scene"])}
+               for j in jobs for n, sp in enumerate(j["images"][:2], 1) if sp.get("kind") == "illustration" and sp.get("scene")
+               and not (FLOW / f"{j['slug']}-{n}-a").exists()]
+        json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
+        sys.exit(0)
     with cf.ThreadPoolExecutor(3) as ex:
         for r in ex.map(lambda j: run(j, "--force" in sys.argv, "--replan" in sys.argv), jobs):
             print(r, flush=True)

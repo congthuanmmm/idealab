@@ -1,0 +1,108 @@
+{
+  "status": "published",
+  "title": "Quy trình spec, ticket, build, review với AI agent",
+  "description": "Hướng dẫn chi tiết quy trình làm việc với AI agent từ bước cung cấp ngữ cảnh, viết tài liệu đặc tả, tạo ticket, đến lập trình và review bóc tách lỗi.",
+  "answer": "Quy trình làm việc với AI agent bắt đầu từ việc cung cấp ngữ cảnh thô để sinh tài liệu đặc tả (Spec). Sau khi duyệt Spec, AI sẽ chia nhỏ thành các đầu việc (Ticket) để lập trình (Build) và liên tục tinh chỉnh qua các vòng phản hồi (Review) bóc tách lỗi. Cách tiếp cận này giúp kiểm soát chặt chẽ chất lượng sản phẩm thay vì giao phó toàn bộ qua một câu lệnh chung chung.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Bắt đầu từ ngữ cảnh thô và sinh tài liệu đặc tả (Spec)",
+      "paragraphs": [
+        "Để AI agent làm việc hiệu quả, quy trình bài bản luôn bắt đầu từ việc cung cấp ngữ cảnh. Thay vì yêu cầu AI lập trình ngay từ một ý tưởng ngắn gọn, bạn cần thu thập các dữ liệu thô như ghi chú cá nhân, mô tả tính năng, hoặc tài liệu yêu cầu ban đầu. Khối lượng thông tin này đóng vai trò làm nền tảng cốt lõi, giúp AI hiểu rõ bối cảnh và mục tiêu của sản phẩm trước khi viết bất kỳ dòng code nào.",
+        "Tiếp theo, hãy giao toàn bộ dữ liệu thô này cho AI và yêu cầu trích xuất thành một tài liệu Đặc tả sản phẩm (Spec) hoàn chỉnh. Spec sẽ liệt kê chi tiết các tính năng cần có, phân chia rõ ràng vai trò của từng nhóm người dùng (ví dụ: admin, user, support) và luồng hoạt động cơ bản. Việc đi từ ngữ cảnh thực tế giúp AI bám sát yêu cầu, không tự ý sáng tạo ra các tính năng ngoài luồng gây lãng phí thời gian. Nếu bỏ qua bước này, AI sẽ tự suy diễn và tạo ra một sản phẩm hoàn toàn xa lạ với ý định ban đầu của bạn."
+      ]
+    },
+    {
+      "heading": "Chuyển đổi Spec thành Ticket để quản lý công việc",
+      "paragraphs": [
+        "Không phải cứ có Spec là đưa AI đi viết code ngay lập tức. Bạn phải đóng vai trò là người kiểm duyệt, đọc lại toàn bộ Spec do AI tạo ra và phản hồi để điều chỉnh cho đến khi nội dung thật sự đạt yêu cầu. Chỉ khi tài liệu đặc tả đã được chốt, bạn mới yêu cầu AI chuyển đổi nội dung này thành các đầu việc nhỏ hơn, gọi là Ticket hoặc Issue.",
+        "Các Ticket này nên được đẩy lên các công cụ quản lý dự án chuyên dụng như Linear hoặc Jira. Mỗi Ticket đại diện cho một tính năng cụ thể hoặc một lỗi cần xử lý, được phân loại mức độ ưu tiên rõ ràng. Việc quản lý qua Ticket giúp quá trình làm việc với AI chuyên nghiệp và có hệ thống giống hệt như làm việc với một team lập trình thật. Bạn sẽ biết chính xác AI đang xử lý việc gì, việc nào đã xong và việc nào đang tồn đọng (backlog)."
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/quy-trinh-spec-ticket-build-1.webp",
+        "alt": "Trang chủ công cụ quản lý dự án Linear",
+        "caption": "Sử dụng Linear để quản lý các ticket sau khi bóc tách từ Spec.",
+        "width": 1440,
+        "height": 900,
+        "credit": "Ảnh chụp màn hình: linear.app",
+        "creditUrl": "https://linear.app"
+      }
+    },
+    {
+      "heading": "Setup môi trường và giao việc cho AI (Build)",
+      "paragraphs": [
+        "Khi bước vào giai đoạn lập trình (Build), nguyên tắc sống còn là mỗi dự án phải có một môi trường làm việc độc lập. Trên terminal, bạn bắt buộc phải dùng lệnh chuyển hướng (cd) vào đúng thư mục của dự án đó trước khi gọi AI. Tuyệt đối không gộp chung nhiều dự án vào một không gian duy nhất, vì AI sẽ bị lẫn lộn ngữ cảnh, viết đè mã nguồn lên nhau hoặc gây ra lỗi hệ thống chéo.",
+        "Để AI tự động hóa việc đọc hiểu Ticket, bạn cần kết nối nó với các công cụ quản lý thông qua API hoặc MCP (Model Context Protocol). MCP đóng vai trò là lớp vỏ bọc bên ngoài API, giúp AI agent tích hợp nhanh chóng vào các nền tảng công việc như Linear hay GitHub. Nhờ đó, AI có thể tự động truy cập vào hệ thống, đọc các Ticket bạn đã duyệt, kéo dữ liệu về máy và bắt tay vào viết code mà không cần bạn phải thao tác copy/paste thủ công."
+      ]
+    },
+    {
+      "heading": "Kỹ năng Review và bóc tách lỗi sai của AI",
+      "paragraphs": [
+        "Trong quá trình lập trình, AI có thể làm đúng chức năng nhưng chưa chắc đã đúng ý bạn về mặt giao diện. Ví dụ, bạn yêu cầu làm chức năng xóa dữ liệu. AI làm đúng luồng logic: cho phép xóa và có cảnh báo xác nhận. Tuy nhiên, vị trí nút xóa lại nằm ở chỗ bạn không mong muốn. Lúc này, AI không hề làm sai yêu cầu, nó chỉ không thể tự suy luận được thiết kế trong đầu bạn.",
+        "Khi kết quả chưa ưng ý, đừng vội kết luận toàn bộ hệ thống sai và bắt AI làm lại từ đầu. Hãy truy xuất ngược để tìm đúng điểm chưa đạt. Cần bóc tách rõ ràng: phần chức năng nào đã hoạt động tốt, phần thiết kế nào cần điều chỉnh. Bạn có thể chụp màn hình giao diện hiện tại, khoanh đỏ vị trí cần sửa và yêu cầu AI chuyển nút bấm vào đúng khu vực đó. Vòng lặp review và phản hồi cụ thể này là chìa khóa để hoàn thiện sản phẩm mà không làm hỏng các luồng logic đã hoạt động tốt."
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/quy-trinh-spec-ticket-build-2.webp",
+        "alt": "Minh hoạ lập trình viên đang chỉ lỗi sai cho robot AI trên màn hình",
+        "caption": "Cần chỉ rõ lỗi sai cụ thể trên giao diện thay vì bắt AI làm lại toàn bộ.",
+        "width": 1600,
+        "height": 1068,
+        "credit": "Ảnh: Pavel Danilyuk / Pexels",
+        "creditUrl": "https://www.pexels.com/photo/a-man-holding-a-toy-8295035/"
+      }
+    },
+    {
+      "heading": "Quản trị bộ nhớ (Memory) tránh ảo giác khi làm việc dài hạn",
+      "paragraphs": [
+        "Khi làm việc lâu dài, bộ nhớ (memory) của AI agent thường được chia thành hai nhánh: bộ nhớ cục bộ theo từng dự án và bộ nhớ toàn cục (global) về phong cách làm việc chung của bạn. Tuy nhiên, một sai lầm phổ biến là để AI chỉ dựa hoàn toàn vào trí nhớ cũ để viết code. Trí nhớ của AI có thể bị lệch nhịp, nhất là khi mã nguồn (codebase) đã được cập nhật hàng trăm lần.",
+        "Để tránh tình trạng AI tự bịa dữ liệu (hallucination), hãy luôn bắt buộc nó quay về nguồn sự thật trước khi bắt đầu nhiệm vụ mới. Bạn cần yêu cầu AI đọc lại toàn bộ trạng thái code hiện tại trong thư mục dự án, kết hợp với việc kiểm tra lại tài liệu luật (rules) do bạn quy định. Khi AI xuất phát từ dữ liệu thực tế thay vì trí nhớ mơ hồ, tỷ lệ sinh ra lỗi sẽ giảm đi đáng kể, đồng thời duy trì được tính nhất quán cho toàn bộ dự án."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Làm sao để AI không bị lẫn lộn khi tôi làm nhiều dự án cùng lúc?",
+      "a": "Bắt buộc phải chia tách không gian làm việc. Mỗi dự án phải nằm ở một thư mục riêng. Bạn cần mở terminal riêng và dùng lệnh chuyển hướng (cd) vào đúng thư mục đó trước khi gọi AI."
+    },
+    {
+      "q": "AI làm sai yêu cầu thiết kế thì xử lý thế nào cho nhanh?",
+      "a": "Đừng yêu cầu AI xóa hết làm lại. Hãy bóc tách lỗi: xác nhận phần chức năng đã làm đúng và chỉ ra phần giao diện bị sai. Chụp ảnh màn hình, khoanh vùng chỗ sai để AI sửa đúng điểm đó."
+    },
+    {
+      "q": "Có nên cho AI tự động code ngay sau khi có ý tưởng ban đầu không?",
+      "a": "Không nên. Cần yêu cầu AI chuyển đổi ý tưởng thành tài liệu đặc tả (Spec) để duyệt trước. Sau khi Spec chốt, tiếp tục bóc tách thành các Ticket nhỏ rồi mới giao AI lập trình."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Linear - Công cụ quản lý dự án và ticket",
+      "url": "https://linear.app"
+    },
+    {
+      "label": "Tài liệu chính thức về Model Context Protocol (MCP)",
+      "url": "https://modelcontextprotocol.io"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/spec",
+    "thuat-ngu/mcp",
+    "huong-dan/viet-spec-voi-ai",
+    "hoi-dap/memory-cua-ai-agent"
+  ],
+  "ideas": [
+    "boilerplate-lam-saas-nhanh"
+  ],
+  "cover": {
+    "src": "/cam-nang/huong-dan/quy-trinh-spec-ticket-build-cover.webp",
+    "alt": "Bảng quản lý công việc dán đầy thẻ màu",
+    "caption": "Chia nhỏ dự án thành các đầu việc cụ thể để dễ dàng kiểm soát",
+    "width": 1600,
+    "height": 1066,
+    "credit": "Ảnh: Walls.io / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/colorful-sticky-notes-taped-to-schedule-on-whiteboard-15505432/"
+  }
+}

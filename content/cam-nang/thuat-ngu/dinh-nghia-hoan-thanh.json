@@ -1,0 +1,109 @@
+{
+  "status": "published",
+  "title": "Định nghĩa hoàn thành (Definition of Done) khi làm app bằng AI",
+  "description": "Định nghĩa hoàn thành (DoD) là bộ tiêu chuẩn xác định khi nào một tính năng hoặc ứng dụng thực sự xong. Tìm hiểu cách thiết lập DoD để tránh lan man khi code bằng AI.",
+  "answer": "Định nghĩa hoàn thành (Definition of Done - DoD) là danh sách các tiêu chí cụ thể mà một sản phẩm phải đạt được để được coi là đã hoàn tất và sẵn sàng sử dụng. Đối với người tự làm app bằng AI, DoD giúp giới hạn phạm vi dự án, ngăn chặn việc liên tục thêm tính năng mới và đảm bảo sản phẩm giải quyết đúng mục tiêu ban đầu.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Định nghĩa hoàn thành là gì và vì sao nó quan trọng?",
+      "paragraphs": [
+        "Định nghĩa hoàn thành (Definition of Done) là chốt chặn cuối cùng để bạn biết dự án đã kết thúc hay chưa. Khi làm việc với AI, tốc độ tạo ra code rất nhanh khiến bạn dễ rơi vào cạm bẫy liên tục thêm tính năng. Nếu không có tiêu chuẩn hoàn thành rõ ràng từ đầu, dự án có thể kéo dài từ vài ngày sang nhiều tháng mà vẫn không thể ra mắt.",
+        "Trong quy trình làm phần mềm, định nghĩa hoàn thành là một phần bắt buộc của Bản đặc tả sản phẩm (SPEC). Một bản SPEC tinh gọn và hiệu quả thường bao gồm 5 mục cốt lõi: Vấn đề cần giải quyết, Chân dung người dùng, Cách hoạt động (User flow), Những điều không làm và Định nghĩa hoàn thành. Bạn cần cung cấp toàn bộ ngữ cảnh này cho AI Agent trước khi bắt đầu viết dòng code đầu tiên.",
+        "Việc chốt chặt định nghĩa hoàn thành giúp bạn xác định được đâu là phiên bản khả thi tối thiểu (MVP). Thay vì theo đuổi sự hoàn hảo, bạn chỉ cần AI hoàn thiện đúng các gạch đầu dòng đã cam kết. Khi các tiêu chí này được đáp ứng, sản phẩm được coi là xong, sẵn sàng đóng gói và đưa vào sử dụng thực tế."
+      ]
+    },
+    {
+      "heading": "Chân dung người dùng quyết định tiêu chuẩn hoàn thành",
+      "paragraphs": [
+        "Định nghĩa hoàn thành không phải là một bộ quy tắc cứng nhắc mà phụ thuộc hoàn toàn vào việc bạn đang xây dựng sản phẩm cho ai. Mục tiêu sử dụng sẽ quyết định mức độ chỉn chu, tính năng bảo mật và khả năng mở rộng của ứng dụng. Bạn phải xác định rõ tệp người dùng ngay từ khâu lên ý tưởng.",
+        "Nếu bạn làm một công cụ cho cá nhân sử dụng, tiêu chuẩn hoàn thành rất đơn giản. Ví dụ, bạn nhờ AI viết một đoạn script dọn dẹp RAM máy tính hoặc một công cụ chụp ảnh màn hình để làm ngữ cảnh cho AI. Sản phẩm chỉ cần chạy đúng chức năng, giải quyết được việc của bạn là xong. Bạn không cần giao diện đẹp, không cần hệ thống đăng nhập hay quản lý cơ sở dữ liệu phức tạp.",
+        "Ngược lại, nếu bạn xây dựng một nền tảng thương mại (SaaS) cho hàng trăm người dùng, định nghĩa hoàn thành sẽ khắt khe hơn gấp trăm lần. Sản phẩm lúc này yêu cầu hệ thống phân quyền, bảo mật dữ liệu, giao diện mượt mà trên nhiều thiết bị và khả năng chịu tải tốt. Việc xác định sai đối tượng phục vụ sẽ khiến bạn lãng phí công sức vào những thứ không cần thiết."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/dinh-nghia-hoan-thanh-1.webp",
+        "alt": "Minh hoạ sự khác biệt giữa công cụ cá nhân và hệ thống lớn",
+        "caption": "Làm tool cho cá nhân sử dụng sẽ có tiêu chuẩn hoàn thành khác hẳn với làm sản phẩm thương mại.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Danh sách không làm (Out of Scope) để bảo vệ dự án",
+      "paragraphs": [
+        "Một trong những lý do lớn nhất khiến sản phẩm không bao giờ đạt được định nghĩa hoàn thành là do sự lan man của chính người tạo ra nó. Khi làm việc với AI, chúng ta thường có xu hướng suy diễn và mở rộng phạm vi dự án. Bạn luôn muốn sản phẩm phải có thêm tính năng A, B, C thì mới đủ tốt để ra mắt.",
+        "Để bảo vệ định nghĩa hoàn thành, bản đặc tả (SPEC) bắt buộc phải có danh sách \"Những điều không làm\" (Out of Scope). Đây là ranh giới rõ ràng chỉ định những tính năng, luồng người dùng hoặc công nghệ sẽ bị loại bỏ khỏi phiên bản hiện tại. Khi AI hoặc chính bạn đề xuất một ý tưởng mới, hãy đối chiếu nó với danh sách này để quyết định có nên bỏ qua hay không.",
+        "Kỷ luật với danh sách không làm giúp bạn giữ vững mục tiêu ban đầu. Hãy nhớ rằng mục đích của việc dùng AI là để tăng tốc độ phát triển. Bạn hoàn toàn có thể ra mắt một nền tảng cơ bản chỉ trong hai ngày cuối tuần nếu biết cách cắt bỏ những tính năng rườm rà và tập trung vào luồng giá trị cốt lõi."
+      ]
+    },
+    {
+      "heading": "Quy trình kiểm thử (QA) để xác nhận hoàn thành",
+      "paragraphs": [
+        "Để biết sản phẩm đã thực sự hoàn thành hay chưa, bạn phải thực hiện kiểm thử (QA) dựa trên các tiêu chí đã đề ra. Bước đầu tiên là chính bạn phải đóng vai người dùng cuối. Hãy đi qua từng bước trong luồng trải nghiệm (user flow), từ lúc đăng nhập đến khi nhận được kết quả cuối cùng, để đánh giá độ mượt mà và tính chính xác của ứng dụng.",
+        "Bước tiếp theo, hãy tận dụng AI để thiết kế kịch bản kiểm thử. AI không thể tự mở app lên và test, nhưng nó có thể đóng vai một chuyên gia QA. Bạn cung cấp bản SPEC và yêu cầu AI viết ra các trường hợp cần kiểm tra (test cases). Sau đó, bạn cầm danh sách này và tự tay kiểm tra từng hạng mục một trên sản phẩm thực tế.",
+        "Trong quá trình kiểm thử, nếu phát hiện lỗi hoặc giao diện chưa hợp lý, hãy phản hồi lại cho AI bằng hình ảnh. Việc chụp ảnh màn hình vị trí bị lỗi và kéo thả vào khung chat là cách cung cấp ngữ cảnh trực quan và hiệu quả nhất. AI sẽ nhìn vào ảnh, hiểu ngay vấn đề bạn đang gặp phải và đưa ra đoạn code khắc phục chính xác."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/dinh-nghia-hoan-thanh-2.webp",
+        "alt": "Minh hoạ người dùng kiểm tra ứng dụng với danh sách từ robot AI",
+        "caption": "Nhờ AI đóng vai QA để tạo danh sách kiểm thử, sau đó tự tay bạn nghiệm thu sản phẩm.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Kiểm chứng thực tế và tư duy duyệt code cho người không chuyên",
+      "paragraphs": [
+        "Khi sử dụng AI để tính toán hoặc xử lý logic nghiệp vụ, bạn phải luôn kiểm chứng (verify) lại kết quả. AI có thể bịa đặt thông tin hoặc sử dụng dữ liệu cũ. Ví dụ, nếu app của bạn có tính năng tính toán chi phí lưu trữ đám mây, đừng tin hoàn toàn vào con số AI đưa ra. Hãy đối chiếu trực tiếp với bảng giá công khai trên tài liệu chính thức của nhà cung cấp để đảm bảo công thức tính toán là chính xác.",
+        "Đối với những người làm kinh doanh, marketing tự build app (vibe coder), việc đọc hiểu từng dòng code để xác nhận hoàn thành là điều không khả thi. Code chỉ là phần ngọn, phần gốc rễ nằm ở bản kế hoạch (Plan) và bản đặc tả (SPEC). Hãy dành thời gian duyệt thật kỹ hai tài liệu này.",
+        "Nếu bạn đảm bảo bản SPEC đã mô tả chính xác vấn đề, luồng người dùng và định nghĩa hoàn thành, AI sẽ tự động sinh ra những dòng code đáp ứng đúng yêu cầu đó. Khi kết quả đầu ra không như ý, thay vì cố gắng sửa code, hãy quay lại kiểm tra và điều chỉnh các hướng dẫn bằng ngôn ngữ tự nhiên trong bản đặc tả."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Không biết code thì làm sao biết ứng dụng đã đạt định nghĩa hoàn thành?",
+      "a": "Bạn không cần đọc code để biết ứng dụng đã xong hay chưa. Hãy tập trung duyệt kỹ bản đặc tả (SPEC) và tự tay trải nghiệm sản phẩm dưới góc độ người dùng cuối. Nếu ứng dụng chạy mượt mà và đáp ứng đủ các tiêu chí trong SPEC, nó đã hoàn thành."
+    },
+    {
+      "q": "Làm thế nào để ngăn AI tự ý thêm tính năng ngoài dự kiến?",
+      "a": "Bạn cần định nghĩa rõ ràng mục \"Những điều không làm\" (Out of Scope) ngay trong tài liệu hướng dẫn ban đầu. Khi AI có giới hạn cụ thể, nó sẽ tập trung giải quyết luồng tính năng chính thay vì lan man sang các ý tưởng khác."
+    },
+    {
+      "q": "AI có thể tự kiểm tra xem sản phẩm đã hoàn thành chưa không?",
+      "a": "AI không thể tự thao tác trên ứng dụng để kiểm thử (test) thay bạn. Tuy nhiên, bạn có thể yêu cầu AI đóng vai trò QA để viết ra các kịch bản kiểm thử chi tiết, sau đó bạn sẽ là người thực thi các kịch bản đó trên giao diện thực tế."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Atlassian: Definition of Done",
+      "url": "https://www.atlassian.com/agile/software-development/definition-of-done"
+    },
+    {
+      "label": "Scrum Guide",
+      "url": "https://scrumguides.org/scrum-guide.html"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/spec",
+    "thuat-ngu/mvp",
+    "huong-dan/quy-trinh-spec-ticket-build",
+    "hoi-dap/kiem-tra-ket-qua-ai"
+  ],
+  "ideas": [
+    "boilerplate-lam-saas-nhanh"
+  ],
+  "cover": {
+    "src": "/cam-nang/thuat-ngu/dinh-nghia-hoan-thanh-cover.webp",
+    "alt": "Con dấu tích xanh trên trang giấy trắng",
+    "caption": "Xác định rõ tiêu chí nghiệm thu để tránh lan man tính năng",
+    "width": 1280,
+    "height": 853,
+    "credit": "Ảnh: Pezibear / Pixabay",
+    "creditUrl": "https://pixabay.com/photos/letter-envelope-flowers-stamps-1390463/"
+  }
+}

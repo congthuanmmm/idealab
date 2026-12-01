@@ -39,7 +39,7 @@
       ],
       "image": {
         "src": "/cam-nang/thuat-ngu/mcp-2.webp",
-        "alt": "Robot AI với tay lấy chìa khoá, bảo vệ cầm khiên chặn lại trước két sắt",
+        "alt": "Hình minh hoạ bảo mật dữ liệu và mã nguồn trên màn hình máy tính",
         "caption": "Quản trị bảo mật và lưu trữ mã khóa an toàn là yếu tố sống còn khi cấp quyền cho AI.",
         "width": 1376,
         "height": 768
@@ -102,9 +102,11 @@
   ],
   "cover": {
     "src": "/cam-nang/thuat-ngu/mcp-cover.webp",
-    "alt": "Robot AI cắm một phích cắm chung vào hub nối tới lịch, cơ sở dữ liệu, email, thanh toán và bảng tính",
-    "caption": "MCP hoạt động như một cầu nối giúp AI Agent tương tác trực tiếp với các phần mềm.",
-    "width": 1376,
-    "height": 768
+    "alt": "Hệ thống dây cáp mạng màu cam cắm vào máy chủ",
+    "caption": "Cổng kết nối tiêu chuẩn giúp máy móc giao tiếp mượt mà",
+    "width": 1280,
+    "height": 853,
+    "credit": "Ảnh: blickpixel / Pixabay",
+    "creditUrl": "https://pixabay.com/photos/it-server-server-cabinet-network-838379/"
   }
 }

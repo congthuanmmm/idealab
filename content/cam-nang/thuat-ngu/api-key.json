@@ -1,0 +1,112 @@
+{
+  "status": "published",
+  "title": "API key là gì? Phân biệt Public key và Secret key",
+  "description": "API key là gì? Hướng dẫn cách phân biệt public key, secret key và 4 nguyên tắc sống còn để bảo mật mã khoá khi làm việc với AI Agent.",
+  "answer": "API key là một đoạn mã đặc biệt đóng vai trò như chìa khoá để các phần mềm hoặc AI agent giao tiếp và trao đổi dữ liệu với nhau. Trong đó, public key giống như số tài khoản ngân hàng có thể công khai, còn secret key (private key) chính là mật khẩu bắt buộc phải bảo mật tuyệt đối.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "API key là gì và cách hoạt động",
+      "paragraphs": [
+        "API key là một chuỗi ký tự độc nhất được các nền tảng phần mềm cung cấp để xác thực danh tính của người dùng hoặc ứng dụng đang gọi đến hệ thống của họ. Bạn có thể hình dung API key giống như một chiếc thẻ từ mở cửa phòng khách sạn. Khi bạn quẹt thẻ, hệ thống sẽ biết bạn là ai và bạn được phép truy cập vào những khu vực nào.",
+        "Trong bối cảnh tự làm app bằng AI, API key là cầu nối bắt buộc để AI Agent có thể thay bạn làm việc trên các nền tảng khác. Thay vì bạn phải tự đăng nhập vào từng trang web để thao tác, bạn chỉ cần cấp API key cho AI. Từ đó, AI có thể tự động chui vào hệ thống để lấy dữ liệu hoặc thực thi lệnh.",
+        "Ví dụ, khi bạn yêu cầu AI tổng hợp doanh thu bán vé sự kiện, Agent sẽ dùng API key của Luma để lấy danh sách người đăng ký và dùng API key của Stripe để đối chiếu số tiền thực nhận. Quá trình này diễn ra tự động thông qua các cổng giao tiếp mà không cần bạn can thiệp thủ công."
+      ]
+    },
+    {
+      "heading": "Phân biệt Public key và Secret key",
+      "paragraphs": [
+        "Hệ thống API thường sử dụng hai loại khoá chính là public key (khoá công khai) và secret key (khoá bí mật, hay còn gọi là private key). Việc hiểu rõ chức năng của từng loại khoá sẽ giúp bạn thiết lập ứng dụng hoạt động trơn tru mà không bị rò rỉ dữ liệu quan trọng.",
+        "Public key hoạt động giống như số tài khoản ngân hàng của bạn. Bất kỳ ai cũng có quyền biết địa chỉ này để gửi dữ liệu hoặc chuyển tiền vào hệ thống cho bạn. Bạn có thể để lộ public key trên mã nguồn frontend (giao diện người dùng) mà không sợ bị tấn công hay mất mát tài sản.",
+        "Ngược lại, secret key chính là mật khẩu đăng nhập ngân hàng. Bất cứ ai nắm được secret key đều có toàn quyền kiểm soát, thay đổi dữ liệu hoặc tiêu tiền trong tài khoản của bạn. Do đó, secret key bắt buộc phải được giấu kín ở phía backend (máy chủ) và tuyệt đối không được chia sẻ công khai. Lưu ý rằng không phải nền tảng nào cũng có cả hai loại khoá này, một số công cụ chỉ cung cấp duy nhất một secret key."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/api-key-1.webp",
+        "alt": "Minh hoạ sự khác biệt giữa public key và secret key",
+        "caption": "Public key có thể công khai, nhưng secret key phải giấu kín.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Lấy API key ở đâu và tiêu chí chọn phần mềm",
+      "paragraphs": [
+        "Để lấy API key, bạn thường phải đăng nhập vào phần mềm, tìm đến mục Cài đặt (Settings) và chọn phần Developer hoặc API. Tại đây, hệ thống sẽ cho phép bạn tạo ra các mã khoá bảo mật mới. Mỗi khi tạo xong, nền tảng thường chỉ hiển thị secret key một lần duy nhất, bạn cần sao chép và lưu trữ ngay lập tức.",
+        "Khi xây dựng sản phẩm công nghệ, việc ưu tiên chọn các phần mềm có hỗ trợ cổng API là yếu tố sống còn. Chỗ nào không mở được API, chỗ đó bạn sẽ phải làm thủ công bằng tay. Nếu một công cụ SaaS không có API, điều đó chứng tỏ họ không tập trung vào giới lập trình viên hoặc công nghệ của họ đã bị tụt hậu so với thời đại AI Agent.",
+        "Do đó, trước khi quyết định trả phí sử dụng bất kỳ nền tảng nào lâu dài, thao tác đầu tiên là hãy kiểm tra xem họ có tài liệu API (API Documentation) hay không. Đây là nền tảng để bạn tự động hoá luồng công việc sau này."
+      ]
+    },
+    {
+      "heading": "Các cấp độ lưu trữ API key an toàn",
+      "paragraphs": [
+        "Rất nhiều người mới làm app thường lưu API key vào Notepad, Google Keep, Apple Notes hoặc thậm chí viết ra giấy. Đây là cách làm cực kỳ rủi ro. Các ứng dụng ghi chú thường đồng bộ dữ liệu lên cloud, nếu tài khoản bị hack, bạn sẽ mất toàn bộ mã khoá của các dự án quan trọng.",
+        "Cấp độ lưu trữ cơ bản nhất dành cho các dự án nhỏ là sử dụng file .env (Environment Variables) ngay trên máy tính cá nhân. File này chứa các biến môi trường và được cấu hình để không đẩy lên mã nguồn chung. Cách này nhanh, tiện lợi và AI Agent có thể tự động đọc dữ liệu mà không cần hỏi quyền liên tục.",
+        "Đối với các dự án thực tế (production) có chứa dữ liệu người dùng hoặc liên quan đến tài chính, bạn phải dùng các lớp bảo mật cao hơn. Bạn nên lưu key trên các trình quản lý mật khẩu như 1Password hoặc các dịch vụ cloud như Vercel, GitHub Secrets, AWS. Khi dùng các công cụ này, mỗi lần AI Agent muốn lấy API key, hệ thống sẽ yêu cầu bạn xác thực bằng vân tay hoặc mật khẩu chủ."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/api-key-2.webp",
+        "alt": "Giao diện lưu trữ API key an toàn trên Vercel",
+        "caption": "Quản lý biến môi trường (Environment Variables) trên Vercel.",
+        "width": 1440,
+        "height": 900,
+        "credit": "Ảnh chụp màn hình: vercel.com",
+        "creditUrl": "https://vercel.com/docs/projects/environment-variables"
+      }
+    },
+    {
+      "heading": "Bốn nguyên tắc sống còn khi làm việc với AI Agent",
+      "paragraphs": [
+        "Nguyên tắc gốc khi làm việc với AI là không bao giờ giao giá trị thật của secret key một cách hớ hênh. Dưới đây là 4 luật bạn bắt buộc phải tuân thủ để không bị đánh cắp dữ liệu khi code app bằng AI.",
+        "Thứ nhất, tuyệt đối không dán secret key trực tiếp vào khung chat. Khi bạn gõ mã khoá vào ô chat và nhấn Enter, chuỗi ký tự đó ngay lập tức bị đẩy lên system prompt và lưu trữ trên cloud của nhà cung cấp AI. Key của bạn đã chính thức bị lộ.",
+        "Thứ hai, không yêu cầu Agent in (print) giá trị của key ra màn hình terminal hoặc log. Kẻ xấu có thể lợi dụng lỗ hổng để lừa AI in mã khoá bảo mật ra ngoài. Thứ ba, luôn quét mã nguồn trước khi đẩy lên GitHub. Ngay cả khi đó là một kho lưu trữ riêng tư (private repo), bạn vẫn phải dọn sạch các file chứa key. Rất nhiều trường hợp vô tình chuyển repo từ private sang public và bị hacker quét lấy key chỉ trong vài giây.",
+        "Cuối cùng, nếu nghi ngờ hoặc chắc chắn API key đã bị lộ, bạn phải thực hiện thao tác rotate key (xoay vòng khoá) ngay lập tức. Hãy vào nền tảng gốc, xoá hoặc vô hiệu hoá key cũ và tạo ra một key hoàn toàn mới để thay thế."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "AI agent có tự tạo được API key không?",
+      "a": "AI agent có thể tự tạo API key mới nếu trước đó nó đã được bạn cấp quyền truy cập vào tài khoản quản trị thông qua một API key gốc. Tuy nhiên, ở bước khởi tạo đầu tiên của một nền tảng mới, bạn vẫn phải tự đăng nhập và lấy key thủ công."
+    },
+    {
+      "q": "Lỡ dán secret key vào khung chat AI thì phải làm sao?",
+      "a": "Khi đã dán secret key vào khung chat, mã khoá đó được xem như đã bị lộ trên máy chủ của nhà cung cấp AI. Bạn cần vào ngay phần cài đặt API của nền tảng đó, xoá key cũ đi và tạo một key mới (rotate key)."
+    },
+    {
+      "q": "Lưu API key ở file .env có đủ an toàn không?",
+      "a": "File .env đủ an toàn cho các dự án cá nhân chạy trên máy tính cục bộ (localhost), miễn là bạn nhớ đưa file này vào .gitignore để không đẩy lên GitHub. Với dự án thực tế có dữ liệu nhạy cảm, bạn nên dùng Vercel Environment Variables hoặc 1Password."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Tài liệu Vercel Environment Variables",
+      "url": "https://vercel.com/docs/projects/environment-variables"
+    },
+    {
+      "label": "Tài liệu GitHub REST API",
+      "url": "https://docs.github.com/en/rest"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/mcp",
+    "huong-dan/bao-mat-api-key-voi-ai-agent",
+    "thuat-ngu/uat-production",
+    "hoi-dap/kiem-tra-ket-qua-ai"
+  ],
+  "ideas": [
+    "boilerplate-lam-saas-nhanh"
+  ],
+  "cover": {
+    "src": "/cam-nang/thuat-ngu/api-key-cover.webp",
+    "alt": "Ổ khóa đồng thau cổ điển trên nền gỗ",
+    "caption": "Bảo vệ dữ liệu hệ thống bằng các lớp khóa bảo mật",
+    "width": 1600,
+    "height": 1066,
+    "credit": "Ảnh: Harri Hofer / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/barred-wooden-door-9554231/"
+  }
+}

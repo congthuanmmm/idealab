@@ -14,7 +14,7 @@
       ],
       "image": {
         "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-1.webp",
-        "alt": "Người không biết code lắp app từ các khối màu cùng robot AI, bức tường code đổ sau lưng",
+        "alt": "Trang chủ của công cụ lập trình AI Cursor",
         "caption": "Không cần biết code sâu, bạn vẫn tự làm được công cụ nội bộ nhờ AI.",
         "width": 1376,
         "height": 768
@@ -37,7 +37,7 @@
       ],
       "image": {
         "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-2.webp",
-        "alt": "Cán cân so chồng tiền thuê bao hằng tháng với một app tự làm",
+        "alt": "Biểu đồ tài chính và phân tích chi phí",
         "caption": "Chi phí duy trì và mức độ sử dụng là những yếu tố cốt lõi quyết định việc nên tự xây dựng hay đi thuê.",
         "width": 1376,
         "height": 768
@@ -104,9 +104,11 @@
   ],
   "cover": {
     "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-cover.webp",
-    "alt": "Ngã rẽ giữa ôm chồng hoá đơn thuê phần mềm và tự build app cùng robot AI",
-    "caption": "Sự phát triển của AI đang thay đổi bài toán tự build hay thuê phần mềm SaaS.",
-    "width": 1376,
-    "height": 768
+    "alt": "Chùm chìa khóa đặt cạnh mô hình ngôi nhà",
+    "caption": "Cân nhắc giữa việc tự sở hữu công cụ hay đi thuê dịch vụ ngoài",
+    "width": 1600,
+    "height": 1067,
+    "credit": "Ảnh: Jakub Zerdzicki / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/miniature-houses-and-keys-symbolize-real-estate-choices-34134899/"
   }
 }

@@ -30,7 +30,7 @@
       ],
       "image": {
         "src": "/cam-nang/huong-dan/viet-spec-voi-ai-1.webp",
-        "alt": "Robot AI biến mớ ghi chú, tin nhắn và ghi âm lộn xộn thành một tài liệu gọn gàng",
+        "alt": "Trang chủ giới thiệu công cụ AI ChatGPT của OpenAI.",
         "caption": "Sử dụng các công cụ AI như ChatGPT để tổng hợp dữ liệu thô và tự động sinh tài liệu Spec.",
         "width": 1376,
         "height": 768
@@ -98,9 +98,11 @@
   ],
   "cover": {
     "src": "/cam-nang/huong-dan/viet-spec-voi-ai-cover.webp",
-    "alt": "Founder và robot AI phác thảo wireframe app trên bảng trắng trước khi code",
-    "caption": "Viết đặc tả sản phẩm (Spec) rõ ràng là bước đệm quan trọng trước khi bắt tay vào code cùng AI.",
-    "width": 1376,
-    "height": 768
+    "alt": "Chiếc máy đánh chữ cổ điển với tờ giấy trắng",
+    "caption": "Tổng hợp ý tưởng thành văn bản chỉn chu nhờ sự hỗ trợ thông minh",
+    "width": 1600,
+    "height": 1014,
+    "credit": "Ảnh: NEOSiAM 18+ / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/empty-printer-paper-in-typewriter-592675/"
   }
 }
