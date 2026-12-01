@@ -11,7 +11,16 @@
         "Quyết định tự làm phần mềm hay đi thuê từng phụ thuộc hoàn toàn vào năng lực công nghệ. Việc không biết lập trình khiến nhiều ý tưởng tối ưu quy trình bị bỏ ngỏ. Bạn buộc phải phụ thuộc vào đội ngũ kỹ thuật hoặc chấp nhận trả tiền thuê các phần mềm có sẵn trên thị trường dù chúng không thực sự vừa vặn với nhu cầu.",
         "Trí tuệ nhân tạo đã thay đổi hoàn toàn luật chơi. Bạn có thể đóng vai trò là một kỹ sư phần mềm bằng cách sử dụng các công cụ AI hỗ trợ viết code để biến ý tưởng thành sản phẩm thực tế. Một bài toán rõ ràng có thể được thử nghiệm và tạo ra phiên bản đầu tiên chỉ trong vài giờ làm việc.",
         "Điều quan trọng nhất là thiết lập môi trường làm việc chuẩn. Khi bạn đã làm quen với Terminal (giao diện dòng lệnh) và biết cách giao tiếp với AI, bạn đã sẵn sàng để bắt đầu chế tạo. Sự thiếu hụt kiến thức lập trình truyền thống không còn là lý do để trì hoãn việc tự xây dựng công cụ cho riêng mình."
-      ]
+      ],
+      "image": {
+        "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-1.webp",
+        "alt": "Trang chủ của công cụ lập trình AI Cursor",
+        "caption": "Không cần biết code sâu, bạn vẫn tự làm được công cụ nội bộ nhờ AI.",
+        "width": 1600,
+        "height": 1066,
+        "credit": "Ảnh: cottonbro studio / Pexels",
+        "creditUrl": "https://www.pexels.com/photo/woman-in-black-hoodie-using-a-laptop-5473309/"
+      }
     },
     {
       "heading": "Tư duy người chế tạo (Builder Mindset)",
@@ -27,7 +36,16 @@
         "Không phải mọi phần mềm đều cần tự xây dựng từ đầu. Việc tự build chỉ thực sự mang lại giá trị khi thỏa mãn các điều kiện cốt lõi: công cụ đó được sử dụng thường xuyên, nằm trong luồng công việc chính, chi phí duy trì hàng tháng quá cao và tính năng hiện tại không hoàn toàn phù hợp.",
         "Một ví dụ điển hình là các công cụ nhận diện giọng nói. Dù phải trả phí thuê bao đắt đỏ hàng tháng, nhiều nền tảng SaaS vẫn không hỗ trợ tốt tiếng Việt. Bằng cách dùng AI để tự xây dựng giải pháp thay thế, chi phí vận hành có thể giảm xuống gần 10 lần, đồng thời giải quyết triệt để rào cản ngôn ngữ.",
         "Thuê phần mềm (subscription) mang lại sự tiện lợi tức thì nhưng tạo ra gánh nặng chi phí dài hạn. Ngược lại, việc tự xây dựng mang lại tài sản sở hữu thực sự. Những sản phẩm nội bộ này ban đầu giải quyết bài toán cá nhân, nhưng về sau hoàn toàn có thể trở thành sản phẩm chiến lược để thương mại hóa."
-      ]
+      ],
+      "image": {
+        "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-2.webp",
+        "alt": "Biểu đồ tài chính và phân tích chi phí",
+        "caption": "Chi phí duy trì và mức độ sử dụng là những yếu tố cốt lõi quyết định việc nên tự xây dựng hay đi thuê.",
+        "width": 1600,
+        "height": 1060,
+        "credit": "Ảnh: Lukas Blazek / Pexels",
+        "creditUrl": "https://www.pexels.com/photo/notebook-and-charts-669613/"
+      }
     },
     {
       "heading": "Biến khoảng trống chi phí thành cơ hội kinh doanh",
@@ -87,5 +105,14 @@
   "ideas": [
     "boilerplate-lam-saas-nhanh",
     "chatbot-ai-cho-website"
-  ]
+  ],
+  "cover": {
+    "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-cover.webp",
+    "alt": "Màn hình máy tính hiển thị mã nguồn lập trình",
+    "caption": "Sự phát triển của AI đang thay đổi bài toán tự build hay thuê phần mềm SaaS.",
+    "width": 1600,
+    "height": 1200,
+    "credit": "Ảnh: Syirwan Ainu / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/line-of-code-on-laptop-screen-27427258/"
+  }
 }

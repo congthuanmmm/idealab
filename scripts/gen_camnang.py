@@ -29,11 +29,11 @@ Quy tắc nội dung:
 - related: 3-5 mục chọn trong danh sách hợp lệ: {", ".join(VALID)}
 - ideas: 0-2 slug ngách IdeaLab thật sự liên quan, chọn trong: {json.dumps(IDEAS, ensure_ascii=False)}
 - sources: 1-3 link tài liệu chính thức có thật (vd https://modelcontextprotocol.io). Không thêm link Build to Own.
-Quy tắc ảnh (3 ảnh: cover + 2 ảnh trong bài, ít nhất 2 ảnh là "cartoon"):
-- kind "cartoon": cảnh hoạt hình kiểu meme vui, bám sát ý của section. scene: mô tả cảnh bằng tiếng Anh (nhân vật gốc, hành động, biểu cảm, bối cảnh). caption: câu meme tiếng Việt <= 9 từ, hài hước, đúng ý bài (sẽ được chèn lên ảnh). Không dùng nhân vật có bản quyền.
-- kind "photo": ảnh chụp thật từ Pexels. query: từ khoá tiếng Anh 2-4 từ.
-- alt: mô tả ảnh tiếng Việt.
-Trả về JSON object: {{"title","description"(140-160 ký tự),"answer","sections":[{{"heading","paragraphs":[],"bullets":[]}}],"faq":[{{"q","a"}}],"related":[],"ideas":[],"sources":[{{"label","url"}}],"cover":{{"kind","scene","caption","query","alt"}},"images":[{{"section"(index từ 0),"kind","scene","caption","query","alt"}}]}}"""
+Quy tắc ảnh (3 ảnh: cover + 2 ảnh trong bài, ít nhất 1 ảnh là "screenshot" nếu chủ đề có công cụ/trang web công khai liên quan):
+- kind "screenshot": chụp màn hình thật một trang công khai minh hoạ đúng section (trang docs chính thức, trang sản phẩm, trang directory...). url: link có thật, ổn định, không cần đăng nhập.
+- kind "photo": ảnh chụp thật từ Pexels/Pixabay. query: từ khoá tiếng Anh 2-4 từ, cụ thể, hợp section (vd "developer laptop code", "team whiteboard planning").
+- caption: chú thích ngắn tiếng Việt cho ảnh. alt: mô tả ảnh tiếng Việt.
+Trả về JSON object: {{"title","description"(140-160 ký tự),"answer","sections":[{{"heading","paragraphs":[],"bullets":[]}}],"faq":[{{"q","a"}}],"related":[],"ideas":[],"sources":[{{"label","url"}}],"cover":{{"kind","url","query","caption","alt"}},"images":[{{"section"(index từ 0),"kind","url","query","caption","alt"}}]}}"""
 
 REVIEW = """Bạn là biên tập viên trưởng, khó tính, kiểm duyệt bài trước khi đăng lên IdeaLab. Đọc tiêu đề và bài (JSON). Chấm theo tiêu chí:
 1. Bài đi thẳng vào chủ đề tiêu đề? Có section, đoạn, câu nào lạc đề hoặc không giúp hiểu chủ đề không? (lỗi nặng)
@@ -41,7 +41,7 @@ REVIEW = """Bạn là biên tập viên trưởng, khó tính, kiểm duyệt b�
 3. Ví dụ từ khóa học (ghi âm cuộc họp, case study...) có bị dùng quá 1 lần hoặc làm trục bài không? (lỗi nặng)
 4. Thông tin kỹ thuật có sai, mơ hồ, bịa số liệu không?
 5. answer có trả lời thẳng tiêu đề không? FAQ có sát chủ đề không?
-6. Ảnh (scene/caption/query) có hợp với section và chủ đề không? Caption có tự nhiên, vui không?
+6. Ảnh (url/query/caption) có hợp với section và chủ đề không? url screenshot có phải trang công khai có thật không?
 7. Có nêu tên người, dấu —, câu sáo rỗng không?
 Trả về JSON: {"pass": true/false, "score": 1-10, "issues": [{"where": "...", "problem": "...", "fix": "..."}]}. pass=true chỉ khi score >= 8 và không có lỗi nặng."""
 

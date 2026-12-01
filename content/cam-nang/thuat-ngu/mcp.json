@@ -11,7 +11,16 @@
         "Khi làm việc với AI, rào cản lớn nhất là AI thường thiếu ngữ cảnh thực tế từ các công cụ bạn đang sử dụng hàng ngày. Trước đây, lập trình viên sử dụng API để các phần mềm giao tiếp với nhau. Hiện tại, MCP (Model Context Protocol) ra đời như một chuẩn giao tiếp mới, bọc bên ngoài API nhưng được tối ưu riêng cho AI Agent.",
         "Cách phân biệt rất đơn giản: Giao diện người dùng dành cho người dùng phổ thông, API dành cho lập trình viên xây dựng hệ thống, còn MCP dành cho AI Agent. Khi một phần mềm hỗ trợ cổng MCP, AI có thể trực tiếp chui vào hệ thống đó để đọc dữ liệu, tìm kiếm thông tin hoặc ghi đè dữ liệu mới theo lệnh của bạn.",
         "Điều này thay đổi hoàn toàn cách chúng ta tương tác với máy tính. Thay vì bạn phải tự đăng nhập vào hàng loạt nền tảng để trích xuất báo cáo, một AI Agent được cấp quyền qua MCP sẽ tự động làm việc đó trong nền một cách chính xác."
-      ]
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/mcp-1.webp",
+        "alt": "Giao diện trang web tài liệu chuẩn giao tiếp Model Context Protocol",
+        "caption": "Trang chủ tài liệu chính thức của Model Context Protocol (MCP).",
+        "width": 1440,
+        "height": 900,
+        "credit": "Ảnh chụp màn hình: modelcontextprotocol.io",
+        "creditUrl": "https://modelcontextprotocol.io/"
+      }
     },
     {
       "heading": "Cơ chế hoạt động của cổng kết nối AI",
@@ -27,7 +36,16 @@
         "Bản chất của MCP vẫn dựa trên việc xác thực qua các mã khóa bảo mật. Khi giao quyền cho AI Agent, quy tắc sống còn là không bao giờ dán trực tiếp mã khóa bí mật vào khung chat. Việc này sẽ khiến mã khóa bị đẩy lên hệ thống máy chủ và có nguy cơ rò rỉ rất cao.",
         "Tùy thuộc vào mức độ quan trọng của dự án, bạn có hai cách lưu trữ mã khóa an toàn. Với các dự án nhỏ chưa có dữ liệu nhạy cảm, bạn có thể lưu mã khóa trong tệp cấu hình môi trường. AI sẽ tự động truy cập tệp này trên máy tính để lấy quyền làm việc.",
         "Đối với hệ thống có dữ liệu khách hàng hoặc liên kết tài chính, hãy sử dụng các phần mềm quản lý mật khẩu chuyên dụng có hỗ trợ giao diện dòng lệnh. Mỗi khi AI muốn lấy dữ liệu qua MCP, hệ thống sẽ yêu cầu bạn xác thực bằng vân tay hoặc mật khẩu gốc. Nếu mã khóa vô tình bị lộ, bạn phải lập tức vô hiệu hóa và tạo mã mới."
-      ]
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/mcp-2.webp",
+        "alt": "Hình minh hoạ bảo mật dữ liệu và mã nguồn trên màn hình máy tính",
+        "caption": "Quản trị bảo mật và lưu trữ mã khóa an toàn là yếu tố sống còn khi cấp quyền cho AI.",
+        "width": 1600,
+        "height": 1066,
+        "credit": "Ảnh: Rafael Minguet Delgado / Pexels",
+        "creditUrl": "https://www.pexels.com/photo/close-up-of-data-transfer-screen-with-keyboard-38117126/"
+      }
     },
     {
       "heading": "Định hướng hành vi của AI bằng Instruction",
@@ -83,5 +101,14 @@
   "ideas": [
     "chatbot-ai-cho-website",
     "cong-cu-tang-truong-mang-xa-hoi"
-  ]
+  ],
+  "cover": {
+    "src": "/cam-nang/thuat-ngu/mcp-cover.webp",
+    "alt": "Hình minh hoạ mạng lưới kết nối trí tuệ nhân tạo với hệ thống máy tính",
+    "caption": "MCP hoạt động như một cầu nối giúp AI Agent tương tác trực tiếp với các phần mềm.",
+    "width": 1600,
+    "height": 1066,
+    "credit": "Ảnh: Tara Winstead / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/robot-pointing-on-a-wall-8386440/"
+  }
 }

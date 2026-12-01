@@ -27,7 +27,16 @@
         "Bước đầu tiên là thu thập dữ liệu thô. Đừng tin vào trí nhớ của bạn sau khi suy nghĩ hoặc thảo luận ý tưởng. Hãy dùng các công cụ chuyển giọng nói thành văn bản để lấy toàn bộ bản ghi. Toàn bộ nội dung lộn xộn này chính là nguồn ngữ cảnh quý giá nhất. Bạn chỉ cần nạp tệp văn bản này vào terminal hoặc giao diện chat của AI để làm cơ sở dữ liệu đầu vào.",
         "Tiếp theo, hãy giao việc cho AI bằng một câu lệnh rõ ràng. Yêu cầu nó đóng vai một chuyên gia phân tích sản phẩm, đọc toàn bộ bản ghi và viết ra Spec theo đúng cấu trúc 5 phần đã nêu. Bạn cũng có thể cung cấp thêm hình ảnh vẽ tay giao diện (mockup) để AI hiểu rõ hơn về mặt thị giác. AI sẽ tổng hợp và trả về một tài liệu mạch lạc chỉ trong vài giây.",
         "Đây là lúc con người tham gia vào chu trình duyệt. Bạn đóng vai trò là người kiểm duyệt, đọc kỹ bản Spec do AI viết. Nếu thấy thiếu ý, bạn chỉ cần chat lại để bổ sung. Ví dụ, bạn có thể yêu cầu thêm quy tắc AI chỉ được trả lời dựa trên tài liệu có sẵn, không tự bịa thông tin. Chỉ khi nào bản Spec thực sự hoàn hảo trên mặt chữ, bạn mới ra lệnh bắt đầu viết code."
-      ]
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/viet-spec-voi-ai-1.webp",
+        "alt": "Trang chủ giới thiệu công cụ AI ChatGPT của OpenAI.",
+        "caption": "Sử dụng các công cụ AI như ChatGPT để tổng hợp dữ liệu thô và tự động sinh tài liệu Spec.",
+        "width": 1600,
+        "height": 1066,
+        "credit": "Ảnh: Sanket  Mishra / Pexels",
+        "creditUrl": "https://www.pexels.com/photo/close-up-of-a-person-holding-a-smartphone-displaying-chatgpt-16461434/"
+      }
     },
     {
       "heading": "Xác định giới hạn dựa trên mục tiêu sản phẩm",
@@ -43,7 +52,16 @@
         "Khi bản Spec đã được chốt, đừng ném toàn bộ cho AI và bảo nó hãy code đi. Một dự án phần mềm cần được chia nhỏ thành các tác vụ (ticket) để dễ quản lý. Hãy yêu cầu AI đọc lại bản Spec vừa duyệt và tự động chia nó thành các đầu việc nhỏ. Mỗi đầu việc tương ứng với một tính năng hoặc một cụm giao diện cần xây dựng.",
         "Bạn có thể yêu cầu AI dán nhãn mức độ ưu tiên cho từng tác vụ. Ví dụ, việc tạo cơ sở dữ liệu và luồng đăng nhập phải làm trước, tính năng đổi màu giao diện làm sau. Quản lý các tác vụ này trên một bảng tiến độ giúp bạn theo dõi công việc rõ ràng, biết được AI đang làm gì, cái nào đã xong và cái nào đang bị lỗi.",
         "Xây dựng thói quen làm việc qua từng tác vụ nhỏ sẽ giúp dự án của bạn không bị vỡ nát. Khi AI hoàn thành một ticket, bạn kiểm tra thực tế trên trình duyệt. Nếu chạy tốt, bạn duyệt và cho AI chuyển sang ticket tiếp theo. Quy trình nhịp nhàng giữa việc chốt Spec, chia tác vụ và nghiệm thu từng phần chính là bí quyết để một người không biết code vẫn có thể tạo ra phần mềm lớn."
-      ]
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/viet-spec-voi-ai-2.webp",
+        "alt": "Trang GitHub Issues dùng để chia spec thành ticket",
+        "caption": "Mỗi phần của spec nên trở thành một issue/ticket riêng để AI làm từng việc nhỏ.",
+        "width": 1440,
+        "height": 900,
+        "credit": "Ảnh chụp màn hình: github.com",
+        "creditUrl": "https://github.com/features/issues"
+      }
     }
   ],
   "faq": [
@@ -79,5 +97,14 @@
   "ideas": [
     "boilerplate-lam-saas-nhanh",
     "chatbot-ai-cho-website"
-  ]
+  ],
+  "cover": {
+    "src": "/cam-nang/huong-dan/viet-spec-voi-ai-cover.webp",
+    "alt": "Người lập trình viên đang ghi chú kế hoạch phát triển phần mềm trước màn hình máy tính.",
+    "caption": "Viết đặc tả sản phẩm (Spec) rõ ràng là bước đệm quan trọng trước khi bắt tay vào code cùng AI.",
+    "width": 1600,
+    "height": 1066,
+    "credit": "Ảnh: cottonbro studio / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/sticky-notes-on-the-task-board-wall-6804093/"
+  }
 }
