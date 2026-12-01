@@ -147,7 +147,10 @@ if __name__ == "__main__":
         for n, j in enumerate(jobs):
             path = ROOT / "content/cam-nang" / j["group"] / f"{j['slug']}.json"
             e = json.load(open(path))
-            q = j["cover"]["query"]
+            q = j["cover"].get("query")
+            if not q:
+                print("skip cover (chưa có kế hoạch ảnh, chạy --replan trước)", j["slug"], flush=True)
+                continue
             hit = (pixabay(q, used) or pexels(q, used)) if n % 3 == 2 else (pexels(q, used) or pixabay(q, used))
             hit = hit or pexels(" ".join(q.split()[:2]), used)
             raw, credit, url = hit; used.add(url)
