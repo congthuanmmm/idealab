@@ -107,7 +107,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
               <div key={h} className="rounded-xl border border-border bg-card p-5">
                 <h3 className="text-sm font-bold">{h}</h3>
                 <div className="mt-3 flex flex-wrap gap-2">
-                  {ks.map((k) => <span key={k} className="rounded-md bg-background px-2 py-1 text-xs">{k}</span>)}
+                  {ks.map((k) => <span key={k} className="rounded-md border border-border bg-background px-2 py-1 text-xs">{k}</span>)}
                 </div>
               </div>
             ))}
@@ -118,7 +118,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           <h2 className="text-lg font-bold">Ghé thăm từng sản phẩm</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {products.map((p) => (
-              <div key={p.slug} className="flex flex-col rounded-xl border border-border bg-card p-4">
+              <div key={p.slug} className="flex animate-fade-in flex-col rounded-xl border border-border bg-card p-4 transition hover:border-foreground/40">
                 <div className="flex items-center gap-3">
                   <ProductIcon src={p.iconPath} name={p.name} size={40} />
                   <div>

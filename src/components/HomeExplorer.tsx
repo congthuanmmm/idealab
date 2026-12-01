@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Idea } from "@/lib/schema";
 import type { ProductWithIdea } from "@/lib/content";
-import { COLOR_BG, PLATFORM_VI, usd } from "@/lib/format";
+import { COLOR_BG, COLOR_CARD, PLATFORM_VI, usd } from "@/lib/format";
 import { ProductTable } from "./ProductTable";
 
 type IdeaCard = Pick<Idea, "slug" | "title" | "tagline" | "emoji" | "color" | "platform" | "keywords"> & { topRevenue: number; count: number };
@@ -31,7 +31,7 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
   return (
     <>
       <div className="mx-auto mt-8 max-w-xl">
-        <label className="flex items-center gap-2 rounded-xl border border-border bg-card px-4 py-3 shadow-sm focus-within:border-foreground">
+        <label className="flex items-center gap-2 rounded-xl border border-input bg-card px-4 py-3 shadow-sm transition focus-within:border-foreground/50 focus-within:ring-[3px] focus-within:ring-foreground/10">
           <span aria-hidden className="text-muted">⌕</span>
           <input
             value={q}
@@ -46,8 +46,13 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
       <section id="y-tuong" className="mt-14 scroll-mt-6">
         <h2 className="text-lg font-bold">{shownIdeas.length} ý tưởng có doanh thu thật</h2>
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {shownIdeas.map((i) => (
-            <Link key={i.slug} href={`/y-tuong/${i.slug}`} className="group rounded-xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:shadow-md">
+          {shownIdeas.map((i, n) => (
+            <Link
+              key={i.slug}
+              href={`/y-tuong/${i.slug}`}
+              style={{ "--streak-delay": `${n * 0.6}s` } as React.CSSProperties}
+              className={`streak group animate-fade-in rounded-xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:border-foreground/40 hover:shadow-md ${COLOR_CARD[i.color]}`}
+            >
               <div className="flex items-start gap-3">
                 <span className={`grid size-11 shrink-0 place-items-center rounded-lg text-2xl ${COLOR_BG[i.color]}`}>{i.emoji}</span>
                 <div className="min-w-0">
@@ -56,9 +61,9 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
                 </div>
               </div>
               <div className="mt-4 flex flex-wrap gap-2 text-xs">
-                <span className="rounded border border-border px-2 py-0.5">{PLATFORM_VI[i.platform]}</span>
-                <span className="rounded border border-border px-2 py-0.5">{i.count} sản phẩm</span>
-                <span className="rounded border border-border px-2 py-0.5">Top 1: {usd(i.topRevenue)}/tháng</span>
+                <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">{PLATFORM_VI[i.platform]}</span>
+                <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">{i.count} sản phẩm</span>
+                <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">Top 1: {usd(i.topRevenue)}/tháng</span>
               </div>
             </Link>
           ))}
@@ -71,11 +76,11 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
           <h2 className="text-lg font-bold">Top sản phẩm</h2>
           <div className="flex flex-wrap gap-2 text-xs">
             {(["all", "app", "saas"] as const).map((k) => (
-              <button key={k} onClick={() => setKind(k)} className={`rounded-md border px-3 py-1 ${kind === k ? "border-foreground bg-foreground text-background" : "border-border bg-card"}`}>
+              <button key={k} onClick={() => setKind(k)} className={`rounded-md border px-3 py-1 transition active:scale-95 ${kind === k ? "border-foreground bg-foreground text-background" : "border-input bg-card hover:border-foreground/40"}`}>
                 {k === "all" ? "Tất cả" : k === "app" ? "App" : "SaaS"}
               </button>
             ))}
-            <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="rounded-md border border-border bg-card px-2 py-1" aria-label="Sắp xếp">
+            <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="rounded-md border border-input bg-card px-2 py-1" aria-label="Sắp xếp">
               <option value="revenue">Theo revenue</option>
               <option value="traffic">Theo traffic</option>
             </select>

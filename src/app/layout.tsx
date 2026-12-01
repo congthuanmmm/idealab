@@ -9,6 +9,8 @@ const inconsolata = Inconsolata({
   subsets: ["latin", "vietnamese"],
 });
 
+const THEME_SCRIPT = `try{if(localStorage.getItem("theme")==="light")document.documentElement.classList.remove("dark")}catch(e){}`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: "IdeaLab - Ý tưởng app & SaaS có doanh thu thật", template: "%s | IdeaLab" },
@@ -19,7 +21,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi">
+    <html lang="vi" className="dark" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className={`${inconsolata.variable} antialiased min-h-screen`}>
         {children}
         <footer className="mt-24 border-t border-border bg-card">

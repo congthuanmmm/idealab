@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
   return (
@@ -11,6 +12,7 @@ export function Header() {
         <Link href="/#y-tuong" className="text-muted hover:text-foreground">Ý tưởng</Link>
         <Link href="/#top-san-pham" className="text-muted hover:text-foreground">Top sản phẩm</Link>
         <Link href="/phuong-phap" className="text-muted hover:text-foreground">Phương pháp</Link>
+        <ThemeToggle />
       </nav>
     </header>
   );

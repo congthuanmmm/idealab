@@ -1,11 +1,26 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: oklch(0.97 0 0);
   --foreground: oklch(0.2 0 0);
   --card: #ffffff;
   --muted: oklch(0.55 0 0);
   --border: oklch(0.9 0 0);
+  --input: oklch(0.9 0 0);
+  --hover: oklch(0.95 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --muted: oklch(0.708 0 0);
+  --border: oklch(1 0 0 / 0.1);
+  --input: oklch(1 0 0 / 0.15);
+  --hover: oklch(1 0 0 / 0.04);
+  color-scheme: dark;
 }
 
 @theme inline {
@@ -14,8 +29,39 @@
   --color-card: var(--card);
   --color-muted: var(--muted);
   --color-border: var(--border);
+  --color-input: var(--input);
+  --color-hover: var(--hover);
   --font-mono: var(--font-inconsolata), ui-monospace, monospace;
   --font-sans: var(--font-inconsolata), ui-monospace, monospace;
+  --animate-fade-in: fade-in 0.25s ease-out both;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes streak {
+  0%, 18% { background-position: 200% 0; }
+  50%, 53% { background-position: -100% 0; }
+  85%, 100% { background-position: 200% 0; }
+}
+
+.streak { position: relative; overflow: hidden; }
+.streak::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 40%, oklch(1 0 0 / 0.08) 50%, transparent 60%);
+  background-size: 200% 100%;
+  animation: streak 5s ease-in-out infinite;
+  animation-delay: var(--streak-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .streak::after { animation: none; }
+  .animate-fade-in { animation: none; }
 }
 
 body {

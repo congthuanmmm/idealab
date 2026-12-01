@@ -7,7 +7,7 @@ import { VisitButton } from "./VisitButton";
 
 export function ProductTable({ products, from, showIdea = false }: { products: (Product | ProductWithIdea)[]; from: string; showIdea?: boolean }) {
   return (
-    <div className="overflow-x-auto rounded-xl border border-border bg-card">
+    <div className="animate-fade-in overflow-x-auto rounded-xl border border-border bg-card">
       <table className="w-full min-w-[640px] text-left text-sm">
         <thead className="border-b border-border text-xs uppercase tracking-wide text-muted">
           <tr>
@@ -22,7 +22,7 @@ export function ProductTable({ products, from, showIdea = false }: { products: (
         </thead>
         <tbody>
           {products.map((p, i) => (
-            <tr key={p.slug} className="border-b border-border last:border-0 hover:bg-background/60">
+            <tr key={p.slug} className="border-b border-border last:border-0 transition-colors hover:bg-hover">
               <td className="px-3 py-3 text-muted">{i + 1}</td>
               <td className="px-3 py-3">
                 <div className="flex items-center gap-3">

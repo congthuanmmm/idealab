@@ -49,7 +49,7 @@ export default async function ClicksPage({ searchParams }: { searchParams: Promi
         ))}
         <span className="ml-auto self-center text-muted">Tổng: {total}</span>
       </div>
-      {error && <p className="mt-4 rounded-md bg-amber-100 p-3 text-sm">{error}</p>}
+      {error && <p className="mt-4 rounded-md bg-amber-100 p-3 text-amber-800 dark:bg-amber-900/30 dark:text-amber-400 text-sm">{error}</p>}
       <table className="mt-6 w-full rounded-xl border border-border bg-card text-sm">
         <thead className="text-left text-xs uppercase text-muted">
           <tr><th className="p-3">Sản phẩm</th><th className="p-3">Ý tưởng</th><th className="p-3">Link</th><th className="p-3 text-right">Click</th></tr>

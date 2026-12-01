@@ -20,9 +20,7 @@ export default function Home() {
     inLanguage: "vi",
   };
   return (
-    <div className="relative">
-      <div aria-hidden className="pointer-events-none fixed inset-y-0 left-0 hidden w-[calc((100vw-64rem)/2)] bg-gradient-to-b from-sky-100 via-pink-100 to-amber-100 opacity-70 2xl:block" />
-      <div aria-hidden className="pointer-events-none fixed inset-y-0 right-0 hidden w-[calc((100vw-64rem)/2)] bg-gradient-to-b from-emerald-100 via-violet-100 to-orange-100 opacity-70 2xl:block" />
+    <div>
       <Header />
       <main className="mx-auto max-w-5xl px-4">
         <section className="pt-10 text-center">
