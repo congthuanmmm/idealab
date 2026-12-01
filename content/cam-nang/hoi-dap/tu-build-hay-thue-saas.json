@@ -14,12 +14,10 @@
       ],
       "image": {
         "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-1.webp",
-        "alt": "Trang chủ của công cụ lập trình AI Cursor",
+        "alt": "Người không biết code lắp app từ các khối màu cùng robot AI, bức tường code đổ sau lưng",
         "caption": "Không cần biết code sâu, bạn vẫn tự làm được công cụ nội bộ nhờ AI.",
-        "width": 1600,
-        "height": 1066,
-        "credit": "Ảnh: cottonbro studio / Pexels",
-        "creditUrl": "https://www.pexels.com/photo/woman-in-black-hoodie-using-a-laptop-5473309/"
+        "width": 1376,
+        "height": 768
       }
     },
     {
@@ -39,12 +37,10 @@
       ],
       "image": {
         "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-2.webp",
-        "alt": "Biểu đồ tài chính và phân tích chi phí",
+        "alt": "Cán cân so chồng tiền thuê bao hằng tháng với một app tự làm",
         "caption": "Chi phí duy trì và mức độ sử dụng là những yếu tố cốt lõi quyết định việc nên tự xây dựng hay đi thuê.",
-        "width": 1600,
-        "height": 1060,
-        "credit": "Ảnh: Lukas Blazek / Pexels",
-        "creditUrl": "https://www.pexels.com/photo/notebook-and-charts-669613/"
+        "width": 1376,
+        "height": 768
       }
     },
     {
@@ -108,11 +104,9 @@
   ],
   "cover": {
     "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-cover.webp",
-    "alt": "Màn hình máy tính hiển thị mã nguồn lập trình",
+    "alt": "Ngã rẽ giữa ôm chồng hoá đơn thuê phần mềm và tự build app cùng robot AI",
     "caption": "Sự phát triển của AI đang thay đổi bài toán tự build hay thuê phần mềm SaaS.",
-    "width": 1600,
-    "height": 1200,
-    "credit": "Ảnh: Syirwan Ainu / Pexels",
-    "creditUrl": "https://www.pexels.com/photo/line-of-code-on-laptop-screen-27427258/"
+    "width": 1376,
+    "height": 768
   }
 }
