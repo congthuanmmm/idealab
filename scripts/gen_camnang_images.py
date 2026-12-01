@@ -133,6 +133,10 @@ def run(job, force, re_plan):
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     jobs = [json.load(open(p)) for p in sorted(JOBS.glob("*.json")) if not args or p.stem in args]
+    if "--replan" in sys.argv:
+        have = {j["slug"] for j in jobs}
+        jobs += [{"group": c.parent.name, "slug": c.stem, "cover": {}, "images": []}
+                 for c in sorted((ROOT / "content/cam-nang").glob("*/*.json")) if c.stem not in have and (not args or c.stem in args)]
     if "--covers" in sys.argv:
         used = set()
         for j in jobs:
