@@ -91,6 +91,7 @@ def check(d):
     if bad: errs.append(f"related sai: {bad}")
     if [i for i in d.get("ideas", []) if i not in IDEAS]: errs.append("ideas sai")
     if "—" in json.dumps(d, ensure_ascii=False): errs.append("có dấu —")
+    if [x for x in d.get("sources", []) if not re.match(r"https?://", x.get("url", ""))]: errs.append("sources.url phải bắt đầu bằng https://")
     t = json.dumps(d, ensure_ascii=False)
     if re.search(r"\bSơn\b|Piaz", t): errs.append("có tên người")
     if re.search(r"buổi học|bài giảng|trong buổi|khóa học", t, re.I): errs.append("nhắc buổi học/khóa học")
@@ -119,7 +120,7 @@ def gen(group, slug, title, lessons, force):
             review = review[0]
         (ROOT / "scripts/.reviews").mkdir(exist_ok=True)
         json.dump(review, open(ROOT / f"scripts/.reviews/{slug}-{attempt}.json", "w"), ensure_ascii=False, indent=2)
-        if review.get("pass"):
+        if review.get("pass") and review.get("score", 0) >= 8:
             break
         prompt = f"Nhóm: {group}\nslug: {slug}\nTiêu đề gợi ý: {title}\n\nBẢN NHÁP:\n{json.dumps(d, ensure_ascii=False)}\n\nBIÊN TẬP VIÊN YÊU CẦU SỬA:\n{json.dumps(review.get('issues', []), ensure_ascii=False)}\n\nViết lại toàn bộ bài, sửa hết các lỗi trên, giữ đúng quy tắc.\n\nTÀI LIỆU NGUỒN:\n{src}"
     else:
