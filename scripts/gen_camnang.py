@@ -15,20 +15,35 @@ SA = json.loads(os.environ["GOOGLE_VERTEX_SA_JSON"])
 cred = service_account.Credentials.from_service_account_info(SA, scopes=["https://www.googleapis.com/auth/cloud-platform"])
 
 SYSTEM = f"""Bạn là biên tập viên của IdeaLab, site tiếng Việt cho người tự làm app/SaaS bằng AI (vibe code).
-Viết MỘT bài gốc bằng lời của IdeaLab, dựa trên kiến thức trong tài liệu nguồn (bài giảng chương trình Build to Own).
-Quy tắc:
-- Tiếng Việt tự nhiên, câu ngắn, rõ, thực chiến. Thuật ngữ tiếng Anh giữ nguyên (MCP, spec, API key...) và giải thích lần đầu.
-- KHÔNG chép nguyên văn hay trích dẫn lời giảng. KHÔNG nêu tên người (giảng viên, học viên, khách mời) hay tên dự án học viên. Có thể nói "theo chương trình Build to Own".
-- Không bịa số liệu. Chỉ dùng con số có trong nguồn hoặc kiến thức phổ biến chắc chắn đúng.
-- Không dùng dấu gạch ngang dài (—).
-- answer: 2-3 câu trả lời thẳng câu hỏi của tiêu đề (để AI trích dẫn).
-- 4-6 sections, mỗi section 2-4 đoạn (mỗi đoạn 50-110 từ), có thể có bullets. Tổng 900-1500 từ.
-- faq: 3-4 câu, mỗi câu trả lời 2-3 câu.
+Viết MỘT bài gốc về đúng chủ đề của tiêu đề. Tài liệu nguồn là bài giảng chương trình Build to Own: chỉ lấy phần kiến thức liên quan trực tiếp tới chủ đề, bỏ hết phần còn lại.
+Quy tắc nội dung:
+- Đi thẳng vào chủ đề ngay từ câu đầu. Mỗi section phải giúp người đọc hiểu hoặc làm được đúng chủ đề của tiêu đề. Không có section nào lạc đề, không mở bài vòng vo, không triết lý chung chung.
+- Không viết theo trình tự buổi học. Không nhắc "buổi học", "bài giảng", "trong khóa", "giảng viên nói". Sắp xếp theo logic của chủ đề (khái niệm, cách hoạt động, cách làm, lỗi hay gặp, khi nào dùng).
+- Ví dụ trong nguồn (ghi âm cuộc họp làm context cho AI, các case study cụ thể...) chỉ được dùng như một ví dụ minh hoạ ngắn khi thật sự hợp, tối đa 1 lần trong bài, không làm trục bài.
+- Tiếng Việt tự nhiên, câu ngắn, rõ, thực chiến. Thuật ngữ tiếng Anh giữ nguyên và giải thích lần đầu.
+- KHÔNG chép nguyên văn lời giảng. KHÔNG nêu tên người (giảng viên, học viên, khách mời) hay tên dự án học viên.
+- Không bịa số liệu. Không dùng dấu gạch ngang dài (—).
+- answer: 2-3 câu trả lời thẳng câu hỏi của tiêu đề (để Google/AI trích dẫn).
+- 4-6 sections, mỗi section 2-4 đoạn (50-110 từ/đoạn), có thể có bullets. Tổng 900-1500 từ.
+- faq: 3-4 câu hỏi sát chủ đề, mỗi câu trả lời 2-3 câu.
 - related: 3-5 mục chọn trong danh sách hợp lệ: {", ".join(VALID)}
 - ideas: 0-2 slug ngách IdeaLab thật sự liên quan, chọn trong: {json.dumps(IDEAS, ensure_ascii=False)}
-- sources: 1-3 link tài liệu chính thức có thật của công cụ/khái niệm (vd https://modelcontextprotocol.io). Không thêm link Build to Own (hệ thống tự thêm).
-- imagePrompts: 2 mô tả ảnh minh hoạ bằng tiếng Anh (không chữ trong ảnh), mỗi cái gắn với một section (index bắt đầu 0) kèm alt tiếng Việt.
-Trả về JSON đúng schema: {{"title","description"(140-160 ký tự),"answer","sections":[{{"heading","paragraphs":[],"bullets":[]}}],"faq":[{{"q","a"}}],"related":[],"ideas":[],"sources":[{{"label","url"}}],"coverPrompt","coverAlt","imagePrompts":[{{"section","prompt","alt"}}]}}"""
+- sources: 1-3 link tài liệu chính thức có thật (vd https://modelcontextprotocol.io). Không thêm link Build to Own.
+Quy tắc ảnh (3 ảnh: cover + 2 ảnh trong bài, ít nhất 2 ảnh là "cartoon"):
+- kind "cartoon": cảnh hoạt hình kiểu meme vui, bám sát ý của section. scene: mô tả cảnh bằng tiếng Anh (nhân vật gốc, hành động, biểu cảm, bối cảnh). caption: câu meme tiếng Việt <= 9 từ, hài hước, đúng ý bài (sẽ được chèn lên ảnh). Không dùng nhân vật có bản quyền.
+- kind "photo": ảnh chụp thật từ Pexels. query: từ khoá tiếng Anh 2-4 từ.
+- alt: mô tả ảnh tiếng Việt.
+Trả về JSON object: {{"title","description"(140-160 ký tự),"answer","sections":[{{"heading","paragraphs":[],"bullets":[]}}],"faq":[{{"q","a"}}],"related":[],"ideas":[],"sources":[{{"label","url"}}],"cover":{{"kind","scene","caption","query","alt"}},"images":[{{"section"(index từ 0),"kind","scene","caption","query","alt"}}]}}"""
+
+REVIEW = """Bạn là biên tập viên trưởng, khó tính, kiểm duyệt bài trước khi đăng lên IdeaLab. Đọc tiêu đề và bài (JSON). Chấm theo tiêu chí:
+1. Bài đi thẳng vào chủ đề tiêu đề? Có section, đoạn, câu nào lạc đề hoặc không giúp hiểu chủ đề không? (lỗi nặng)
+2. Có kể theo trình tự buổi học, nhắc buổi học/bài giảng/khóa học không? (lỗi nặng)
+3. Ví dụ từ khóa học (ghi âm cuộc họp, case study...) có bị dùng quá 1 lần hoặc làm trục bài không? (lỗi nặng)
+4. Thông tin kỹ thuật có sai, mơ hồ, bịa số liệu không?
+5. answer có trả lời thẳng tiêu đề không? FAQ có sát chủ đề không?
+6. Ảnh (scene/caption/query) có hợp với section và chủ đề không? Caption có tự nhiên, vui không?
+7. Có nêu tên người, dấu —, câu sáo rỗng không?
+Trả về JSON: {"pass": true/false, "score": 1-10, "issues": [{"where": "...", "problem": "...", "fix": "..."}]}. pass=true chỉ khi score >= 8 và không có lỗi nặng."""
 
 def lesson_text(lid):
     b, l = lid.split("/")
@@ -46,11 +61,11 @@ def lesson_text(lid):
             pass
     return "\n\n".join(out)
 
-def call(prompt):
+def call(prompt, system=None):
     if not cred.valid:
         cred.refresh(gr.Request())
     url = f"https://aiplatform.googleapis.com/v1/projects/{SA['project_id']}/locations/global/publishers/google/models/{MODEL}:generateContent"
-    body = {"systemInstruction": {"parts": [{"text": SYSTEM}]}, "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+    body = {"systemInstruction": {"parts": [{"text": system or SYSTEM}]}, "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 32768, "temperature": 0.7}}
     for i in range(5):
         try:
@@ -73,7 +88,10 @@ def check(d):
     if bad: errs.append(f"related sai: {bad}")
     if [i for i in d.get("ideas", []) if i not in IDEAS]: errs.append("ideas sai")
     if "—" in json.dumps(d, ensure_ascii=False): errs.append("có dấu —")
-    if re.search(r"\bSơn\b|Piaz", json.dumps(d, ensure_ascii=False)): errs.append("có tên người")
+    t = json.dumps(d, ensure_ascii=False)
+    if re.search(r"\bSơn\b|Piaz", t): errs.append("có tên người")
+    if re.search(r"buổi học|bài giảng|trong buổi|khóa học", t, re.I): errs.append("nhắc buổi học/khóa học")
+    if not d.get("cover") or len(d.get("images", [])) < 2: errs.append("thiếu kế hoạch ảnh")
     return errs
 
 def gen(group, slug, title, lessons, force):
@@ -82,16 +100,25 @@ def gen(group, slug, title, lessons, force):
         return f"skip {slug}"
     src = "\n\n---\n\n".join(lesson_text(l) for l in lessons)[:350000]
     prompt = f"Nhóm: {group}\nslug: {slug}\nTiêu đề gợi ý: {title}\n\nTÀI LIỆU NGUỒN:\n{src}"
-    for attempt in range(3):
+    review = None
+    for attempt in range(4):
         d = json.loads(call(prompt))
         if isinstance(d, list):
             d = d[0]
         errs = check(d)
-        if not errs:
+        if errs:
+            prompt += f"\n\nBản trước bị lỗi: {errs}. Viết lại cho đúng quy tắc."
+            continue
+        review = json.loads(call(f"Tiêu đề: {title}\n\nBÀI:\n{json.dumps(d, ensure_ascii=False)}", REVIEW))
+        if isinstance(review, list):
+            review = review[0]
+        (ROOT / "scripts/.reviews").mkdir(exist_ok=True)
+        json.dump(review, open(ROOT / f"scripts/.reviews/{slug}-{attempt}.json", "w"), ensure_ascii=False, indent=2)
+        if review.get("pass"):
             break
-        prompt += f"\n\nBản trước bị lỗi: {errs}. Viết lại cho đúng quy tắc."
+        prompt = f"Nhóm: {group}\nslug: {slug}\nTiêu đề gợi ý: {title}\n\nBẢN NHÁP:\n{json.dumps(d, ensure_ascii=False)}\n\nBIÊN TẬP VIÊN YÊU CẦU SỬA:\n{json.dumps(review.get('issues', []), ensure_ascii=False)}\n\nViết lại toàn bộ bài, sửa hết các lỗi trên, giữ đúng quy tắc.\n\nTÀI LIỆU NGUỒN:\n{src}"
     else:
-        return f"FAIL {slug}: {errs}"
+        return f"FAIL {slug}: {errs or review}"
     d["related"] = [r for r in d["related"] if r != f"{group}/{slug}"]
     d["sources"] = d.get("sources", []) + [{"label": "Build to Own (chương trình học làm sản phẩm với AI)", "url": "https://build2own.dev"}]
     entry = {"status": "published", "title": d["title"], "description": d["description"], "answer": d["answer"],
@@ -100,8 +127,8 @@ def gen(group, slug, title, lessons, force):
     out.parent.mkdir(parents=True, exist_ok=True)
     json.dump(entry, open(out, "w"), ensure_ascii=False, indent=2)
     jobs = ROOT / "scripts/.image-jobs"; jobs.mkdir(exist_ok=True)
-    json.dump({"group": group, "slug": slug, "cover": {"prompt": d.get("coverPrompt"), "alt": d.get("coverAlt")}, "images": d.get("imagePrompts", [])}, open(jobs / f"{slug}.json", "w"), ensure_ascii=False, indent=2)
-    return f"ok {slug}"
+    json.dump({"group": group, "slug": slug, "cover": d["cover"], "images": d["images"]}, open(jobs / f"{slug}.json", "w"), ensure_ascii=False, indent=2)
+    return f"ok {slug} score={review.get('score')}"
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
