@@ -20,8 +20,7 @@ export default function Home() {
     inLanguage: "vi",
   };
   return (
-    <div className="relative">
-      <div aria-hidden className="hero-glow pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px]" />
+    <div>
       <Header />
       <main className="mx-auto max-w-5xl px-4">
         <section className="pt-10 text-center">

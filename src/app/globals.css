@@ -13,13 +13,13 @@
 }
 
 .dark {
-  --background: #0b0c14;
-  --foreground: #f1f3f9;
-  --card: #141622;
-  --muted: #939db8;
-  --border: rgb(147 157 184 / 0.12);
-  --input: rgb(147 157 184 / 0.2);
-  --hover: rgb(147 157 184 / 0.06);
+  --background: #161322;
+  --foreground: #f4f3fa;
+  --card: rgb(157 157 255 / 0.06);
+  --muted: #a9a4c0;
+  --border: rgb(157 157 255 / 0.13);
+  --input: rgb(157 157 255 / 0.22);
+  --hover: rgb(157 157 255 / 0.07);
   color-scheme: dark;
 }
 
@@ -64,22 +64,28 @@
   .animate-fade-in { animation: none; }
 }
 
+.dark body {
+  background:
+    radial-gradient(55% 45% at 85% 0%, rgb(92 86 190 / 0.38), transparent 70%),
+    radial-gradient(45% 55% at 0% 45%, rgb(120 50 140 / 0.22), transparent 70%),
+    radial-gradient(60% 50% at 40% 100%, rgb(82 55 249 / 0.14), transparent 70%),
+    #161322;
+  background-attachment: fixed;
+}
+
 .dark .text-gradient {
-  background: linear-gradient(162deg, #fff 25%, #939db8 110%);
+  background: linear-gradient(162deg, #fff 30%, #c9c4e6 110%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .dark .btn-primary {
-  background: linear-gradient(353deg, #5b63d3 17%, #7c87f7 183%);
-  color: #fff;
-  box-shadow: inset 0 1px 3px rgb(255 255 255 / 0.25);
+  background: #f4f3fa;
+  color: #161322;
 }
 
-.dark .hero-glow {
-  background: radial-gradient(60% 50% at 50% 0%, rgb(91 99 211 / 0.18), transparent 70%);
-}
+.dark .glass { backdrop-filter: blur(12px); }
 
 body {
   background: var(--background);
