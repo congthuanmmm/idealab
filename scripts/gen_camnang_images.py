@@ -114,6 +114,7 @@ def run(job, force, re_plan):
         return f"skip {job['slug']}"
     if re_plan:
         job.update(replan(e))
+        JOBS.mkdir(exist_ok=True)
         json.dump(job, open(JOBS / f"{job['slug']}.json", "w"), ensure_ascii=False, indent=2)
     for s in e["sections"]:
         s.pop("image", None)
