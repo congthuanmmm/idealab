@@ -1,0 +1,114 @@
+{
+  "status": "published",
+  "title": "Cách viết spec cùng AI trước khi code",
+  "description": "Hướng dẫn quy trình viết đặc tả sản phẩm (spec) bằng AI từ bản ghi âm cuộc họp. Cách dùng terminal, lên ticket và duyệt mockup trước khi code.",
+  "answer": "Để viết spec cùng AI trước khi code, bạn cần ghi âm cuộc họp để lấy transcript làm ngữ cảnh chuẩn xác. Sau đó, dùng AI đọc file này để tạo bản đặc tả 5 bước gồm vấn đề, người dùng, cách hoạt động, giới hạn và định nghĩa hoàn thành. Cuối cùng, duyệt bản spec và yêu cầu AI chia nhỏ thành các ticket hoặc tạo mockup giao diện.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Thu thập ngữ cảnh chuẩn xác từ bản ghi âm",
+      "paragraphs": [
+        "Bộ não con người rất dễ quên sau các cuộc họp dài. Nếu chỉ dựa vào trí nhớ để viết yêu cầu sản phẩm, bạn sẽ bỏ sót nhiều chi tiết quan trọng. Theo chương trình Build to Own, giải pháp tốt nhất là ghi âm mọi cuộc trao đổi để xuất ra transcript (bản ghi lời thoại).",
+        "Transcript chính là ngữ cảnh (context) hoàn hảo nhất cho AI. Thay vì phải tự gõ lại từng yêu cầu hay tóm tắt ý tưởng, bạn chỉ cần ném toàn bộ đoạn hội thoại cho AI xử lý. AI sẽ nhớ từng chi tiết nhỏ nhất, phân loại được ai đề xuất tính năng gì và xây dựng yêu cầu dựa trên đúng thực tế đã thảo luận.",
+        "Bạn không cần copy dán thủ công đoạn text dài hàng nghìn chữ. Hãy dùng terminal (giao diện dòng lệnh) để yêu cầu AI tự động truy cập vào thư mục chứa file transcript và đọc dữ liệu. Điều này giúp tiết kiệm thời gian và giữ luồng làm việc của bạn luôn mượt mà."
+      ]
+    },
+    {
+      "heading": "Cấu trúc bản đặc tả (spec) 5 bước gọn nhẹ",
+      "paragraphs": [
+        "Một bản đặc tả sản phẩm (spec) đầy đủ thường có 7 phần kèm sơ đồ kiến trúc. Tuy nhiên, để làm nhanh và thực chiến, bạn có thể rút gọn xuống 5 mục quan trọng nhất. Cấu trúc này giúp AI hiểu rõ giới hạn và mục tiêu cốt lõi của ứng dụng trước khi bắt tay vào code.",
+        "Việc xác định rõ \"Điều không làm\" cực kỳ quan trọng. Nó khóa phạm vi sản phẩm lại, ngăn bạn sa đà vào việc đẻ thêm tính năng mới liên tục. Nhờ đó, bạn mới có thể nhanh chóng ra mắt phiên bản đầu tiên thay vì trì hoãn vô thời hạn vì chủ nghĩa hoàn hảo."
+      ],
+      "bullets": [
+        "Vấn đề: Ứng dụng giải quyết nỗi đau cụ thể gì?",
+        "Người dùng: Ai sẽ là người trực tiếp sử dụng sản phẩm này?",
+        "Cách hoạt động: Luồng đi của người dùng từ đầu đến cuối ra sao?",
+        "Điều không làm: Giới hạn những tính năng sẽ không phát triển trong phiên bản này.",
+        "Định nghĩa hoàn thành: Tiêu chuẩn nào chứng minh sản phẩm đã chạy tốt và sẵn sàng ra mắt?"
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/viet-spec-voi-ai-1.webp",
+        "alt": "Cấu trúc bản đặc tả 5 bước trên màn hình",
+        "width": 1344,
+        "height": 768,
+        "credit": "Ảnh minh hoạ tạo bằng AI"
+      }
+    },
+    {
+      "heading": "Giao việc cho AI và quản lý dự án trên Terminal",
+      "paragraphs": [
+        "Khi làm việc với AI qua terminal, nguyên tắc sống còn là mỗi dự án phải có một cửa sổ terminal riêng biệt. Tuyệt đối không gộp chung code frontend, backend hay các dự án khác nhau vào một nơi. Nếu làm vậy, AI sẽ bị rối ngữ cảnh, viết đè code lên nhau và gây lỗi hệ thống nghiêm trọng.",
+        "Hãy dùng lệnh `cd` để trỏ terminal vào đúng thư mục dự án. Sau đó, ra lệnh cho AI đọc transcript và viết spec. Những model AI thông minh có khả năng tự tạo ra các sub-agent (đại lý phụ) để xử lý các tác vụ phức tạp ngầm bên dưới, giúp hoàn thành công việc hiệu quả hơn.",
+        "Đừng cố tiết kiệm bằng cách chọn model AI rẻ tiền cho các tác vụ tư duy logic và kiến trúc. Đầu tư vào model AI chất lượng cao sẽ tạo ra sự chênh lệch lớn về độ chính xác. Hãy ưu tiên chất lượng đầu ra, để AI tự phân bổ tài nguyên và bạn chỉ việc tập trung đánh giá kết quả."
+      ]
+    },
+    {
+      "heading": "Duyệt Mockup giao diện và chia nhỏ Ticket",
+      "paragraphs": [
+        "Trước khi AI thực sự viết code logic phức tạp, hãy yêu cầu nó tạo một mockup (bản phác thảo giao diện) bằng HTML tĩnh. Bạn có thể mở file HTML này trực tiếp trên trình duyệt để xem trước bố cục hiển thị trên máy tính và điện thoại trông sẽ như thế nào.",
+        "Việc duyệt mockup giúp bạn đóng vai trò như một CEO kiểm tra bản thiết kế. Nếu thấy thiếu nút bấm, sai màu sắc hay luồng chưa hợp lý, bạn chỉ cần chụp ảnh màn hình, khoanh đỏ vị trí cần sửa và gửi lại cho AI. Feedback bằng hình ảnh luôn hiệu quả và trực quan hơn mô tả bằng chữ.",
+        "Sau khi chốt spec và mockup, bước tiếp theo là yêu cầu AI chia nhỏ công việc thành các ticket (thẻ việc) trên các nền tảng quản lý. AI sẽ tự động phân loại tính năng nào dành cho admin, tính năng nào cho user và đánh dấu mức độ ưu tiên để bạn bắt đầu quá trình lập trình thực sự."
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/viet-spec-voi-ai-2.webp",
+        "alt": "Giao diện mockup và bảng quản lý ticket",
+        "width": 1344,
+        "height": 768,
+        "credit": "Ảnh minh hoạ tạo bằng AI"
+      }
+    },
+    {
+      "heading": "Xác định định nghĩa hoàn thành theo mục tiêu",
+      "paragraphs": [
+        "Định nghĩa hoàn thành của một dự án phụ thuộc hoàn toàn vào việc bạn làm nó cho ai. Nếu làm app cho cá nhân dùng để tăng tốc công việc, tiêu chuẩn rất đơn giản. Chỉ cần app chạy đúng chức năng, giải quyết xong vấn đề của bạn là hoàn thành, không cần giao diện quá đẹp hay tính năng thừa.",
+        "Ngược lại, nếu bạn build sản phẩm thương mại (SaaS) để thu tiền từ khách hàng, định nghĩa hoàn thành sẽ khắt khe hơn gấp trăm lần. Sản phẩm phải có hệ thống phân quyền rõ ràng, bảo mật dữ liệu chặt chẽ, giao diện chỉn chu và hoạt động ổn định trên nhiều thiết bị khác nhau.",
+        "Hãy xác định rõ mục tiêu ngay từ đầu để biết MVP (Sản phẩm khả thi tối thiểu) của mình nằm ở đâu. Đừng lấy tiêu chuẩn của một app thương mại áp đặt cho một tool dùng cá nhân, điều đó chỉ làm bạn tốn thời gian và dễ nản chí trong quá trình tự làm app."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Tại sao không nên bảo AI code ngay lập tức từ ý tưởng?",
+      "a": "Nếu bỏ qua bước viết spec, AI có thể code rất nhanh nhưng thường sai ý và thiếu sót nhiều trường hợp sử dụng. Bạn sẽ mất nhiều thời gian hơn để sửa lỗi (debug) và đập đi xây lại. Viết spec giúp khóa chặt phạm vi và đồng bộ tư duy giữa bạn và AI."
+    },
+    {
+      "q": "Làm sao để gửi feedback thiết kế cho AI hiệu quả?",
+      "a": "Cách tốt nhất là chụp ảnh màn hình giao diện mockup, sau đó dùng công cụ vẽ để khoanh vùng vị trí cần sửa đổi. Bạn ném trực tiếp bức ảnh đó vào khung chat của AI kèm theo một vài dòng yêu cầu ngắn gọn. AI hiểu ngữ cảnh qua hình ảnh rất tốt."
+    },
+    {
+      "q": "Sub-agent của AI là gì?",
+      "a": "Sub-agent là các luồng xử lý phụ do model AI chính tự động tạo ra để giải quyết các bài toán phức tạp. Thay vì xử lý mọi thứ trong một lần, AI chính sẽ giao việc nhỏ cho sub-agent đọc file, tìm kiếm dữ liệu, sau đó tổng hợp lại kết quả cuối cùng cho bạn."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Linear App",
+      "url": "https://linear.app/"
+    },
+    {
+      "label": "Claude AI",
+      "url": "https://claude.ai/"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/spec",
+    "thuat-ngu/mvp",
+    "huong-dan/quy-trinh-spec-ticket-build",
+    "huong-dan/nghien-cuu-thi-truong-voi-ai"
+  ],
+  "ideas": [
+    "chatbot-ai-cho-website",
+    "boilerplate-lam-saas-nhanh"
+  ],
+  "cover": {
+    "src": "/cam-nang/huong-dan/viet-spec-voi-ai-cover.webp",
+    "alt": "AI phân tích tài liệu và tạo bản đặc tả sản phẩm",
+    "width": 1344,
+    "height": 768,
+    "credit": "Ảnh minh hoạ tạo bằng AI"
+  }
+}
