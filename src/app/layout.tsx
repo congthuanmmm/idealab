@@ -38,6 +38,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <div className="font-bold">Khám phá</div>
               <Link href="/" className="text-muted hover:text-foreground">Trang chủ</Link>
               <Link href="/phuong-phap" className="text-muted hover:text-foreground">Phương pháp</Link>
+              <Link href="/quyen-rieng-tu" className="text-muted hover:text-foreground">Chính sách quyền riêng tư</Link>
+              <Link href="/dieu-khoan" className="text-muted hover:text-foreground">Điều khoản sử dụng</Link>
             </div>
             <p className="text-xs text-muted">
               Một số nút Visit Site có thể là link affiliate. IdeaLab có thể nhận hoa hồng mà bạn không phải trả thêm.
