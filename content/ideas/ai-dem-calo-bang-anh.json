@@ -1,0 +1,256 @@
+{
+  "slug": "ai-dem-calo-bang-anh",
+  "status": "published",
+  "title": "AI đếm calo bằng ảnh",
+  "tagline": "Chụp ảnh món ăn, AI tính calo và macro. Ngách app sức khỏe trả phí định kỳ rất tốt.",
+  "emoji": "🍽️",
+  "color": "green",
+  "platform": "both",
+  "monetization": [
+    "subscription",
+    "iap",
+    "ads"
+  ],
+  "devTimeWeeks": {
+    "min": 12,
+    "max": 20
+  },
+  "markets": [
+    "US",
+    "PL",
+    "DE",
+    "BR"
+  ],
+  "competition": "high",
+  "sections": {
+    "idea": "Sản phẩm sử dụng AI để phân tích ảnh món ăn, tự động tính toán lượng calo và các chỉ số dinh dưỡng, giúp người dùng tránh việc nhập liệu thủ công nhàm chán. Mô hình này đang có doanh thu ổn định nhờ tính tiện dụng, phù hợp với người bận rộn hoặc đang quản lý cân nặng, sức khỏe. Dù thị trường có nhiều đối thủ, sản phẩm mới vẫn có thể tìm ra điểm khác biệt như đa phương thức nhập liệu, minh bạch nguồn dữ liệu dinh dưỡng, hoặc hỗ trợ lập kế hoạch ăn uống cá nhân hóa.",
+    "audience": "Người dùng có nhu cầu quản lý dinh dưỡng, giảm cân hoặc theo dõi sức khỏe, đặc biệt giới văn phòng bận rộn, fitness enthusiast và người đi tập luyện thể thao. Cũng phù hợp với những ai muốn sử dụng công nghệ AI để đơn giản hóa việc theo dõi đồ ăn hằng ngày.",
+    "retention": "Người dùng quay lại nhờ tính năng theo dõi cá nhân chính xác, thuận tiện qua ảnh hoặc giọng nói, kết hợp với các kế hoạch ăn uống, gợi ý món ăn cá nhân hóa. Mô hình thuê bao giúp duy trì trải nghiệm liên tục, cập nhật dữ liệu và lời khuyên dinh dưỡng được cá nhân hóa."
+  },
+  "keywords": {
+    "store": [
+      "calorie tracker",
+      "meal photo",
+      "AI nutrition",
+      "food logging",
+      "macro calculator",
+      "diet planner",
+      "weight loss",
+      "healthy eating"
+    ],
+    "google": [
+      "AI calorie calculator",
+      "photo food tracker",
+      "nutrition app AI",
+      "meal calorie counter",
+      "diet tracking app",
+      "weight loss tracker",
+      "automatic food logging",
+      "healthy meal planner"
+    ]
+  },
+  "products": [
+    {
+      "slug": "trackai",
+      "name": "TrackAI",
+      "tagline": "Chụp ảnh bữa ăn, tính calo và dinh dưỡng nhanh, dễ dàng.",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://trackai.app/",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/pl/app/id6740784584",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.yashchuk.trackai"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/trackai",
+      "iconPath": "/icons/trackai.png",
+      "screenshots": [],
+      "country": "PL",
+      "traffic": {
+        "value": 10980,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/trackai.app/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 19541.0,
+        "period": "month",
+        "publishedAt": "2026-10-27",
+        "sourceUrl": "https://trustmrr.com/startup/trackai",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 286028.0,
+        "period": "total",
+        "publishedAt": "2026-10-27",
+        "sourceUrl": "https://trustmrr.com/startup/trackai",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "nutria-9e3eaa",
+      "name": "Nutria",
+      "tagline": "Theo dõi calo và dinh dưỡng bằng AI đơn giản, chuẩn xác.",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://apps.apple.com/us/app/calyra-ai-calorie-tracker/id6748324995?uo=4",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/id6748324995",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.nutria25.nutriaapp.beta"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/nutria-9e3eaa",
+      "iconPath": "/icons/nutria-9e3eaa.png",
+      "screenshots": [],
+      "revenue": {
+        "amountUsd": 56274.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/nutria-9e3eaa",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 659612.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/nutria-9e3eaa",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "mahlzait",
+      "name": "Mahlzait",
+      "tagline": "Ghi lại bữa ăn qua ảnh, video, barcode với dữ liệu dinh dưỡng minh bạch.",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.mahlzait.de/",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/id6747400456",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.promptit.mytemple"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/mahlzait",
+      "iconPath": "/icons/mahlzait.png",
+      "screenshots": [],
+      "country": "DE",
+      "traffic": {
+        "value": 5485,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/mahlzait.de/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 4540.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/mahlzait",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 33410.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/mahlzait",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "fitcal",
+      "name": "FitCal",
+      "tagline": "Đếm calo bằng AI qua ảnh, giọng nói hoặc văn bản, có kế hoạch cá nhân.",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://apps.apple.com/app/id6739812257",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/id6739812257",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.lucasqueiroga.fitcal"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/fitcal",
+      "iconPath": "/icons/fitcal.png",
+      "screenshots": [],
+      "country": "BR",
+      "revenue": {
+        "amountUsd": 1045.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/fitcal",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 99718.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/fitcal",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "chefgpt",
+      "name": "ChefGPT",
+      "tagline": "Giúp theo dõi calo và tạo kế hoạch ăn uống tự động, từ nguyên liệu đến món ăn.",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://chefgpt.xyz/",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/id6449961549",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.miudigital.chefgpt"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/chefgpt",
+      "iconPath": "/icons/chefgpt.png",
+      "screenshots": [],
+      "traffic": {
+        "value": 30512,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/chefgpt.xyz/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 791.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/chefgpt",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 56142.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/chefgpt",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "goldipal",
+      "name": "Goldi",
+      "tagline": "Ảnh chụp bữa ăn tính calo nhanh kèm huấn luyện cá nhân hoá.",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://apps.apple.com/app/id6738281529",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/id6738281529",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.goldilocks.calorie.ai"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/goldipal",
+      "iconPath": "/icons/goldipal.png",
+      "screenshots": [],
+      "revenue": {
+        "amountUsd": 511.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/goldipal",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 2546.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/goldipal",
+        "sourceLabel": "TrustMRR"
+      }
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

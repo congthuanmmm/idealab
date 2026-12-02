@@ -1,0 +1,265 @@
+{
+  "slug": "cong-cu-tang-truong-mang-xa-hoi",
+  "status": "published",
+  "title": "Công cụ đăng bài mạng xã hội",
+  "tagline": "Lên lịch, đăng chéo và tạo nội dung cho creator trên nhiều mạng xã hội cùng lúc.",
+  "emoji": "🚀",
+  "color": "pink",
+  "platform": "saas",
+  "monetization": [
+    "subscription",
+    "one_time"
+  ],
+  "devTimeWeeks": {
+    "min": 8,
+    "max": 16
+  },
+  "markets": [
+    "US",
+    "FR",
+    "CA",
+    "HK",
+    "VN"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "Sản phẩm giúp cá nhân và doanh nghiệp tự động hóa quản lý, lên lịch và đăng bài trên nhiều mạng xã hội cùng lúc, tối ưu tương tác và tăng trưởng hiệu quả. Với AI hỗ trợ, quá trình tạo nội dung và phân phối được thiết kế thông minh, tiết kiệm thời gian và nâng cao hiệu quả marketing. Góc khác biệt dành cho người mới là khả năng sử dụng công nghệ AI và nền tảng tập trung thay vì phải dùng nhiều công cụ riêng lẻ, giúp người không chuyên dễ tiếp cận và vận hành.",
+    "audience": "Người làm marketing số, influencer, chủ doanh nghiệp nhỏ, sáng tạo nội dung, và đội ngũ truyền thông muốn quản lý kênh mạng xã hội đa nền tảng hiệu quả với ngân sách hạn chế.",
+    "retention": "Người dùng quay lại vì chức năng tự động lập lịch, phân tích hiệu quả bài đăng, tăng lượt tương tác thật với AI, và tích hợp đa kênh giúp tiết kiệm thời gian liên tục. Mô hình đăng ký định kỳ giúp cập nhật tính năng mới và hỗ trợ nâng cao liên tục cho trải nghiệm tốt hơn."
+  },
+  "keywords": {
+    "store": [
+      "social media scheduler",
+      "post automation",
+      "social media manager",
+      "content planner",
+      "social media marketing",
+      "AI content generator",
+      "multi platform posting",
+      "link in bio"
+    ],
+    "google": [
+      "social media growth tools",
+      "social media automation software",
+      "social media scheduling app",
+      "AI social media manager",
+      "LinkedIn post booster",
+      "influencer marketing platform",
+      "content distribution tools",
+      "video content AI"
+    ]
+  },
+  "products": [
+    {
+      "slug": "postiz",
+      "name": "Postiz",
+      "tagline": "Tự động lên lịch và đăng bài mạng xã hội với AI",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://postiz.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/postiz",
+      "iconPath": "/icons/postiz.png",
+      "screenshots": [],
+      "country": "HK",
+      "traffic": {
+        "value": 524221,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/postiz.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 541542.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/postiz",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 2203905.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/postiz",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "post-bridge",
+      "name": "Post Bridge",
+      "tagline": "Đăng nội dung cùng lúc trên nhiều mạng xã hội nhanh chóng",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.post-bridge.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/post-bridge",
+      "iconPath": "/icons/post-bridge.png",
+      "screenshots": [],
+      "country": "CA",
+      "traffic": {
+        "value": 105470,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/post-bridge.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 49801.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/post-bridge",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 611901.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/post-bridge",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "podawaa",
+      "name": "Podawaa",
+      "tagline": "Tăng tương tác và tiếp cận bài đăng LinkedIn bằng AI",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://podawaa.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/podawaa",
+      "iconPath": "/icons/podawaa.png",
+      "screenshots": [],
+      "country": "FR",
+      "traffic": {
+        "value": 41696,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/podawaa.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 54965.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/podawaa",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 1293971.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/podawaa",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "liinks",
+      "name": "Liinks",
+      "tagline": "Tạo link bio chuyên nghiệp, liên kết nội dung và mạng xã hội",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.liinks.co/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/liinks",
+      "iconPath": "/icons/liinks.png",
+      "screenshots": [],
+      "country": "US",
+      "traffic": {
+        "value": 403830,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/liinks.co/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 32003.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/liinks",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 1822226.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/liinks",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "vsub",
+      "name": "Vsub",
+      "tagline": "Chuyển lời dẫn thành video không cần xuất hiện gương mặt tự động",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://vsub.io/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/vsub",
+      "iconPath": "/icons/vsub.png",
+      "screenshots": [],
+      "country": "VN",
+      "traffic": {
+        "value": 113743,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/vsub.io/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 30478.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/vsub",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 290782.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/vsub",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "saikyo-llc",
+      "name": "Clipster",
+      "tagline": "Nền tảng kết nối nhãn hàng với influencer và quản lý chiến dịch",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://clipster.gg/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/saikyo-llc",
+      "iconPath": "/icons/saikyo-llc.png",
+      "screenshots": [],
+      "country": "US",
+      "traffic": {
+        "value": 268564,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/clipster.gg/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 178107.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/saikyo-llc",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 1239825.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/saikyo-llc",
+        "sourceLabel": "TrustMRR"
+      }
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

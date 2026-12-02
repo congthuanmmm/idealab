@@ -1,0 +1,247 @@
+{
+  "slug": "app-hoc-ngoai-ngu",
+  "status": "published",
+  "title": "App học ngoại ngữ bằng AI",
+  "tagline": "App học từ vựng, phát âm và hội thoại với AI, khai thác các ngôn ngữ ngách.",
+  "emoji": "🌐",
+  "color": "yellow",
+  "platform": "both",
+  "monetization": [
+    "iap",
+    "subscription",
+    "one_time"
+  ],
+  "devTimeWeeks": {
+    "min": 8,
+    "max": 16
+  },
+  "markets": [
+    "IN",
+    "US",
+    "CA"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "Ngách tập trung vào các app và nền tảng AI/SaaS hỗ trợ người dùng học ngoại ngữ hiệu quả, từ phát âm, từ vựng đến ngữ pháp. Các sản phẩm này giải quyết vấn đề phổ biến là học mà không thực hành được, hoặc bị mất gốc do phương pháp cũ không hiệu quả.\n\nNhững app/SaaS này thường tận dụng AI để cá nhân hóa quá trình học, luyện nói qua hội thoại thực tế và phản hồi tức thì, giúp người học phát triển kỹ năng ngoại ngữ toàn diện, tăng hứng thú và tính ứng dụng thực tế.\n\nĐặc biệt, kho ý tưởng nhắm vào các sản phẩm dễ làm MVP cho dev indie với thời gian từ 2-4 tháng, tập trung vào nhu cầu của người Việt muốn tạo sản phẩm cạnh tranh thị trường quốc tế.",
+    "audience": "Những người Việt mong muốn học ngoại ngữ hiệu quả hơn qua app/SaaS, từ học sinh sinh viên, người đi làm cần cải thiện kỹ năng tiếng Anh hoặc ngôn ngữ khác, đến dev indie muốn tìm ý tưởng app để phát triển sản phẩm cạnh tranh.\n\nCụ thể là các bạn mới bắt đầu học hoặc đã học nhưng muốn luyện nói giao tiếp, tăng từ vựng bền vững, hoặc cần nền tảng cải thiện ngữ pháp qua phương pháp học hiện đại.",
+    "retention": "Người dùng quay lại bởi tính cá nhân hóa trong trải nghiệm học, hỗ trợ luyện tập trực tiếp qua hội thoại AI và các bài tập thực hành đa dạng, giúp tiến bộ rõ rệt từng ngày.\n\nNgoài ra, tính năng theo dõi tiến độ, nhắc nhở học đều đặn, cùng các phản hồi động viên và thử thách giúp duy trì thói quen và trả tiền định kỳ để mở khóa nội dung nâng cao."
+  },
+  "keywords": {
+    "store": [
+      "language learning",
+      "AI tutor",
+      "vocabulary builder",
+      "spaced repetition",
+      "language app",
+      "learn languages",
+      "verb conjugation",
+      "flashcards"
+    ],
+    "google": [
+      "language learning apps",
+      "AI language tutor",
+      "best vocabulary app",
+      "learn foreign languages",
+      "language practice app",
+      "verb conjugation app",
+      "language flashcards",
+      "online language courses"
+    ]
+  },
+  "products": [
+    {
+      "slug": "indilingo",
+      "name": "Indilingo",
+      "tagline": "Học 39+ ngôn ngữ với AI luyện nói, bài học cấu trúc và phản hồi cá nhân",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.indilingo.ai/",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/in/app/id6754466568",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.indilingo"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/indilingo",
+      "iconPath": "/icons/indilingo.png",
+      "screenshots": [],
+      "country": "IN",
+      "traffic": {
+        "value": 57469,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/indilingo.ai/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 5451.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/indilingo",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 20065.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/indilingo",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "hsklord",
+      "name": "HSKLord",
+      "tagline": "Flashcards giúp nhớ từ vựng HSK tiếng Trung hiệu quả bằng lặp lại cách quãng",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://hsklord.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/hsklord",
+      "iconPath": "/icons/hsklord.png",
+      "screenshots": [],
+      "country": "CA",
+      "traffic": {
+        "value": 80097,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/hsklord.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 367.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/hsklord",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 3477.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/hsklord",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "gold-list",
+      "name": "Gold List",
+      "tagline": "Sổ tay từ vựng theo phương pháp Gold List giúp ghi nhớ lâu dài",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://apps.apple.com/app/id6754531426",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/id6754531426"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/gold-list",
+      "iconPath": "/icons/gold-list.png",
+      "screenshots": [],
+      "revenue": {
+        "amountUsd": 440.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/gold-list",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 14211.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/gold-list",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "language-learning-lingobot",
+      "name": "LingoBot",
+      "tagline": "Gia sư AI giúp luyện nói, ngữ pháp và từ vựng tương tác linh hoạt",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://apps.apple.com/app/id6759276996",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/id6759276996"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/language-learning-lingobot",
+      "iconPath": "/icons/language-learning-lingobot.png",
+      "screenshots": [],
+      "revenue": {
+        "amountUsd": 530.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/language-learning-lingobot",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      }
+    },
+    {
+      "slug": "verbpal",
+      "name": "Verbpal",
+      "tagline": "Học chia động từ qua lặp lại cách quãng khoa học, làm như trò chơi",
+      "kind": "app",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.verbpal.com/",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/id6757782231",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.abbika.verbpal"
+      },
+      "trustmrrUrl": "https://trustmrr.com/startup/verbpal",
+      "iconPath": "/icons/verbpal.png",
+      "screenshots": [],
+      "traffic": {
+        "value": 9052,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/verbpal.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 224.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/verbpal",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 964.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/verbpal",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "brill",
+      "name": "Brill",
+      "tagline": "Học từ mới mỗi ngày qua màn hình chính, hỗ trợ 37 ngôn ngữ",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.brillapp.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/brill",
+      "iconPath": "/icons/brill.png",
+      "screenshots": [],
+      "traffic": {
+        "value": 212,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/brillapp.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 176.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/brill",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 1727.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/brill",
+        "sourceLabel": "TrustMRR"
+      }
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

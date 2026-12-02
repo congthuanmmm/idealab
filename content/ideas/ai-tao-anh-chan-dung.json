@@ -1,0 +1,247 @@
+{
+  "slug": "ai-tao-anh-chan-dung",
+  "status": "published",
+  "title": "AI tạo ảnh chân dung",
+  "tagline": "Biến selfie thành ảnh thẻ, ảnh hồ sơ và headshot chuyên nghiệp trong vài phút.",
+  "emoji": "🤖",
+  "color": "orange",
+  "platform": "saas",
+  "monetization": [
+    "one_time",
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 8,
+    "max": 16
+  },
+  "markets": [
+    "US",
+    "IN",
+    "PL"
+  ],
+  "competition": "high",
+  "sections": {
+    "idea": "Sản phẩm giúp người dùng tạo ảnh chân dung chất lượng cao, chuyên nghiệp từ những bức selfie đơn giản bằng công nghệ AI. Thay vì phải đến studio chụp ảnh, người dùng chỉ cần vài thao tác tải ảnh lên, hệ thống sẽ xử lý tự động hoặc kết hợp kiểm duyệt bởi con người. Đây là thị trường đang phát triển nhanh do nhu cầu ảnh chân dung cho hộ chiếu, visa, hồ sơ xin việc hay mạng xã hội ngày càng cao. \nKhác với các phần mềm chỉnh sửa ảnh truyền thống, AI tạo ảnh chân dung cung cấp giải pháp nhanh, tiện lợi, với hình ảnh đạt chuẩn quy định, có thể sử dụng đa mục đích. Điều này giúp tiết kiệm chi phí, thời gian và giảm rủi ro ảnh bị từ chối nếu không đúng quy cách.\nVới người mới làm sản phẩm, đây là ngách nhiều tiềm năng nhờ việc kết hợp AI tiên tiến và API dịch vụ kiểm duyệt, giúp tạo ra ảnh chân dung tự nhiên, sống động hơn so với các hình ảnh AI cứng hoặc quá giả tạo.",
+    "audience": "Những người cần ảnh chân dung chuyên nghiệp như người đi làm, học sinh sinh viên chuẩn bị hồ sơ xin việc, người chuẩn bị hồ sơ visa, hộ chiếu hoặc ứng viên dự tuyển các vị trí yêu cầu ảnh đại diện. Ngoài ra nhóm startup, freelancer, doanh nghiệp nhỏ cần tạo ảnh nhân viên, hình ảnh quảng bá cũng là đối tượng tiềm năng.",
+    "retention": "Người dùng sẽ quay lại để tạo mới ảnh khi cần cập nhật hồ sơ, thay đổi diện mạo hoặc phù hợp với các yêu cầu mới từ cơ quan, công ty. Mô hình đăng ký giúp khách hàng doanh nghiệp có thể trả phí định kỳ để sử dụng dịch vụ liên tục cho nhiều nhân viên, còn người dùng cá nhân có thể trả theo từng lần tạo ảnh chất lượng cao."
+  },
+  "keywords": {
+    "store": [
+      "AI headshot",
+      "passport photo",
+      "professional photo",
+      "visa photo",
+      "selfie to headshot",
+      "digital ID photo",
+      "photo background change",
+      "headshot generator"
+    ],
+    "google": [
+      "ai generated headshot",
+      "passport photo app",
+      "professional selfie editor",
+      "visa photo generator",
+      "ai photo background remover",
+      "digital headshot service",
+      "instant professional photo",
+      "online photo studio"
+    ]
+  },
+  "products": [
+    {
+      "slug": "fpp",
+      "name": "FastPassPhoto",
+      "tagline": "Chụp ảnh hộ chiếu, visa đúng chuẩn chính phủ Mỹ nhanh từ selfie",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.fastpassphoto.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/fpp",
+      "iconPath": "/icons/fpp.png",
+      "screenshots": [],
+      "country": "US",
+      "traffic": {
+        "value": 6621,
+        "unit": "visits",
+        "period": "month",
+        "source": "TrustMRR (Google Analytics)",
+        "sourceUrl": "https://trustmrr.com/startup/fpp",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 11400.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/fpp",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 56759.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/fpp",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "ai-suitup",
+      "name": "AI SuitUp",
+      "tagline": "Biến selfie thành ảnh chân dung chuyên nghiệp dành cho LinkedIn",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.aisuitup.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/ai-suitup",
+      "iconPath": "/icons/ai-suitup.png",
+      "screenshots": [],
+      "country": "US",
+      "traffic": {
+        "value": 12122,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/aisuitup.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 658.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/ai-suitup",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 649344.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/ai-suitup",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "looktara",
+      "name": "Looktara",
+      "tagline": "Nhiếp ảnh gia AI cá nhân, tạo ảnh chân dung và truyền thông đa năng",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://looktara.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/looktara",
+      "iconPath": "/icons/looktara.png",
+      "screenshots": [],
+      "country": "IN",
+      "traffic": {
+        "value": 8219,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/looktara.com/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 394.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/looktara",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 22470.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/looktara",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "aiselfi-es",
+      "name": "aiselfi.es",
+      "tagline": "Tải selfie lên, nhận ảnh chụp chuyên nghiệp trong vài phút",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://aiselfi.es/en",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/aiselfi-es",
+      "iconPath": "/icons/aiselfi-es.png",
+      "screenshots": [],
+      "country": "PL",
+      "traffic": {
+        "value": 16178,
+        "unit": "visits",
+        "period": "month",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/aiselfi.es/",
+        "fetchedAt": "2026-11-30"
+      },
+      "revenue": {
+        "amountUsd": 246.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/aiselfi-es",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 58506.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/aiselfi-es",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "photo-studio",
+      "name": "Photo Studio",
+      "tagline": "Tạo và chỉnh ảnh chuyên nghiệp, đa góc với AI trên nền đám mây",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://photostudiogen.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/photo-studio",
+      "iconPath": "/icons/photo-studio.png",
+      "screenshots": [],
+      "country": "US",
+      "revenue": {
+        "amountUsd": 232.0,
+        "period": "month",
+        "publishedAt": "2026-09-26",
+        "sourceUrl": "https://trustmrr.com/startup/photo-studio",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 2277.0,
+        "period": "total",
+        "publishedAt": "2026-09-26",
+        "sourceUrl": "https://trustmrr.com/startup/photo-studio",
+        "sourceLabel": "TrustMRR"
+      }
+    },
+    {
+      "slug": "novaheadshot",
+      "name": "Novaheadshot",
+      "tagline": "Tạo ảnh chân dung studio chất lượng cao, giá gói theo mức dùng",
+      "kind": "saas",
+      "source": "trustmrr",
+      "homepageUrl": "https://www.novaheadshot.com/",
+      "storeUrls": {},
+      "trustmrrUrl": "https://trustmrr.com/startup/novaheadshot",
+      "iconPath": "/icons/novaheadshot.png",
+      "screenshots": [],
+      "country": "US",
+      "revenue": {
+        "amountUsd": 88.0,
+        "period": "month",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/novaheadshot",
+        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      },
+      "revenueAllTime": {
+        "amountUsd": 12493.0,
+        "period": "total",
+        "publishedAt": "2026-11-30",
+        "sourceUrl": "https://trustmrr.com/startup/novaheadshot",
+        "sourceLabel": "TrustMRR"
+      }
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}
