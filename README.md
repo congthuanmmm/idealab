@@ -2,7 +2,7 @@
 
 IdeaLab: kho ý tưởng app/SaaS miễn phí, kèm traffic và revenue công bố.
 
-8 ngách × 6 sản phẩm thật. Mỗi sản phẩm có traffic/tháng (Similarweb hoặc Google Analytics qua TrustMRR), revenue công bố kèm ngày và nguồn, và nút **Visit Site** đi qua `/go/<slug>` để đếm click.
+9 ngách × 6 sản phẩm thật. Số liệu traffic và doanh thu hiển thị kèm ngày và nguồn khi có dữ liệu. Nút **Xem trang** đi qua `/go/<slug>` để đếm click.
 
 ## Chạy local
 

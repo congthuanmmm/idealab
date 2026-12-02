@@ -2,11 +2,12 @@ import { describe, expect, it } from "vitest";
 import { getProduct, ideaStats, listIdeas, listProducts, parseIdeas, visitRel } from "./content";
 import { recordClick, resolveVisit } from "./redirect";
 import { getProductBrief } from "./product-briefs";
+import { monthlyRevenue, monthlyVisits } from "./format";
 
 describe("content", () => {
-  it("has 8 published ideas with 6 products each", () => {
-    expect(listIdeas()).toHaveLength(8);
-    expect(listProducts()).toHaveLength(48);
+  it("has 9 published ideas with 6 products each", () => {
+    expect(listIdeas()).toHaveLength(9);
+    expect(listProducts()).toHaveLength(54);
   });
   it("every revenue has a source and date", () => {
     for (const p of listProducts()) if (p.revenue) expect(p.revenue.sourceUrl && p.revenue.publishedAt).toBeTruthy();
@@ -33,6 +34,13 @@ describe("content", () => {
   it("computes top revenue", () => {
     const i = listIdeas()[0];
     expect(ideaStats(i).topRevenue).toBe(Math.max(...i.products.map((p) => p.revenue?.amountUsd ?? 0)));
+  });
+  it("compares only metrics with compatible reporting units and periods", () => {
+    const product = listProducts().find((p) => p.revenue && p.traffic)!;
+    expect(monthlyRevenue({ ...product, revenue: { ...product.revenue!, amountUsd: 1200, period: "year" } })).toBe(100);
+    expect(monthlyRevenue({ ...product, revenue: { ...product.revenue!, period: "total" } })).toBeNull();
+    expect(monthlyVisits({ ...product, traffic: { ...product.traffic!, period: "year" } })).toBeNull();
+    expect(monthlyVisits({ ...product, traffic: { ...product.traffic!, unit: "installs" } })).toBeNull();
   });
 });
 

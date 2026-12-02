@@ -1,4 +1,4 @@
-import { NextResponse, type NextRequest } from "next/server";
+import { after, NextResponse, type NextRequest } from "next/server";
 import { getProduct } from "@/lib/content";
 import { recordClick, resolveVisit } from "@/lib/redirect";
 import { adminClient } from "@/lib/supabase/server";
@@ -19,6 +19,6 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ slug
   const visit = resolveVisit(product, from, req.headers.get("x-vercel-ip-country"));
   if (!visit) return new NextResponse("Not found", { status: 404 });
   const db = adminClient();
-  if (db) await recordClick(visit.click, (c) => db.from("clicks").insert(c));
-  return NextResponse.redirect(visit.target, { status: 302, headers: { "X-Robots-Tag": "noindex, nofollow" } });
+  if (db) after(() => recordClick(visit.click, (c) => db.from("clicks").insert(c)));
+  return NextResponse.redirect(visit.target, { status: 302, headers: { "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow" } });
 }

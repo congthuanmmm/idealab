@@ -9,7 +9,7 @@ export const GROUPS = {
 } as const;
 export type Group = keyof typeof GROUPS;
 export const GROUP_KEYS = Object.keys(GROUPS) as Group[];
-export const isGroup = (g: string): g is Group => g in GROUPS;
+export const isGroup = (g: string): g is Group => Object.hasOwn(GROUPS, g);
 
 const img = z.object({
   src: z.string().startsWith("/"),

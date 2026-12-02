@@ -1,4 +1,5 @@
 """Sinh bài Cẩm nang Vibe Code từ tài liệu Build to Own (để ngoài repo).
+Phụ thuộc Python: google-auth, requests.
 Dùng: BTO_SRC=/path GOOGLE_VERTEX_SA_JSON='{...}' python3 scripts/gen_camnang.py [slug ...] [--force]
 """
 import concurrent.futures as cf, datetime, json, os, pathlib, re, sys, time, urllib.request, urllib.error
@@ -8,8 +9,8 @@ import google.auth.transport.requests as gr
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = pathlib.Path(os.environ.get("BTO_SRC", "/home/ubuntu/bto-src"))
 MODEL = os.environ.get("LLM_MODEL", "gemini-3.1-pro-preview")
-CAT = json.load(open(ROOT / "scripts/camnang-catalog.json"))
-IDEAS = {p.stem: json.load(open(p))["title"] for p in (ROOT / "content/ideas").glob("*.json")}
+CAT = json.load(open(ROOT / "scripts/camnang-catalog.json", encoding="utf-8"))
+IDEAS = {p.stem: json.load(open(p, encoding="utf-8"))["title"] for p in (ROOT / "content/ideas").glob("*.json")}
 VALID = [f"{g}/{s}" for g, items in CAT.items() for s, *_ in items]
 SA = json.loads(os.environ["GOOGLE_VERTEX_SA_JSON"])
 cred = service_account.Credentials.from_service_account_info(SA, scopes=["https://www.googleapis.com/auth/cloud-platform"])
@@ -53,13 +54,13 @@ def lesson_text(lid):
     out = []
     nd = SRC / "noi-dung" / f"{b}__{l}.json"
     if nd.exists():
-        d = json.load(open(nd))
+        d = json.load(open(nd, encoding="utf-8"))
         les = d["buoi"][0]["lessons"][0]
         out.append(f"# {les['title']}\n" + "\n".join(x.get("text", "") for x in les.get("blocks", [])))
     bg = SRC / "ban-ghi" / f"{b}__{l}.json"
     if bg.exists():
         try:
-            out.append("## Bản ghi lời giảng\n" + " ".join(p["text"] for p in json.load(open(bg))["paras"]))
+            out.append("## Bản ghi lời giảng\n" + " ".join(p["text"] for p in json.load(open(bg, encoding="utf-8"))["paras"]))
         except Exception:
             pass
     return "\n\n".join(out)
@@ -119,7 +120,7 @@ def gen(group, slug, title, lessons, force):
         if isinstance(review, list):
             review = review[0]
         (ROOT / "scripts/.reviews").mkdir(exist_ok=True)
-        json.dump(review, open(ROOT / f"scripts/.reviews/{slug}-{attempt}.json", "w"), ensure_ascii=False, indent=2)
+        json.dump(review, open(ROOT / f"scripts/.reviews/{slug}-{attempt}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         if review.get("pass") and review.get("score", 0) >= 8:
             break
         prompt = f"Nhóm: {group}\nslug: {slug}\nTiêu đề gợi ý: {title}\n\nBẢN NHÁP:\n{json.dumps(d, ensure_ascii=False)}\n\nBIÊN TẬP VIÊN YÊU CẦU SỬA:\n{json.dumps(review.get('issues', []), ensure_ascii=False)}\n\nViết lại toàn bộ bài, sửa hết các lỗi trên, giữ đúng quy tắc.\n\nTÀI LIỆU NGUỒN:\n{src}"
@@ -131,9 +132,9 @@ def gen(group, slug, title, lessons, force):
              "updated": datetime.date.today().isoformat(), "sections": [{k: v for k, v in s.items() if v} for s in d["sections"]],
              "faq": d["faq"], "sources": d["sources"], "related": d["related"], "ideas": d.get("ideas", [])}
     out.parent.mkdir(parents=True, exist_ok=True)
-    json.dump(entry, open(out, "w"), ensure_ascii=False, indent=2)
+    json.dump(entry, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     jobs = ROOT / "scripts/.image-jobs"; jobs.mkdir(exist_ok=True)
-    json.dump({"group": group, "slug": slug, "cover": d["cover"], "images": d["images"]}, open(jobs / f"{slug}.json", "w"), ensure_ascii=False, indent=2)
+    json.dump({"group": group, "slug": slug, "cover": d["cover"], "images": d["images"]}, open(jobs / f"{slug}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     return f"ok {slug} score={review.get('score')}"
 
 if __name__ == "__main__":

@@ -15,7 +15,7 @@ export function ThemeToggle() {
       onClick={toggle}
       aria-label={dark ? "Chuyển sang nền sáng" : "Chuyển sang nền tối"}
       title={dark ? "Nền sáng" : "Nền tối"}
-      className="grid size-8 place-items-center rounded-md border border-border text-muted transition hover:border-foreground/50 hover:text-foreground active:scale-95"
+      className="grid size-11 place-items-center rounded-md border border-border text-muted transition hover:border-foreground/50 hover:text-foreground active:scale-95"
     >
       {dark ? "☀" : "☾"}
     </button>

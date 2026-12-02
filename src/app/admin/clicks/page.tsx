@@ -7,9 +7,10 @@ export const metadata: Metadata = { title: "Clicks", robots: { index: false, fol
 
 const RANGES = { "7": 7, "30": 30, all: 0 } as const;
 
-export default async function ClicksPage({ searchParams }: { searchParams: Promise<{ range?: string }> }) {
-  const rangeKey = ((await searchParams).range ?? "30") as keyof typeof RANGES;
-  const days = RANGES[rangeKey] ?? 30;
+export default async function ClicksPage({ searchParams }: { searchParams: Promise<{ range?: string | string[] }> }) {
+  const { range } = await searchParams;
+  const rangeKey = range === "7" || range === "all" ? range : "30";
+  const days = RANGES[rangeKey];
   const db = adminClient();
   const counts = new Map<string, { total: number; affiliate: number }>();
   let error: string | null = null;
@@ -52,7 +53,7 @@ export default async function ClicksPage({ searchParams }: { searchParams: Promi
       {error && <p className="mt-4 rounded-md bg-amber-100 p-3 text-amber-800 dark:bg-amber-900/30 dark:text-amber-400 text-sm">{error}</p>}
       <table className="mt-6 w-full rounded-xl border border-border bg-card text-sm">
         <thead className="text-left text-xs uppercase text-muted">
-          <tr><th className="p-3">Sản phẩm</th><th className="p-3">Ý tưởng</th><th className="p-3">Link</th><th className="p-3 text-right">Click</th></tr>
+          <tr><th className="p-3">Sản phẩm</th><th className="p-3">Ý tưởng</th><th className="p-3">Link hiện tại</th><th className="p-3 text-right">Tổng click</th><th className="p-3 text-right">Click affiliate</th></tr>
         </thead>
         <tbody>
           {rows.map(({ p, c }) => (
@@ -61,6 +62,7 @@ export default async function ClicksPage({ searchParams }: { searchParams: Promi
               <td className="p-3 text-xs">{p.idea.title}</td>
               <td className="p-3 text-xs">{p.affiliateUrl ? "Affiliate" : "Trang chủ"}</td>
               <td className="p-3 text-right">{c.total}</td>
+              <td className="p-3 text-right">{c.affiliate}</td>
             </tr>
           ))}
         </tbody>

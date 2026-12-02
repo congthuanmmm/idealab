@@ -301,6 +301,41 @@ const evidence: Readonly<Record<string, Evidence>> = {
     ["https://www.clipster.com/", "Báo cáo chiến dịch — Dashboard tổng hợp số bài và lượt xem. Với chiến dịch âm nhạc, nhãn hàng có thể theo dõi lượt dùng âm thanh TikTok và lượt nghe Spotify."],
     ["https://www.clipster.com/help-centre/getting-started/how-does-clipster-work", "Thanh toán creator — Thu nhập từ bài đã duyệt vào số dư Clipster sau khi chiến dịch kết thúc. Creator có thể rút tiền khi đạt ngưỡng."],
   ],
+  "rank-prompt": [
+    "https://rankprompt.com/platform/",
+    "Theo dõi câu hỏi — Chạy bộ câu hỏi của khách trên nhiều công cụ AI và xem thương hiệu xuất hiện ở đâu.",
+    "So sánh đối thủ — Đối chiếu tần suất được nhắc và vị trí theo công cụ.",
+    "Phân tích nguồn — Xem trang nào được trích dẫn và dùng dữ liệu đó để ưu tiên nội dung.",
+  ],
+  "era-ai": [
+    "https://app.tryera.ai/docs",
+    "Đo theo lịch — Chạy câu hỏi qua nhiều công cụ AI và tổng hợp độ hiện diện, vị trí, sắc thái và nguồn trích dẫn.",
+    "So sánh đối thủ — Tra tỷ lệ xuất hiện và các câu trả lời đứng sau chỉ số.",
+    "Truy cập dữ liệu — Đọc kết quả theo thương hiệu, câu hỏi và nguồn trích dẫn qua API.",
+  ],
+  "promptmonitor-ai-visibility-geo-tracker": [
+    "https://help.promptmonitor.io/en/articles/6344845-how-to-get-started-with-promptmonitor",
+    "Theo dõi câu hỏi — Chọn câu hỏi, tên thương hiệu và biến thể để phát hiện lượt nhắc.",
+    "Xem câu trả lời và nguồn — Kiểm tra kết quả theo câu hỏi, các đối thủ được nhắc và trang AI dẫn nguồn.",
+    "Đề xuất việc cần làm — Xem danh sách cải thiện có thứ tự ưu tiên theo tuần.",
+  ],
+  "getmentioned": [
+    "https://www.getmentioned.co/",
+    "So sánh theo chủ đề — Xem câu hỏi và chủ đề nào tạo ra lượt nhắc cho từng thương hiệu.",
+    "Kiểm tra nguồn — Xem URL mà AI trích dẫn, công cụ AI nào dẫn chúng và thay đổi theo thời gian.",
+    "Phân tích khoảng trống — Tìm nội dung hoặc nguồn xuất hiện ở câu trả lời của đối thủ.",
+  ],
+  "airanq": [
+    "https://www.airanq.com/",
+    "Quét theo lịch — Chạy bộ câu hỏi trên nhiều mô hình, phát hiện tên thương hiệu và liên kết được dẫn.",
+    "Đọc báo cáo — Xem điểm theo tuần, câu trả lời gốc và thương hiệu cạnh tranh.",
+    "Ưu tiên cải thiện — Phân loại khoảng trống theo phạm vi nội dung, chất lượng hoặc độ uy tín.",
+  ],
+  "showyourbrand": [
+    "https://showyourbrand.app/",
+    "Theo dõi hằng tuần — Kiểm tra thương hiệu xuất hiện trong câu trả lời của ChatGPT, Claude, Perplexity và Gemini.",
+    "Kiểm tra trích dẫn — Xem thương hiệu có được dẫn nguồn và nhận gợi ý cải thiện độ hiện diện.",
+  ],
 };
 
 export type ProductBrief = {

@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { after } from "next/server";
 import { getIdea, listIdeas } from "@/lib/content";
 import { getVerifiedUser } from "@/lib/clerk-auth";
 import { adminClient } from "@/lib/supabase/server";
@@ -15,15 +16,17 @@ const inputSchema = z.discriminatedUnion("action", [
 
 const headers = { "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex" };
 
-async function record(event: "filter" | "open", ideaSlug: string | null) {
+function record(event: "filter" | "open", ideaSlug: string | null) {
   const db = adminClient();
   if (!db) return;
-  try {
-    const { error } = await db.from("niche_selector_events").insert({ event, idea_slug: ideaSlug });
-    if (error) console.error("niche selector event insert failed", error.code);
-  } catch {
-    console.error("niche selector event insert failed");
-  }
+  after(async () => {
+    try {
+      const { error } = await db.from("niche_selector_events").insert({ event, idea_slug: ideaSlug });
+      if (error) console.error("niche selector event insert failed", error.code);
+    } catch {
+      console.error("niche selector event insert failed");
+    }
+  });
 }
 
 export async function POST(request: Request) {
@@ -38,7 +41,7 @@ export async function POST(request: Request) {
   const input = parsed.data;
   if (input.action === "open") {
     if (!getIdea(input.slug)) return Response.json({ error: "not_found" }, { status: 404, headers });
-    await record("open", input.slug);
+    record("open", input.slug);
     return new Response(null, { status: 204, headers });
   }
 
@@ -51,6 +54,6 @@ export async function POST(request: Request) {
     .sort((a, b) => a.devTimeWeeks.max - b.devTimeWeeks.max || a.title.localeCompare(b.title, "vi"))
     .map(({ slug, title, platform, monetization, devTimeWeeks }) => ({ slug, title, platform, monetization, devTimeWeeks }));
 
-  await record("filter", null);
+  record("filter", null);
   return Response.json({ results }, { headers });
 }

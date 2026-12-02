@@ -1,3 +1,16 @@
+import type { Product } from "./schema";
+
+export function monthlyRevenue(product: Product): number | null {
+  const { revenue } = product;
+  if (revenue?.period === "month") return revenue.amountUsd;
+  if (revenue?.period === "year") return revenue.amountUsd / 12;
+  return null;
+}
+
+export function monthlyVisits({ traffic }: Product): number | null {
+  return traffic?.unit === "visits" && traffic.period === "month" ? traffic.value : null;
+}
+
 export function usd(n: number | undefined | null): string {
   if (n == null) return "Chưa công bố";
   if (n >= 1_000_000) return `$${(n / 1_000_000).toFixed(1).replace(/\.0$/, "")}M`;

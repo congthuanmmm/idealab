@@ -4,9 +4,6 @@ import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { StatCard } from "@/components/Metric";
 import { ProductTable } from "@/components/ProductTable";
-import { ProductIcon } from "@/components/ProductIcon";
-import { ProductFeaturesButton } from "@/components/ProductFeaturesButton";
-import { VisitButton } from "@/components/VisitButton";
 import { getIdea, ideaStats, listIdeas, monthlyRevenue } from "@/lib/content";
 import { COLOR_BG, COMPETITION_VI, MONETIZATION_VI, PLATFORM_VI, compact, usd, viDate } from "@/lib/format";
 import { SITE_URL } from "@/lib/site";
@@ -38,6 +35,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
   if (!idea) notFound();
   const stats = ideaStats(idea);
   const products = [...idea.products].sort((a, b) => monthlyRevenue(b) - monthlyRevenue(a));
+  const { visitCoverage } = stats;
   const from = `/y-tuong/${idea.slug}`;
   const jsonLd = {
     "@context": "https://schema.org",
@@ -79,14 +77,14 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
         </div>
 
         <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4">
-          <StatCard label="Revenue top 1" value={`${usd(stats.topRevenue)}/th`} hint={stats.top?.name} />
-          <StatCard label="Tổng traffic/tháng" value={compact(stats.totalTraffic)} hint="6 sản phẩm cộng lại" />
+          <StatCard label="Doanh thu cao nhất" value={`${usd(stats.topRevenue)}/tháng`} hint={stats.top?.name} />
+          <StatCard label="Tổng lượt truy cập/tháng" value={visitCoverage ? compact(stats.totalTraffic) : "Chưa có"} hint={`${visitCoverage}/${products.length} sản phẩm có số liệu truy cập`} />
           <StatCard label="Thời gian làm MVP" value={`${idea.devTimeWeeks.min}-${idea.devTimeWeeks.max} tuần`} hint="1 dev indie" />
           <StatCard label="Cạnh tranh" value={COMPETITION_VI[idea.competition]} hint={`Thị trường: ${idea.markets.join(", ")}`} />
         </div>
 
         <section className="mt-12">
-          <h2 className="text-lg font-bold">Tổng quan: 6 sản phẩm đang kiếm tiền</h2>
+          <h2 className="text-lg font-bold">Tổng quan: {products.length} sản phẩm trong ngách</h2>
           <div className="mt-4"><ProductTable products={products} from={from} /></div>
           <p className="mt-2 text-xs text-muted">
             Revenue là doanh thu 30 ngày đã xác minh và công bố công khai, bấm vào nguồn để kiểm tra. Cập nhật {viDate(idea.updatedAt)}.
@@ -123,33 +121,6 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           </div>
         </section>
 
-        <section className="mt-12">
-          <h2 className="text-lg font-bold">Ghé thăm từng sản phẩm</h2>
-          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {products.map((p) => (
-              <div key={p.slug} className="flex animate-fade-in flex-col rounded-xl border border-border bg-card p-4 transition hover:border-foreground/40">
-                <div className="flex items-center gap-3">
-                  <ProductIcon src={p.iconPath} name={p.name} size={40} />
-                  <div>
-                    <div className="font-bold">{p.name}</div>
-                    <div className="text-xs text-muted">{p.kind === "app" ? "App" : "SaaS"}{p.country ? ` · ${p.country}` : ""}</div>
-                  </div>
-                </div>
-                <p className="mt-3 flex-1 text-sm text-muted">{p.tagline}</p>
-                <div className="mt-4 flex items-center justify-between gap-2">
-                  <div className="flex gap-2 text-[11px] text-muted">
-                    {p.storeUrls.appStore && <a href={p.storeUrls.appStore} target="_blank" rel="nofollow noopener" className="underline">App Store</a>}
-                    {p.storeUrls.googlePlay && <a href={p.storeUrls.googlePlay} target="_blank" rel="nofollow noopener" className="underline">Google Play</a>}
-                  </div>
-                  <VisitButton product={p} from={from} />
-                </div>
-                  <div className="mt-2 self-end">
-                    <ProductFeaturesButton slug={p.slug} name={p.name} from={from} placement="card" />
-                  </div>
-              </div>
-            ))}
-          </div>
-        </section>
       </main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </>

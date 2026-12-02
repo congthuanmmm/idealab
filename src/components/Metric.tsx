@@ -17,10 +17,13 @@ export function RevenueCell({ product }: { product: Product }) {
 export function TrafficCell({ product }: { product: Product }) {
   const t = product.traffic;
   if (!t) return <span className="text-muted">Chưa có</span>;
+  const source = `${t.source.split(" (")[0]} · ${viDate(t.fetchedAt)}`;
   return (
     <span className="flex flex-col">
-      <span className="font-bold">{compact(t.value)}{t.unit === "installs" ? " lượt cài" : "/tháng"}</span>
-      <span className="text-[11px] text-muted">{t.source.split(" (")[0]}</span>
+      <span className="font-bold">{compact(t.value)}{t.unit === "installs" ? " lượt cài" : " lượt"}{t.period === "month" ? "/tháng" : t.period === "year" ? "/năm" : ""}</span>
+      {t.sourceUrl ? (
+        <a href={t.sourceUrl} target="_blank" rel="nofollow noopener" className="text-[11px] text-muted underline decoration-dotted hover:text-foreground">{source}</a>
+      ) : <span className="text-[11px] text-muted">{source}</span>}
     </span>
   );
 }

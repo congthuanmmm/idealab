@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { ideaSchema, PRODUCTS_PER_IDEA, type Idea, type Product } from "./schema";
+import { monthlyRevenue as knownMonthlyRevenue, monthlyVisits } from "./format";
 
 const DIR = path.join(process.cwd(), "content", "ideas");
 
@@ -55,14 +56,14 @@ export function getProduct(slug: string): ProductWithIdea | undefined {
 }
 
 export function monthlyRevenue(p: Product): number {
-  return p.revenue?.period === "month" ? p.revenue.amountUsd : p.revenue?.period === "year" ? p.revenue.amountUsd / 12 : 0;
+  return knownMonthlyRevenue(p) ?? 0;
 }
 
 export function ideaStats(idea: Idea) {
   const revenues = idea.products.map(monthlyRevenue);
-  const traffic = idea.products.reduce((s, p) => s + (p.traffic?.unit === "visits" ? p.traffic.value : 0), 0);
+  const traffic = idea.products.map(monthlyVisits).filter((value) => value !== null);
   const top = [...idea.products].sort((a, b) => monthlyRevenue(b) - monthlyRevenue(a))[0];
-  return { topRevenue: Math.max(0, ...revenues), totalRevenue: revenues.reduce((a, b) => a + b, 0), totalTraffic: traffic, top };
+  return { topRevenue: Math.max(0, ...revenues), totalRevenue: revenues.reduce((a, b) => a + b, 0), totalTraffic: traffic.reduce((a, b) => a + b, 0), visitCoverage: traffic.length, top };
 }
 
 export { visitHref, visitRel } from "./links";

@@ -62,21 +62,21 @@ export function NicheSelector({ articlePath, intro }: { articlePath: string; int
       <form onSubmit={submit} className="mt-4 grid gap-3 sm:grid-cols-3">
         <label className="text-sm font-medium">
           Nền tảng
-          <select name="platform" className={fieldClass}>
+          <select name="platform" disabled={status === "loading"} className={fieldClass}>
             <option value="">Tất cả</option>
             {Object.entries(PLATFORM_VI).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
           </select>
         </label>
         <label className="text-sm font-medium">
           Thời gian build tối đa
-          <select name="weeks" className={fieldClass}>
+          <select name="weeks" disabled={status === "loading"} className={fieldClass}>
             <option value="">Không giới hạn</option>
             {[2, 4, 6, 8, 12, 16].map((weeks) => <option key={weeks} value={weeks}>{weeks} tuần</option>)}
           </select>
         </label>
         <label className="text-sm font-medium">
           Mô hình kiếm tiền
-          <select name="monetization" className={fieldClass}>
+          <select name="monetization" disabled={status === "loading"} className={fieldClass}>
             <option value="">Tất cả</option>
             {Object.entries(MONETIZATION_VI).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
           </select>

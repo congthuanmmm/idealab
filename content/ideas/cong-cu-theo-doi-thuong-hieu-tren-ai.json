@@ -1,0 +1,141 @@
+{
+  "slug": "cong-cu-theo-doi-thuong-hieu-tren-ai",
+  "status": "published",
+  "title": "Công cụ theo dõi thương hiệu trên AI (GEO)",
+  "tagline": "Đo xem ChatGPT, Gemini và Perplexity nhắc đến ai, dẫn nguồn nào và thương hiệu của bạn đứng ở đâu.",
+  "emoji": "🔎",
+  "color": "purple",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 6,
+    "max": 10
+  },
+  "markets": [
+    "US",
+    "UK",
+    "EU"
+  ],
+  "competition": "high",
+  "sections": {
+    "idea": "Một công cụ GEO chạy định kỳ bộ câu hỏi mà khách hàng dùng để tìm sản phẩm. Với mỗi lần chạy, lưu mô hình, thị trường, câu trả lời và liên kết được trích dẫn, rồi đối chiếu thương hiệu với đối thủ.\n\nMVP ước tính 6–10 tuần nếu giới hạn ở hai mô hình, một thị trường và một báo cáo tuần. Bắt đầu bằng phát hiện tên thương hiệu và URL. Chỉ thêm đề xuất nội dung sau khi khách hàng có thể kiểm tra lại kết quả từ câu trả lời gốc.",
+    "audience": "Đội marketing SaaS, agency SEO và thương hiệu thương mại điện tử muốn biết khách có gặp họ khi hỏi AI về một vấn đề hoặc loại sản phẩm hay không. Thị trường trong mục này là gợi ý thử nghiệm cho MVP.",
+    "retention": "Khách quay lại để xem thay đổi theo tuần, phát hiện đối thủ mới và kiểm tra kết quả sau khi cập nhật nội dung. Giữ cùng bộ câu hỏi và ghi rõ mô hình, thị trường để xu hướng có thể so sánh. Có thể tính phí theo số thương hiệu, câu hỏi và tần suất chạy."
+  },
+  "keywords": {
+    "store": [
+      "AI brand monitoring",
+      "AI visibility tracker",
+      "GEO analytics"
+    ],
+    "google": [
+      "công cụ GEO",
+      "theo dõi thương hiệu trên ChatGPT",
+      "AI visibility tracker",
+      "AI citation monitoring",
+      "GEO analytics for agencies"
+    ]
+  },
+  "products": [
+    {
+      "slug": "rank-prompt",
+      "name": "Rank Prompt",
+      "homepageUrl": "https://rankprompt.com/",
+      "tagline": "Đo độ hiện diện, vị trí và nguồn trích dẫn của thương hiệu trong câu trả lời AI.",
+      "kind": "saas",
+      "source": "trustmrr",
+      "trustmrrUrl": "https://trustmrr.com/startup/rank-prompt",
+      "revenue": {
+        "amountUsd": 51806,
+        "period": "month",
+        "publishedAt": "2026-12-02",
+        "sourceUrl": "https://trustmrr.com/startup/rank-prompt",
+        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
+      },
+      "traffic": {
+        "value": 27417,
+        "unit": "visits",
+        "period": "month",
+        "source": "TrustMRR (snapshot 30 ngày)",
+        "sourceUrl": "https://trustmrr.com/startup/rank-prompt",
+        "fetchedAt": "2026-12-02"
+      }
+    },
+    {
+      "slug": "era-ai",
+      "name": "Era AI",
+      "homepageUrl": "https://tryera.ai/",
+      "tagline": "Theo dõi độ hiện diện GEO theo mô hình và thị trường, kèm công cụ cải thiện nội dung.",
+      "kind": "saas",
+      "source": "trustmrr",
+      "trustmrrUrl": "https://trustmrr.com/startup/era-ai",
+      "revenue": {
+        "amountUsd": 4506,
+        "period": "month",
+        "publishedAt": "2026-12-02",
+        "sourceUrl": "https://trustmrr.com/startup/era-ai",
+        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
+      }
+    },
+    {
+      "slug": "promptmonitor-ai-visibility-geo-tracker",
+      "name": "Promptmonitor",
+      "homepageUrl": "https://www.promptmonitor.io/",
+      "tagline": "Theo dõi câu hỏi, thương hiệu cạnh tranh và nguồn AI sử dụng.",
+      "kind": "saas",
+      "source": "trustmrr",
+      "trustmrrUrl": "https://trustmrr.com/startup/promptmonitor-ai-visibility-geo-tracker",
+      "revenue": {
+        "amountUsd": 1826,
+        "period": "month",
+        "publishedAt": "2026-01-25",
+        "sourceUrl": "https://trustmrr.com/startup/promptmonitor-ai-visibility-geo-tracker",
+        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
+      }
+    },
+    {
+      "slug": "getmentioned",
+      "name": "GetMentioned",
+      "homepageUrl": "https://getmentioned.co/",
+      "tagline": "So sánh mức độ được AI giới thiệu theo chủ đề, đối thủ và nguồn trích dẫn.",
+      "kind": "saas",
+      "source": "trustmrr",
+      "trustmrrUrl": "https://trustmrr.com/startup/getmentioned",
+      "revenue": {
+        "amountUsd": 741,
+        "period": "month",
+        "publishedAt": "2026-12-02",
+        "sourceUrl": "https://trustmrr.com/startup/getmentioned",
+        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
+      }
+    },
+    {
+      "slug": "airanq",
+      "name": "AIRanQ",
+      "homepageUrl": "https://www.airanq.com/",
+      "tagline": "Quét câu hỏi theo tuần để xem AI giới thiệu thương hiệu nào và ưu tiên việc cần sửa.",
+      "kind": "saas",
+      "source": "trustmrr",
+      "trustmrrUrl": "https://trustmrr.com/startup/airanq",
+      "revenue": {
+        "amountUsd": 0,
+        "period": "month",
+        "publishedAt": "2026-12-02",
+        "sourceUrl": "https://trustmrr.com/startup/airanq",
+        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
+      }
+    },
+    {
+      "slug": "showyourbrand",
+      "name": "ShowYourBrand",
+      "homepageUrl": "https://showyourbrand.app/",
+      "tagline": "Theo dõi định kỳ thương hiệu được nhắc và dẫn nguồn trong công cụ trả lời AI.",
+      "kind": "saas",
+      "source": "trustmrr",
+      "trustmrrUrl": "https://trustmrr.com/startup/showyourbrand"
+    }
+  ],
+  "updatedAt": "2026-12-02"
+}

@@ -42,7 +42,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Link href="/dieu-khoan" className="text-muted hover:text-foreground">Điều khoản sử dụng</Link>
             </div>
             <p className="text-xs text-muted">
-              Một số nút Visit Site có thể là link affiliate. IdeaLab có thể nhận hoa hồng mà bạn không phải trả thêm.
+              IdeaLab có thể nhận hoa hồng từ liên kết được đánh dấu Tiếp thị.
               Số liệu doanh thu lấy từ nguồn công khai, xem trang Phương pháp.
             </p>
           </div>

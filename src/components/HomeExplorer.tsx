@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Idea } from "@/lib/schema";
 import type { ProductWithIdea } from "@/lib/content";
-import { COLOR_BG, COLOR_CARD, PLATFORM_VI, usd } from "@/lib/format";
+import { COLOR_BG, COLOR_CARD, PLATFORM_VI, monthlyRevenue, monthlyVisits, usd } from "@/lib/format";
 import { ProductTable } from "./ProductTable";
 
 type IdeaCard = Pick<Idea, "slug" | "title" | "tagline" | "emoji" | "color" | "platform" | "keywords"> & { topRevenue: number; count: number };
@@ -15,6 +15,7 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
   const [kind, setKind] = useState<"all" | "app" | "saas">("all");
   const [sort, setSort] = useState<Sort>("revenue");
   const nq = norm(q.trim());
+  const resetSearch = () => { setQ(""); setKind("all"); };
 
   const shownIdeas = useMemo(
     () => ideas.filter((i) => !nq || norm([i.title, i.tagline, ...i.keywords.store, ...i.keywords.google].join(" ")).includes(nq)),
@@ -24,28 +25,32 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
     const list = products.filter(
       (p) => (kind === "all" || p.kind === kind) && (!nq || norm([p.name, p.tagline, p.idea.title].join(" ")).includes(nq)),
     );
-    const val = (p: ProductWithIdea) => (sort === "revenue" ? p.revenue?.amountUsd ?? -1 : p.traffic?.value ?? -1);
+    const val = (p: ProductWithIdea) => (sort === "revenue" ? monthlyRevenue(p) : monthlyVisits(p)) ?? -1;
     return [...list].sort((a, b) => val(b) - val(a));
   }, [products, kind, sort, nq]);
 
   return (
     <>
       <div className="mx-auto mt-8 max-w-xl">
-        <label className="flex items-center gap-2 rounded-xl border border-input bg-card px-4 py-3 shadow-sm transition focus-within:border-foreground/50 focus-within:ring-[3px] focus-within:ring-foreground/10">
+        <div className="flex items-center gap-2 rounded-xl border border-input bg-card px-4 shadow-sm transition focus-within:border-foreground/50 focus-within:ring-[3px] focus-within:ring-foreground/10">
           <span aria-hidden className="text-muted">⌕</span>
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder='Tìm ý tưởng hoặc sản phẩm, ví dụ "calo", "chatbot"'
-            className="w-full bg-transparent text-sm outline-none placeholder:text-muted"
-            aria-label="Tìm kiếm"
+            placeholder='Ví dụ: calo, chatbot, Postiz'
+            className="min-h-12 w-full bg-transparent text-sm outline-none placeholder:text-muted"
+            aria-label="Tìm ngách hoặc sản phẩm"
           />
-        </label>
+          {q && <button type="button" onClick={() => setQ("")} className="min-h-11 shrink-0 rounded-md px-2 text-xs font-semibold text-muted hover:bg-hover hover:text-foreground">Xóa</button>}
+        </div>
       </div>
 
       <section id="y-tuong" className="mt-14 scroll-mt-6">
-        <h2 className="text-lg font-bold">{shownIdeas.length} ý tưởng có doanh thu thật</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-xl font-bold">Khám phá ngách</h2>
+          <Link href="/cam-nang/huong-dan/xac-thuc-y-tuong-7-ngay#bo-chon-ngach" className="inline-flex min-h-11 items-center text-sm font-semibold text-indigo-700 underline underline-offset-4 dark:text-indigo-200">Mở bộ chọn ngách</Link>
+        </div>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {shownIdeas.map((i, n) => (
             <Link
               key={i.slug}
@@ -73,21 +78,27 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
 
       <section id="top-san-pham" className="mt-14 scroll-mt-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="text-lg font-bold">Top sản phẩm</h2>
+          <h2 className="text-xl font-bold">So sánh sản phẩm</h2>
           <div className="flex flex-wrap gap-2 text-xs">
             {(["all", "app", "saas"] as const).map((k) => (
-              <button key={k} onClick={() => setKind(k)} className={`rounded-md border px-3 py-1 transition active:scale-95 ${kind === k ? "btn-primary border-foreground bg-foreground text-background dark:border-transparent" : "border-input bg-card hover:border-foreground/40"}`}>
+              <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)} className={`min-h-11 rounded-md border px-3 transition active:scale-95 ${kind === k ? "btn-primary border-foreground bg-foreground text-background dark:border-transparent" : "border-input bg-card hover:border-foreground/40"}`}>
                 {k === "all" ? "Tất cả" : k === "app" ? "App" : "SaaS"}
               </button>
             ))}
-            <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="rounded-md border border-input bg-card px-2 py-1" aria-label="Sắp xếp">
-              <option value="revenue">Theo revenue</option>
-              <option value="traffic">Theo traffic</option>
+            <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="min-h-11 rounded-md border border-input bg-background px-2" aria-label="Sắp xếp sản phẩm">
+              <option value="revenue">Theo doanh thu</option>
+              <option value="traffic">Theo lượt truy cập</option>
             </select>
           </div>
         </div>
         <div className="mt-4">
-          <ProductTable products={shownProducts} from="/" showIdea />
+          <p role="status" className="mb-3 text-sm text-muted">{shownProducts.length} sản phẩm</p>
+          {shownProducts.length ? <ProductTable products={shownProducts} from="/" showIdea /> : (
+            <div className="rounded-xl border border-border bg-card p-5">
+              <p className="text-sm text-muted">Không có sản phẩm phù hợp. Thử tên ngắn hơn hoặc bỏ bộ lọc loại.</p>
+              <button type="button" onClick={resetSearch} className="mt-2 min-h-11 rounded-lg border border-input px-3 text-sm font-semibold hover:bg-hover">Đặt lại tìm kiếm</button>
+            </div>
+          )}
         </div>
       </section>
     </>

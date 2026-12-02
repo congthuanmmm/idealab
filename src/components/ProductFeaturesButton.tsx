@@ -45,7 +45,7 @@ function BriefContent({ slug, returnTo }: { slug: string; returnTo: string }) {
     return (
       <div className="space-y-4 text-sm">
         <p>Đăng nhập để xem tính năng và nguồn xác minh của sản phẩm.</p>
-        <Link href={loginHref(returnTo)} prefetch={false} className="btn-primary inline-flex rounded-lg bg-foreground px-3 py-2 font-bold text-background dark:border-transparent">
+        <Link href={loginHref(window.location.pathname + window.location.search + returnTo)} prefetch={false} className="btn-primary inline-flex rounded-lg bg-foreground px-3 py-2 font-bold text-background dark:border-transparent">
           Đăng nhập bằng Google
         </Link>
       </div>
@@ -82,26 +82,31 @@ function BriefContent({ slug, returnTo }: { slug: string; returnTo: string }) {
   );
 }
 
-export function ProductFeaturesButton({ slug, name, from, placement = "table" }: {
+export function ProductFeaturesButton({ slug, name, from }: {
   slug: string;
   name: string;
   from: string;
-  placement?: "table" | "card";
 }) {
   const [open, setOpen] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
-  const id = `features-${placement}-${slug}`;
-  const returnTo = `${from}#${id}`;
+  const id = `features-table-${slug}`;
 
   useEffect(() => {
-    if (window.location.hash !== `#${id}`) return;
-    window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
-    const modal = dialog.current;
-    if (!modal || modal.open) return;
-    modal.showModal();
-    setOpen(true);
-  }, [id]);
+    function openFromHash() {
+      const hash = window.location.hash;
+      const legacyCard = from.startsWith("/y-tuong/") && hash === `#features-card-${slug}`;
+      if (hash !== `#${id}` && !legacyCard) return;
+      const modal = dialog.current;
+      if (!modal || modal.open) return;
+      window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+      modal.showModal();
+      setOpen(true);
+    }
+    openFromHash();
+    window.addEventListener("hashchange", openFromHash);
+    return () => window.removeEventListener("hashchange", openFromHash);
+  }, [from, id, slug]);
 
   return (
     <>
@@ -111,7 +116,7 @@ export function ProductFeaturesButton({ slug, name, from, placement = "table" }:
         type="button"
         aria-haspopup="dialog"
         aria-label={`Tính năng của ${name}`}
-        className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-blue-700 bg-blue-700 px-3 text-xs font-bold text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 dark:border-blue-300 dark:bg-blue-300 dark:text-slate-950 dark:hover:bg-blue-200"
+        className="inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-lg bg-[#8ac0f2] px-3 text-xs font-bold text-slate-950 transition-colors hover:bg-[#acdfff] focus-visible:outline-2 focus-visible:outline-offset-2"
         onClick={() => {
           dialog.current?.showModal();
           setOpen(true);
@@ -131,10 +136,10 @@ export function ProductFeaturesButton({ slug, name, from, placement = "table" }:
         <div className="mb-4 flex items-start justify-between gap-3">
           <h3 id={`${id}-title`} className="font-bold">Tính năng của {name}</h3>
           <form method="dialog">
-            <button type="submit" className="rounded-md border border-border px-2 py-1 text-xs hover:bg-hover">Đóng</button>
+            <button type="submit" className="min-h-11 rounded-md border border-border px-3 text-xs hover:bg-hover">Đóng</button>
           </form>
         </div>
-        {open && <BriefContent slug={slug} returnTo={returnTo} />}
+        {open && <BriefContent slug={slug} returnTo={`#${id}`} />}
       </dialog>
     </>
   );

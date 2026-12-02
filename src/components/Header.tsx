@@ -5,19 +5,20 @@ import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
   return (
-    <header className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-5">
-      <Link href="/" className="flex shrink-0 items-center gap-1.5" aria-label="IdeaLab">
-        <Image src="/brand/idealab-mark.svg" width={32} height={32} alt="" />
-        <Image src="/brand/idealab-wordmark.svg" width={116} height={24} alt="" />
+    <header className="mx-auto grid max-w-5xl grid-cols-[1fr_auto] items-center gap-x-4 gap-y-1 px-4 py-4 lg:grid-cols-[auto_1fr_auto] lg:gap-y-3 lg:py-5">
+      <Link href="/" className="relative col-start-1 row-start-1 block h-12 w-[174px] overflow-hidden rounded-lg max-[374px]:h-9 max-[374px]:w-[131px]" aria-label="IdeaLab">
+        <Image src="/brand/idealab-a.png" width={261} height={87} loading="eager" alt="" className="absolute -left-[45px] -top-[17px] max-w-none max-[374px]:-left-[34px] max-[374px]:-top-[13px] max-[374px]:h-auto max-[374px]:w-[196px]" />
       </Link>
-      <nav className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
+      <nav aria-label="Điều hướng chính" className="col-span-2 row-start-2 flex flex-wrap items-center gap-x-4 gap-y-0.5 text-xs font-medium sm:text-sm lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:justify-end [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">
         <Link href="/#y-tuong" className="text-muted hover:text-foreground">Ý tưởng</Link>
         <Link href="/#top-san-pham" className="text-muted hover:text-foreground">Top sản phẩm</Link>
         <Link href="/cam-nang" className="text-muted hover:text-foreground">Cẩm nang Vibe Code</Link>
         <Link href="/phuong-phap" className="text-muted hover:text-foreground">Phương pháp</Link>
+      </nav>
+      <div className="col-start-2 row-start-1 flex items-center gap-2 lg:col-start-3">
         <ThemeToggle />
         {process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ? <HeaderAccount /> : <LoginLink />}
-      </nav>
+      </div>
     </header>
   );
 }

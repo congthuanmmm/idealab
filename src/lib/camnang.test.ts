@@ -27,5 +27,6 @@ describe("cẩm nang content", () => {
   it("isGroup rejects unknown groups", () => {
     expect(isGroup("thuat-ngu")).toBe(true);
     expect(isGroup("blog")).toBe(false);
+    expect(isGroup("constructor")).toBe(false);
   });
 });
