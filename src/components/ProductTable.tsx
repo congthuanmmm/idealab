@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ProductWithIdea } from "@/lib/content";
 import type { Product } from "@/lib/schema";
 import { ProductIcon } from "./ProductIcon";
+import { ProductFeaturesButton } from "./ProductFeaturesButton";
 import { RevenueCell, TrafficCell } from "./Metric";
 import { VisitButton } from "./VisitButton";
 
@@ -43,7 +44,12 @@ export function ProductTable({ products, from, showIdea = false }: { products: (
               </td>
               <td className="px-3 py-3"><TrafficCell product={p} /></td>
               <td className="px-3 py-3"><RevenueCell product={p} /></td>
-              <td className="px-3 py-3 text-right"><VisitButton product={p} from={from} /></td>
+              <td className="px-3 py-3 text-right">
+                <div className="flex flex-col items-end gap-2">
+                  <VisitButton product={p} from={from} />
+                  <ProductFeaturesButton slug={p.slug} name={p.name} from={from} />
+                </div>
+              </td>
             </tr>
           ))}
         </tbody>

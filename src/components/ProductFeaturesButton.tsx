@@ -1,0 +1,135 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+import { loginHref } from "@/lib/auth-links";
+import type { ProductBrief } from "@/lib/product-briefs";
+import { viDate } from "@/lib/format";
+
+type BriefState =
+  | { status: "loading" | "sign-in" | "error" }
+  | { status: "ready"; brief: ProductBrief | null };
+
+function BriefContent({ slug, returnTo }: { slug: string; returnTo: string }) {
+  const [state, setState] = useState<BriefState>({ status: "loading" });
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    async function load() {
+      try {
+        const response = await fetch(`/api/product-briefs/${encodeURIComponent(slug)}`, {
+          signal: controller.signal,
+          cache: "no-store",
+        });
+        if (controller.signal.aborted) return;
+        if (response.status === 401) {
+          setState({ status: "sign-in" });
+          return;
+        }
+        if (!response.ok) throw new Error("Could not load product brief");
+        const { brief }: { brief: ProductBrief | null } = await response.json();
+        if (!controller.signal.aborted) setState({ status: "ready", brief });
+      } catch {
+        if (!controller.signal.aborted) setState({ status: "error" });
+      }
+    }
+
+    void load();
+    return () => controller.abort();
+  }, [slug]);
+
+  if (state.status === "loading") return <p role="status" className="text-sm text-muted">Đang tải tính năng…</p>;
+  if (state.status === "error") return <p role="status" className="text-sm text-muted">Chưa tải được tính năng. Đóng hộp thoại và thử lại.</p>;
+  if (state.status === "sign-in") {
+    return (
+      <div className="space-y-4 text-sm">
+        <p>Đăng nhập để xem tính năng và nguồn xác minh của sản phẩm.</p>
+        <Link href={loginHref(returnTo)} prefetch={false} className="btn-primary inline-flex rounded-lg bg-foreground px-3 py-2 font-bold text-background dark:border-transparent">
+          Đăng nhập bằng Google
+        </Link>
+      </div>
+    );
+  }
+  if (state.status !== "ready" || !state.brief?.features.length) {
+    return <p className="text-sm text-muted">Chưa xác minh được tính năng của sản phẩm này.</p>;
+  }
+
+  return (
+    <div className="space-y-3 text-sm">
+      <ul className="list-disc space-y-2 pl-5">
+        {state.brief.features.map(({ text, sourceUrl }) => (
+          <li key={text}>
+            {text}{" "}
+            <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="text-muted underline underline-offset-2">
+              Nguồn chính thức
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p className="text-xs text-muted">Kiểm tra ngày {viDate(state.brief.checkedAt)}</p>
+      <form action="/auth/logout" method="post">
+        <input name="next" type="hidden" value={returnTo.split("#")[0]} />
+        <button className="text-xs text-muted underline">Đăng xuất</button>
+      </form>
+    </div>
+  );
+}
+
+export function ProductFeaturesButton({ slug, name, from, placement = "table" }: {
+  slug: string;
+  name: string;
+  from: string;
+  placement?: "table" | "card";
+}) {
+  const [open, setOpen] = useState(false);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const id = `features-${placement}-${slug}`;
+  const returnTo = `${from}#${id}`;
+
+  useEffect(() => {
+    if (window.location.hash !== `#${id}`) return;
+    window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+    const modal = dialog.current;
+    if (!modal || modal.open) return;
+    modal.showModal();
+    setOpen(true);
+  }, [id]);
+
+  return (
+    <>
+      <button
+        ref={trigger}
+        id={id}
+        type="button"
+        aria-haspopup="dialog"
+        aria-label={`Tính năng của ${name}`}
+        className="rounded-md border border-border px-2.5 py-1.5 text-xs font-medium hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2"
+        onClick={() => {
+          dialog.current?.showModal();
+          setOpen(true);
+        }}
+      >
+        Tính năng
+      </button>
+      <dialog
+        ref={dialog}
+        aria-labelledby={`${id}-title`}
+        onClose={() => {
+          setOpen(false);
+          trigger.current?.focus();
+        }}
+        className="fixed inset-0 m-auto max-h-[80dvh] w-[calc(100%_-_2rem)] max-w-lg overflow-y-auto rounded-2xl border border-border bg-card p-5 text-left text-foreground shadow-xl backdrop:bg-black/60"
+      >
+        <div className="mb-4 flex items-start justify-between gap-3">
+          <h3 id={`${id}-title`} className="font-bold">Tính năng của {name}</h3>
+          <form method="dialog">
+            <button type="submit" className="rounded-md border border-border px-2 py-1 text-xs hover:bg-hover">Đóng</button>
+          </form>
+        </div>
+        {open && <BriefContent slug={slug} returnTo={returnTo} />}
+      </dialog>
+    </>
+  );
+}

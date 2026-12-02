@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { StatCard } from "@/components/Metric";
 import { ProductTable } from "@/components/ProductTable";
 import { ProductIcon } from "@/components/ProductIcon";
+import { ProductFeaturesButton } from "@/components/ProductFeaturesButton";
 import { VisitButton } from "@/components/VisitButton";
 import { getIdea, ideaStats, listIdeas, monthlyRevenue } from "@/lib/content";
 import { COLOR_BG, COMPETITION_VI, MONETIZATION_VI, PLATFORM_VI, compact, usd, viDate } from "@/lib/format";
@@ -142,6 +143,9 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
                   </div>
                   <VisitButton product={p} from={from} />
                 </div>
+                  <div className="mt-2 self-end">
+                    <ProductFeaturesButton slug={p.slug} name={p.name} from={from} placement="card" />
+                  </div>
               </div>
             ))}
           </div>

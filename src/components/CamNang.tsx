@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
+import { NicheSelector } from "@/components/NicheSelector";
 import { GROUPS, entries, entry, entryHref, relatedEntries, type Group, type Img } from "@/lib/camnang";
 import { getIdea } from "@/lib/content";
 import { SITE_URL } from "@/lib/site";
@@ -80,6 +81,12 @@ export function EntryPage({ group, slug }: { group: Group; slug: string }) {
               {s.image ? <Figure img={s.image} /> : null}
             </section>
           ))}
+          {group === "huong-dan" && slug === "xac-thuc-y-tuong-7-ngay" && (
+            <NicheSelector
+              articlePath={url}
+              intro="Bộ chọn lọc các ngách app theo nền tảng, thời gian và mô hình kiếm tiền. Mở một ngách phù hợp để xem sản phẩm thật và số liệu công bố, rồi chọn một giả thuyết để kiểm chứng."
+            />
+          )}
           {e.table ? (
             <div className="overflow-x-auto rounded-xl border border-border bg-card">
               <table className="w-full min-w-[520px] text-left text-sm">
