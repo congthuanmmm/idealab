@@ -12,7 +12,7 @@ export default function OG() {
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 80, background: "linear-gradient(200deg,#33315e 0%,#1b1626 45%,#161322 70%,#231b41 100%)", color: "#fafafa", fontFamily: "monospace" }}>
         <div style={{ fontSize: 40, fontWeight: 700 }}>IdeaLab</div>
         <div style={{ fontSize: 68, fontWeight: 700, marginTop: 24 }}>Ý tưởng app &amp; SaaS có doanh thu thật</div>
-        <div style={{ fontSize: 32, marginTop: 24 }}>{ideas.length} ngách · {productCount} sản phẩm · traffic + revenue có nguồn</div>
+        <div style={{ fontSize: 32, marginTop: 24 }}>{`${ideas.length} ngách · ${productCount} sản phẩm · traffic + revenue có nguồn`}</div>
       </div>
     ),
     size,
