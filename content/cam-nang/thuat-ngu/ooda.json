@@ -1,0 +1,97 @@
+{
+  "status": "published",
+  "title": "Vòng lặp OODA cho người làm sản phẩm",
+  "description": "Hướng dẫn ứng dụng vòng lặp OODA để quan sát vấn đề, định nghĩa nhu cầu và dùng AI tự build sản phẩm giải quyết đúng pain point thực tế.",
+  "answer": "Vòng lặp OODA (Observe - Orient - Decide - Act) là khung tư duy giúp người làm sản phẩm liên tục phát hiện các điểm bất hợp lý để tìm ra vấn đề xứng đáng giải quyết. Thay vì lao vào code ngay, bạn dùng OODA để gọi tên chính xác nhu cầu, đánh giá thị trường và quyết định tự build bằng AI hay mua giải pháp có sẵn.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Chữ O đầu tiên: Quan sát (Observe) mọi thứ xung quanh",
+      "paragraphs": [
+        "Vòng lặp OODA (Observe, Orient, Decide, Act) là khung tư duy giúp xử lý thông tin và ra quyết định nhanh chóng. Trong quá trình làm sản phẩm, bước quan trọng nhất bắt đầu từ chữ O đầu tiên: Quan sát (Observe). Bạn không cần phải tìm kiếm những ý tưởng vĩ mô hay thay đổi thế giới. Hãy bắt đầu bằng việc để ý mọi thứ đang diễn ra trong ngày làm việc của chính mình.",
+        "Những điểm gây khó chịu nhỏ nhất thường là khởi nguồn cho một sản phẩm tốt. Đó có thể là một quy trình thủ công lặp đi lặp lại, một phần mềm có giá quá cao so với giá trị thực tế, hoặc một công cụ không hỗ trợ tốt ngôn ngữ địa phương. Hãy liên tục sưu tầm và ghi chép lại những điểm bất hợp lý này vào một danh sách.",
+        "Sau khi có danh sách các vấn đề quan sát được, bạn cần sắp xếp chúng theo thứ tự ưu tiên. Vòng lặp OODA yêu cầu bạn phải lặp lại quá trình này liên tục và ngày càng nhanh hơn. Bạn càng quan sát nhạy bén, kho ý tưởng sản phẩm thực tế của bạn càng dồi dào, tạo nền tảng vững chắc cho các bước tiếp theo."
+      ]
+    },
+    {
+      "heading": "Định nghĩa rõ nhu cầu (Orient) để không bị AI dẫn dắt",
+      "paragraphs": [
+        "Sau khi quan sát, bước tiếp theo là định nghĩa và gọi tên chính xác vấn đề. Khi vấn đề được gọi tên rõ ràng, bạn mới biết đâu là thứ thật sự cần giải quyết. Trong kỷ nguyên AI, cách làm (how) rất dễ tìm, nhưng xác định đúng thứ cần làm (what) và lý do làm (why) mới là yếu tố quyết định sự thành bại của sản phẩm.",
+        "Nhiều người mắc sai lầm khi vừa có ý tưởng đã ngay lập tức mở AI lên và yêu cầu viết code. Nếu chỉ liên tục đồng ý với những gì AI gợi ý, bạn không còn là người điều khiển AI nữa. Ngược lại, AI đang dẫn bạn đi theo một kịch bản có sẵn của nó và tạo ra một sản phẩm xa rời nhu cầu thực tế.",
+        "Để quá trình định nghĩa vấn đề hiệu quả, bạn cần trả lời rõ ba câu hỏi: Sản phẩm này giải quyết nỗi đau gì? Đối tượng sử dụng cuối cùng là ai? Luồng người dùng (user flow) sẽ đi qua những bước nào? Hãy dùng AI để lên kế hoạch trước, yêu cầu AI viết tài liệu đặc tả (spec) dựa trên bối cảnh bạn cung cấp trước khi bắt tay vào triển khai."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/ooda-1-v2.webp",
+        "alt": "Minh hoạ người cầm vô lăng điều khiển hướng đi trong khi robot ngồi ghế phụ",
+        "caption": "Người dùng phải nắm quyền điều khiển hướng đi, AI chỉ đóng vai trò hỗ trợ triển khai.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Đưa ra quyết định (Decide): Khi nào nên tự build?",
+      "paragraphs": [
+        "Trước khi bắt tay vào làm, hãy kiểm tra xem thị trường đã có ai giải quyết vấn đề này chưa. Nếu một giải pháp hiện có đã làm tốt và giá cả hợp lý, hãy trả tiền để dùng cho nhanh. Việc tự build chỉ nên thực hiện khi nhu cầu cụ thể của bạn chưa được đáp ứng hoặc bị giới hạn bởi nền tảng.",
+        "Một trường hợp phổ biến để quyết định tự build là sự vô lý về giá cả. Nhiều công cụ SaaS (Software as a Service) thực chất chỉ là lớp vỏ kết nối API của các mô hình AI lớn nhưng thu phí hàng trăm đô la mỗi tháng. Bằng tư duy nguyên bản (first-principles thinking), bạn có thể chẻ nhỏ bài toán và tự build một công cụ nội bộ với chi phí vận hành cực thấp.",
+        "Ví dụ, bạn cần một công cụ theo dõi thứ hạng thương hiệu trên các mô hình AI. Các dịch vụ bên ngoài thu phí gần 100 USD mỗi tháng cho việc cập nhật dữ liệu hàng ngày. Tuy nhiên, nếu chiến dịch của bạn chỉ cần báo cáo theo quý, việc trả phí thuê bao hàng tháng là một sự lãng phí. Việc tự tạo một công cụ chạy một lần tốn chưa tới 2 USD tiền API sẽ hợp lý hơn nhiều."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/ooda-2.webp",
+        "alt": "Ảnh chụp màn hình trang bảng giá API của OpenAI để so sánh chi phí",
+        "caption": "Đánh giá chi phí API thực tế giúp bạn nhận ra nhiều công cụ SaaS đang thu phí quá cao so với giá trị thật.",
+        "width": 1600,
+        "height": 1067,
+        "credit": "Ảnh: Solen Feyissa / Pexels",
+        "creditUrl": "https://www.pexels.com/photo/close-up-of-a-smartphone-20870797/"
+      }
+    },
+    {
+      "heading": "Hành động (Act): Dùng AI triển khai phiên bản khả dụng",
+      "paragraphs": [
+        "Khi đã chốt được vấn đề và quyết định tự làm, hãy dùng AI để tạo ra phiên bản khả dụng tối thiểu (MVP) một cách nhanh nhất. Đừng cố gắng xây dựng một hệ thống hoàn hảo ngay từ đầu. Hãy bắt đầu từ một mini app hoặc công cụ chạy trên máy cá nhân (local) để phục vụ chính công việc hàng ngày của bạn.",
+        "Một quy trình hiệu quả là sử dụng tài liệu nghiệp vụ hoặc mô tả yêu cầu chi tiết làm dữ liệu đầu vào để AI xây dựng bản nháp hoặc tạo dữ liệu giả để test. Dựa vào đó, AI có thể giúp bạn kết nối với nhiều mô hình ngôn ngữ khác nhau. Bạn có thể kiểm chứng ngay lập tức xem giải pháp có hoạt động đúng như mong đợi hay không.",
+        "Việc tự build không chỉ giúp bạn giải quyết bài toán của riêng mình mà còn tiết kiệm được một khoản tiền lớn mỗi năm cho các phần mềm dư thừa tính năng. Khi công cụ nội bộ này chạy ổn định và chứng minh được giá trị, việc đóng gói và phân phối nó cho những người có cùng nỗi đau trên thị trường sẽ trở nên rất tự nhiên và dễ dàng."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Vòng lặp OODA có áp dụng được nếu tôi không biết code?",
+      "a": "Hoàn toàn được. Vòng lặp OODA thiên về tư duy phát hiện vấn đề và ra quyết định chiến lược. Khi đến bước Act (Hành động), bạn có thể sử dụng các công cụ AI để hỗ trợ viết code và triển khai sản phẩm."
+    },
+    {
+      "q": "Làm sao để không bị AI dẫn dắt khi làm sản phẩm?",
+      "a": "Bạn phải gọi tên chính xác vấn đề và viết mô tả yêu cầu (spec) rõ ràng trước. Chỉ dùng AI để triển khai giải pháp (how), tuyệt đối không để AI tự quyết định mục tiêu (what) của sản phẩm."
+    },
+    {
+      "q": "Có nên tự build mọi thứ để tiết kiệm chi phí không?",
+      "a": "Không nên. Chỉ tự build khi sản phẩm trên thị trường quá đắt, dư thừa tính năng hoặc không giải quyết đúng nhu cầu ngách của bạn. Nếu có công cụ rẻ và tốt, hãy mua để tiết kiệm thời gian."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OODA loop - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OODA_loop"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/mvp",
+    "thuat-ngu/spec",
+    "huong-dan/thu-tu-xay-mvp",
+    "hoi-dap/tu-build-hay-thue-saas"
+  ],
+  "ideas": [
+    "cong-cu-tang-truong-mang-xa-hoi"
+  ],
+  "cover": {
+    "src": "/cam-nang/thuat-ngu/ooda-cover-v2.webp",
+    "alt": "Ảnh minh hoạ: Vòng lặp OODA cho người làm sản phẩm",
+    "caption": "Liên tục quan sát và định hướng lại để đưa ra quyết định chuẩn xác",
+    "width": 1376,
+    "height": 768
+  }
+}

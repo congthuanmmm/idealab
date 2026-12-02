@@ -1,0 +1,115 @@
+{
+  "status": "published",
+  "title": "Spec (bản đặc tả sản phẩm) là gì",
+  "description": "Spec (bản đặc tả sản phẩm) là kim chỉ nam định hình tính năng, người dùng và ranh giới dự án, giúp AI hiểu đúng ngữ cảnh để tự động viết code chính xác.",
+  "answer": "Spec (bản đặc tả sản phẩm) là tài liệu vạch ra kế hoạch rõ ràng về tính năng, người dùng và phạm vi dự án trước khi bắt tay vào viết code. Khi tự làm app bằng AI, Spec đóng vai trò là bộ ngữ cảnh gốc giúp AI hiểu đúng ý tưởng, từ đó sinh ra kiến trúc hệ thống và mã nguồn chính xác mà không bị lan man.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Spec là gì và tại sao AI cần Spec?",
+      "paragraphs": [
+        "Bản đặc tả sản phẩm (Spec) là kim chỉ nam định hình toàn bộ dự án phần mềm trước khi bạn gõ bất kỳ dòng code nào. Thay vì cắm đầu vào lập trình ngay lập tức, việc xây dựng Spec giúp bạn xác định rõ sản phẩm này sinh ra để làm gì, phục vụ ai và giải quyết triệt để nỗi đau nào. Đây là bước bắt buộc để chuyển hóa một ý tưởng mơ hồ trong đầu thành một kế hoạch thực thi rõ ràng trên giấy.",
+        "Trong kỷ nguyên làm app bằng AI (vibe code), Spec không chỉ dành cho con người đọc mà còn là bộ ngữ cảnh (context) quan trọng nhất để nạp cho các mô hình ngôn ngữ lớn (LLM). Khi AI nhận được một bản đặc tả chi tiết, nó sẽ hiểu chính xác luồng hoạt động, cấu trúc dữ liệu và giới hạn của sản phẩm. Nhờ đó, AI có thể tự động sinh ra mã nguồn, đưa ra gợi ý kiến trúc hệ thống hoặc phản hồi lỗi sai sát với thực tế nhất.",
+        "Bản chất của một bản Spec đối với AI cũng giống như một kỹ năng (AI Skill) được viết bằng ngôn ngữ tự nhiên. Nó đóng vai trò như một quy trình làm việc chuẩn mực. Khi kết quả AI tạo ra chưa đúng ý, bạn không cần phải hoang mang tìm lỗi code, mà chỉ cần đọc lại bản Spec xem phần hướng dẫn (instruction) đang thiếu logic ở đâu để điều chỉnh và bổ sung kịp thời."
+      ]
+    },
+    {
+      "heading": "5 thành phần cốt lõi của một bản Spec thực chiến",
+      "paragraphs": [
+        "Một bản Spec toàn diện có thể bao gồm tới 7 mục, đi kèm sơ đồ kiến trúc hệ thống (architecture diagram) và cấu trúc cơ sở dữ liệu (database schema). Tuy nhiên, để tinh gọn và ra mắt sản phẩm nhanh nhất, bạn chỉ cần tập trung vào 5 thành phần cốt lõi. Đầu tiên là xác định vấn đề lõi. Không phải vấn đề nào cũng cần giải quyết. Hãy liệt kê 10 vấn đề, lọc lại 3 và chọn đúng 1 vấn đề cấp bách, có sức ảnh hưởng cao nhất để xử lý.",
+        "Thành phần thứ hai là chân dung người dùng (Target User). Bạn phải xác định rõ ai sẽ là người trực tiếp thao tác trên ứng dụng này. Thành phần thứ ba là cách hoạt động (User Flow). Ở bước này, bạn cần mô tả chi tiết hành trình của người dùng, từ lúc đăng nhập, đăng ký tài khoản (onboarding), đến cách họ trải nghiệm từng tính năng nhỏ nhất.",
+        "Thành phần thứ tư là ranh giới tính năng (những điều không làm). Việc vạch ra giới hạn giúp dự án không bị phình to mất kiểm soát. Cuối cùng, thành phần thứ năm là định nghĩa hoàn thành (Definition of Done). Đây là bộ tiêu chuẩn rõ ràng để bạn và AI biết được khi nào thì phiên bản này được coi là hoàn tất và sẵn sàng đưa vào sử dụng thực tế."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/spec-1-v2.webp",
+        "alt": "Minh họa tập trung vào vấn đề cốt lõi trong spec",
+        "caption": "Tập trung giải quyết đúng một vấn đề lõi thay vì ôm đồm.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Xác định \"Điều không làm\" để tránh bẫy hoàn hảo",
+      "paragraphs": [
+        "Khi xây dựng sản phẩm, người làm app rất dễ rơi vào bẫy hoàn hảo, luôn có cảm giác ứng dụng của mình còn thiếu sót và liên tục nhồi nhét thêm tính năng mới. Việc định nghĩa rõ \"những điều không làm\" trong bản Spec chính là chốt chặn an toàn để bảo vệ tiến độ dự án. Nó giúp bạn gạt bỏ những ý tưởng hay nhưng chưa thực sự cần thiết ở giai đoạn hiện tại, tập trung toàn lực cho phiên bản khả thi tối thiểu (MVP).",
+        "Trong quá trình tư duy hoặc thảo luận, sẽ có hàng tá ý tưởng mới nảy sinh. Ví dụ: tự động gửi cảnh báo lỗi qua nền tảng chat, phân loại mức độ hài lòng của người dùng, hay cá nhân hóa giao diện theo tính cách. Thay vì cố gắng code hết tất cả ngay lập tức, hãy đưa chúng vào một danh sách chờ (Backlog).",
+        "Việc đưa các ý tưởng nâng cao vào Backlog giúp bạn khóa chặt phạm vi của phiên bản hiện tại. Bạn chỉ chốt lại việc làm đúng những tính năng cốt lõi nhất, giải quyết trọn vẹn một luồng công việc duy nhất. Nhờ sự kỷ luật này, bạn có thể biến một ý tưởng trên giấy thành một sản phẩm dùng được (production) chỉ trong vòng vài ngày làm việc, thay vì trì hoãn ngày ra mắt vô thời hạn."
+      ]
+    },
+    {
+      "heading": "Định nghĩa hoàn thành thay đổi theo tệp người dùng",
+      "paragraphs": [
+        "Định nghĩa hoàn thành (Definition of Done) không phải là một bộ tiêu chuẩn cứng nhắc mà phụ thuộc hoàn toàn vào tệp người dùng mục tiêu của ứng dụng. Nếu bạn build một công cụ nhỏ cho cá nhân sử dụng để tăng tốc công việc hàng ngày, định nghĩa hoàn thành cực kỳ đơn giản. Nó chỉ cần chạy được trên máy của bạn, giải quyết đúng một nút thắt và tiết kiệm vài giây thao tác (ví dụ: app tự động dọn RAM hay công cụ chụp màn hình nhanh).",
+        "Ngược lại, nếu bạn xây dựng một sản phẩm thương mại (SaaS) để cung cấp cho hàng trăm người dùng, tiêu chuẩn sẽ khắt khe hơn gấp trăm lần. Một sản phẩm thương mại đòi hỏi hệ thống phân quyền tài khoản rõ ràng, giao diện chỉn chu, và quy trình kiểm thử (test) kỹ lưỡng. Ví dụ, một nền tảng học tập phải đảm bảo học viên đăng nhập đúng email, xem được video lưu tiến độ và nộp bài tập minh bạch.",
+        "Xác định sai mục tiêu ngay từ đầu sẽ khiến bạn loay hoay giữa việc làm quá sơ sài cho khách hàng hoặc quá phức tạp cho chính bản thân mình. Do đó, ngay trong bản Spec, hãy ghi rõ mục đích của sản phẩm: làm cho cá nhân, làm cho đội nhóm nội bộ dùng chung, hay làm để kinh doanh thu tiền."
+      ]
+    },
+    {
+      "heading": "Quy trình dùng AI để viết Spec tự động",
+      "paragraphs": [
+        "Bạn không cần phải tự tay gõ từng chữ cho bản Spec. Hãy tận dụng chính AI để làm việc này thông qua một quy trình tự động hóa đơn giản. Bắt đầu bằng việc ghi âm cuộc gọi hoặc chat trực tiếp với AI để trình bày ý tưởng thô, mô tả vấn đề và cách bạn muốn ứng dụng hoạt động. Sau đó, cung cấp cho AI toàn bộ đoạn hội thoại này (transcript) làm dữ liệu đầu vào.",
+        "Để bản Spec trực quan hơn, hãy đính kèm hình ảnh phác thảo giao diện (mockup) hoặc vẽ tay luồng màn hình. Tiếp theo, ra lệnh cho AI tổng hợp toàn bộ ngữ cảnh và viết ra một bản Spec chuẩn 5 bước. AI sẽ tự động bóc tách thông tin, sắp xếp lại logic và đề xuất các công nghệ phù hợp (ví dụ: dùng model AI nào cho tác vụ nhanh, model nào cho tác vụ cần suy luận sâu).",
+        "Khi AI trả về kết quả, công việc của bạn là đóng vai trò tổng biên tập. Hãy duyệt lại nội dung, điều chỉnh luồng hoạt động hoặc bổ sung các yêu cầu về bảo mật (như giấu kín API Key trên biến môi trường của server thay vì để lộ dưới trình duyệt). Chỉ khi bạn hoàn toàn đồng ý với bản Spec này, bạn mới chuyển sang bước yêu cầu AI bắt đầu viết code."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/spec-2.webp",
+        "alt": "Giao diện chat AI dùng để tạo bản đặc tả sản phẩm",
+        "caption": "Bạn có thể dùng AI để tự động hóa việc viết Spec từ ý tưởng thô.",
+        "width": 1600,
+        "height": 1066,
+        "credit": "Ảnh: Matheus Bertelli / Pexels",
+        "creditUrl": "https://www.pexels.com/photo/chatgpt-ai-system-in-smartphone-16094049/"
+      }
+    },
+    {
+      "heading": "Dự trù chi phí server và test sản phẩm từ Spec",
+      "paragraphs": [
+        "Một bản Spec tốt không chỉ dừng lại ở tính năng mà còn giúp bạn hoạch định rõ bài toán chi phí vận hành. Khi đã xác định được luồng người dùng và cách hệ thống hoạt động, bạn có thể tính toán được dung lượng lưu trữ, số lượng truy cập và băng thông cần thiết. Việc tự build ứng dụng giúp bạn kiểm soát hoàn toàn cách sản phẩm vận hành, thay vì phải trả một khoản phí cố định đắt đỏ hàng tháng cho các nền tảng có sẵn.",
+        "Dựa trên bản Spec, bạn có thể lập bảng dự trù chi phí linh hoạt. Ví dụ, chi phí server hoặc gọi API chỉ phát sinh dựa trên số lượng người dùng thực tế và tần suất họ sử dụng (tính theo mức trung bình 100% hoặc 200%). Điều này giúp tối ưu hóa dòng tiền, đặc biệt là trong giai đoạn đầu ra mắt sản phẩm khi lượng người dùng chưa ổn định.",
+        "Cuối cùng, bản Spec chính là kịch bản hoàn hảo để kiểm thử (test) sản phẩm. Trước khi đưa ra phiên bản chính thức, bạn có thể đóng vai người dùng để chạy thử từng bước theo đúng User Flow đã vạch ra. Thậm chí, bạn có thể dùng một AI khác đóng vai trò đội ngũ QA, dựa vào Spec để tìm ra các lỗ hổng logic, gửi phản hồi và liên tục cải thiện sản phẩm bằng dữ liệu thực tế."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Có bắt buộc phải làm đủ 7 mục trong Spec không?",
+      "a": "Không bắt buộc. Trong thực tế triển khai, bạn có thể tinh gọn lại thành 5 mục quan trọng nhất: vấn đề lõi, chân dung người dùng, cách hoạt động, điều không làm và định nghĩa hoàn thành. Việc chọn lọc giúp bạn ra mắt phiên bản MVP nhanh chóng hơn."
+    },
+    {
+      "q": "Làm sao để xử lý những ý tưởng mới nảy sinh khi viết Spec?",
+      "a": "Khi có ý tưởng mới, đừng vội vàng đưa ngay vào luồng code chính để tránh bẫy hoàn hảo. Hãy tạo một danh sách chờ (Backlog) và ghi nhận lại các đề xuất này. Bạn sẽ xem xét phát triển chúng ở các chu kỳ cập nhật sau khi sản phẩm cốt lõi đã hoạt động ổn định."
+    },
+    {
+      "q": "Spec ảnh hưởng thế nào đến việc bảo mật khi dùng AI Agent?",
+      "a": "Spec giúp định nghĩa rõ kiến trúc hệ thống ngay từ đầu, bao gồm cả cách xử lý dữ liệu nhạy cảm. Ví dụ, Spec sẽ quy định rõ API Key phải được lưu trữ trên biến môi trường của server thay vì đẩy xuống trình duyệt, đảm bảo an toàn tuyệt đối cho hệ thống."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Product Requirements Document (PRD)",
+      "url": "https://www.atlassian.com/agile/product-management/requirements"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/mvp",
+    "huong-dan/viet-spec-voi-ai",
+    "huong-dan/quy-trinh-spec-ticket-build",
+    "thuat-ngu/dinh-nghia-hoan-thanh"
+  ],
+  "ideas": [
+    "chatbot-ai-cho-website"
+  ],
+  "cover": {
+    "src": "/cam-nang/thuat-ngu/spec-cover.webp",
+    "alt": "Bản vẽ thiết kế kiến trúc cùng thước và bút chì",
+    "caption": "Bản vẽ thiết kế chi tiết là nền tảng vững chắc trước khi thi công",
+    "width": 1600,
+    "height": 1066,
+    "credit": "Ảnh: Thirdman / Pexels",
+    "creditUrl": "https://www.pexels.com/photo/kraft-paper-jar-on-scattered-white-papers-5583253/"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "status": "published",
+  "title": "MCP là gì? Cổng nối AI với phần mềm",
+  "description": "MCP (Model Context Protocol) là giao thức chuẩn hóa giúp AI Agent kết nối trực tiếp với các phần mềm bên ngoài để lấy ngữ cảnh và tự động hóa công việc.",
+  "answer": "MCP (Model Context Protocol) là một giao thức chuẩn hóa đóng vai trò như lớp vỏ bọc bên ngoài API, được thiết kế riêng cho AI Agent. Giao thức này cho phép AI tự động truy cập, đọc hiểu dữ liệu và thao tác trên các phần mềm bên ngoài mà không cần con người can thiệp thủ công. Nếu API là cánh cửa dành cho lập trình viên, thì MCP chính là cánh cửa dành cho hệ thống trí tuệ nhân tạo.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Bản chất của MCP và sự khác biệt với API",
+      "paragraphs": [
+        "Khi làm việc với AI, rào cản lớn nhất là AI thường thiếu ngữ cảnh thực tế từ các công cụ bạn đang sử dụng hàng ngày. Trước đây, lập trình viên sử dụng API để các phần mềm giao tiếp với nhau. Hiện tại, MCP (Model Context Protocol) ra đời như một chuẩn giao tiếp mới, bọc bên ngoài API nhưng được tối ưu riêng cho AI Agent.",
+        "Cách phân biệt rất đơn giản: Giao diện người dùng dành cho người dùng phổ thông, API dành cho lập trình viên xây dựng hệ thống, còn MCP dành cho AI Agent. Khi một phần mềm hỗ trợ cổng MCP, AI có thể trực tiếp chui vào hệ thống đó để đọc dữ liệu, tìm kiếm thông tin hoặc ghi đè dữ liệu mới theo lệnh của bạn.",
+        "Điều này thay đổi hoàn toàn cách chúng ta tương tác với máy tính. Thay vì bạn phải tự đăng nhập vào hàng loạt nền tảng để trích xuất báo cáo, một AI Agent được cấp quyền qua MCP sẽ tự động làm việc đó trong nền một cách chính xác."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/mcp-1.webp",
+        "alt": "Giao diện trang web tài liệu chuẩn giao tiếp Model Context Protocol",
+        "caption": "Trang chủ tài liệu chính thức của Model Context Protocol (MCP).",
+        "width": 1440,
+        "height": 900,
+        "credit": "Ảnh chụp màn hình: modelcontextprotocol.io",
+        "creditUrl": "https://modelcontextprotocol.io/"
+      }
+    },
+    {
+      "heading": "Cơ chế hoạt động của cổng kết nối AI",
+      "paragraphs": [
+        "Để MCP hoạt động, bạn cần cung cấp cho AI một cổng kết nối tới phần mềm mục tiêu. Quá trình này thường được thiết lập thông qua các môi trường làm việc như terminal hoặc ứng dụng máy tính của AI. Khi kết nối thành công, nền tảng sẽ đồng bộ luồng dữ liệu hai chiều.",
+        "AI Agent thông qua MCP có thể thực hiện nhiều nhóm quyền hạn khác nhau tùy thuộc vào thiết lập của bạn. Nó có thể dùng quyền đọc để xem tiến độ công việc, quyền tìm kiếm để quét từ khóa trong tài liệu, hoặc quyền ghi để tự động tạo thẻ công việc mới.",
+        "Ví dụ, bạn có thể yêu cầu AI kiểm tra xem tuần này có bao nhiêu khách hàng đăng ký qua nền tảng sự kiện và đối soát doanh thu thực nhận. AI sẽ tự động gọi MCP của cả hai nền tảng, lấy dữ liệu thô về và tổng hợp thành báo cáo hoàn chỉnh."
+      ]
+    },
+    {
+      "heading": "Quản trị bảo mật khi làm việc qua MCP",
+      "paragraphs": [
+        "Bản chất của MCP vẫn dựa trên việc xác thực qua các mã khóa bảo mật. Khi giao quyền cho AI Agent, quy tắc sống còn là không bao giờ dán trực tiếp mã khóa bí mật vào khung chat. Việc này sẽ khiến mã khóa bị đẩy lên hệ thống máy chủ và có nguy cơ rò rỉ rất cao.",
+        "Tùy thuộc vào mức độ quan trọng của dự án, bạn có hai cách lưu trữ mã khóa an toàn. Với các dự án nhỏ chưa có dữ liệu nhạy cảm, bạn có thể lưu mã khóa trong tệp cấu hình môi trường. AI sẽ tự động truy cập tệp này trên máy tính để lấy quyền làm việc.",
+        "Đối với hệ thống có dữ liệu khách hàng hoặc liên kết tài chính, hãy sử dụng các phần mềm quản lý mật khẩu chuyên dụng có hỗ trợ giao diện dòng lệnh. Mỗi khi AI muốn lấy dữ liệu qua MCP, hệ thống sẽ yêu cầu bạn xác thực bằng vân tay hoặc mật khẩu gốc. Nếu mã khóa vô tình bị lộ, bạn phải lập tức vô hiệu hóa và tạo mã mới."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/mcp-2.webp",
+        "alt": "Hình minh hoạ bảo mật dữ liệu và mã nguồn trên màn hình máy tính",
+        "caption": "Quản trị bảo mật và lưu trữ mã khóa an toàn là yếu tố sống còn khi cấp quyền cho AI.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Định hướng hành vi của AI bằng Instruction",
+      "paragraphs": [
+        "Khi kết nối ứng dụng với AI qua MCP, bạn không nên để trợ lý ảo tự do phỏng đoán cách xử lý dữ liệu. Người làm sản phẩm cần cung cấp sẵn một đoạn hướng dẫn chi tiết hoặc tệp định dạng quy tắc đính kèm ngay khi thiết lập kết nối lần đầu.",
+        "Đoạn hướng dẫn này đóng vai trò như một quy trình giới thiệu dành riêng cho AI. Nó quy định rõ AI phải tra cứu tài liệu nào trước khi trả lời, sử dụng giọng điệu ra sao và bước tiếp theo cần hướng dẫn người dùng làm gì. Nếu dữ liệu không tồn tại, AI phải trả lời trung thực thay vì tự bịa ra thông tin.",
+        "Nhờ thiết lập này, mỗi khi nhận được câu hỏi, AI sẽ tuân thủ đúng logic kinh doanh của sản phẩm. Việc kết hợp giữa khả năng truy xuất dữ liệu của MCP và quy tắc hành vi chặt chẽ giúp AI trở thành một trợ lý thực thi đáng tin cậy."
+      ]
+    },
+    {
+      "heading": "AI Agent chính là tệp khách hàng mới",
+      "paragraphs": [
+        "Môi trường làm việc hiện đại đang chuyển dịch mạnh mẽ. Các AI Agent hiện nay đã được trang bị môi trường máy tính riêng với trình duyệt và hệ thống quản lý tệp tin độc lập. Trong tương lai gần, mỗi AI sẽ có danh tính, email, vai trò và ngân sách thanh toán riêng biệt thay vì dùng chung tài khoản với con người.",
+        "Điều này đồng nghĩa với việc khách hàng sử dụng phần mềm của bạn không chỉ là con người. Khi xây dựng ứng dụng mới, việc tích hợp sẵn cổng kết nối là yếu tố bắt buộc. Hệ thống của bạn phải sẵn sàng để các AI Agent khác tự động truy cập, tương tác và mua sắm.",
+        "Dù AI đảm nhận việc kết nối và xử lý dữ liệu, vai trò của người làm sản phẩm vẫn là cốt lõi. Bạn đóng vai trò như một người quản lý cấp cao: thiết lập mục tiêu, kiểm tra chéo các bước thực thi và đưa ra quyết định cuối cùng."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "MCP khác gì với API truyền thống?",
+      "a": "API được thiết kế để các lập trình viên kết nối phần mềm với nhau thông qua mã nguồn. MCP là lớp vỏ bọc chuẩn hóa bên ngoài API, giúp các AI Agent tự động hiểu và giao tiếp với phần mềm mà không cần con người viết mã trung gian."
+    },
+    {
+      "q": "Làm sao để biết một phần mềm có hỗ trợ kết nối AI không?",
+      "a": "Bạn cần kiểm tra xem phần mềm đó có cung cấp tài liệu API hoặc cổng MCP dành cho nhà phát triển hay không. Nếu hệ thống hoàn toàn đóng kín và không có cổng giao tiếp, AI sẽ không thể tự động truy xuất dữ liệu từ nền tảng đó."
+    },
+    {
+      "q": "Lưu trữ mã khóa kết nối MCP ở đâu an toàn nhất?",
+      "a": "Tuyệt đối không dán mã khóa vào khung chat AI. Hãy lưu chúng trong tệp .env đối với dự án nhỏ, hoặc dùng phần mềm quản lý mật khẩu chuyên dụng để kiểm soát quyền truy cập đối với các hệ thống chứa dữ liệu quan trọng."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Model Context Protocol Official",
+      "url": "https://modelcontextprotocol.io"
+    },
+    {
+      "label": "Anthropic MCP Introduction",
+      "url": "https://www.anthropic.com/news/model-context-protocol"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/api-key",
+    "thuat-ngu/ai-skill",
+    "huong-dan/phan-phoi-qua-mcp",
+    "thuat-ngu/spec"
+  ],
+  "ideas": [
+    "chatbot-ai-cho-website",
+    "cong-cu-tang-truong-mang-xa-hoi"
+  ],
+  "cover": {
+    "src": "/cam-nang/thuat-ngu/mcp-cover.webp",
+    "alt": "Hệ thống dây cáp mạng màu cam cắm vào máy chủ",
+    "caption": "Cổng kết nối tiêu chuẩn giúp máy móc giao tiếp mượt mà",
+    "width": 1280,
+    "height": 853,
+    "credit": "Ảnh: blickpixel / Pixabay",
+    "creditUrl": "https://pixabay.com/photos/it-server-server-cabinet-network-838379/"
+  }
+}

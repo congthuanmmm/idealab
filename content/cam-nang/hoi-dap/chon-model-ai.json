@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "title": "Nên chọn model AI nào cho từng việc?",
+  "description": "Hướng dẫn chi tiết cách chọn model AI phù hợp cho từng tác vụ khi tự làm app. Tìm hiểu chiến lược đa mô hình, dùng AI điều phối và tối ưu chất lượng.",
+  "answer": "Khi tự làm app, quy tắc cốt lõi là ưu tiên các model AI chất lượng cao nhất cho việc viết code thay vì cố tối ưu chi phí. Đối với sản phẩm thực tế, bạn không nên dùng một model cho mọi việc mà cần kết hợp nhiều model chuyên biệt: một model xử lý ngôn ngữ, một model dịch giọng nói, và một model điều phối chung. Việc phân bổ đúng model giúp ứng dụng chạy mượt mà và xử lý chính xác các tác vụ phức tạp.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Ưu tiên chất lượng thay vì tối ưu chi phí",
+      "paragraphs": [
+        "Khi mới bắt đầu tự làm app bằng AI, nhiều người thường có xu hướng tìm kiếm các model giá rẻ hoặc miễn phí để tiết kiệm ngân sách. Tuy nhiên, tư duy đúng đắn nhất trong giai đoạn này là phải ưu tiên tuyệt đối cho chất lượng đầu ra. Sự chênh lệch năng lực giữa một model thông thường và một model cao cấp là cực kỳ lớn. Việc đầu tư vào một AI tốt giống như bạn chọn nguyên liệu chất lượng cao cho một món ăn ngon; nó giúp bạn tránh được vô số lỗi logic ngớ ngẩn và giảm thiểu tối đa thời gian phải ngồi sửa đi sửa lại những đoạn code hỏng.",
+        "Đối với công việc lập trình và xây dựng sản phẩm phần mềm, dòng model Claude hiện đang là lựa chọn tối ưu và ổn định nhất. Bạn có thể sử dụng Claude 3.5 Sonnet cho các tác vụ hàng ngày, dựng giao diện hoặc viết logic cơ bản. Khi cần xử lý một lượng dữ liệu mã nguồn (codebase) cực lớn hoặc kiến trúc phức tạp, hãy chuyển sang phiên bản Opus. Điều quan trọng là hãy giữ cố định một môi trường làm việc với model tốt nhất để tạo thói quen, thay vì nhảy liên tục giữa các nền tảng chỉ vì tiết kiệm vài đồng lẻ."
+      ]
+    },
+    {
+      "heading": "Chiến lược đa mô hình (Multi-model) trong một sản phẩm",
+      "paragraphs": [
+        "Một sai lầm phổ biến là cố gắng ép một model duy nhất làm tất cả mọi việc từ viết code, dịch thuật đến nhận diện hình ảnh. Trong thực tế, một ứng dụng khi đưa ra thị trường (production) hiếm khi chỉ chạy trên một nền tảng lõi. Thông thường, một sản phẩm hoàn chỉnh và mượt mà sẽ cần tới 10 đến 20 model AI khác nhau hoạt động ngầm. Mỗi model lúc này đóng vai trò như một nhân sự chuyên trách trong công ty, phụ trách một công đoạn nhỏ nhằm tối ưu hóa tốc độ và độ chính xác của luồng dữ liệu.",
+        "Lấy ví dụ với một ứng dụng ghi âm và tóm tắt cuộc họp. Bạn sẽ cần model thứ nhất chuyên bóc băng âm thanh theo thời gian thực (real-time transcript) để đảm bảo không lỡ nhịp người nói. Model thứ hai sẽ nhận dữ liệu văn bản đó để phân tích và viết tóm tắt nội dung. Cùng lúc, hệ thống có thể tích hợp thêm 4-5 model xử lý ngôn ngữ khác để đóng vai trò hỏi đáp. Việc chia nhỏ này giúp ứng dụng hoạt động trơn tru, phản hồi người dùng cực nhanh mà không bị nghẽn cổ chai ở một model duy nhất."
+      ],
+      "image": {
+        "src": "/cam-nang/hoi-dap/chon-model-ai-1.webp",
+        "alt": "Trang tài liệu chính thức giới thiệu các model AI của Anthropic",
+        "caption": "Bảng danh sách các model của Anthropic với từng thế mạnh riêng biệt.",
+        "width": 1440,
+        "height": 900,
+        "credit": "Ảnh chụp màn hình: docs.anthropic.com",
+        "creditUrl": "https://docs.anthropic.com/en/docs/about-claude/models"
+      }
+    },
+    {
+      "heading": "Cách hoạt động của AI điều phối và Sub-agent",
+      "paragraphs": [
+        "Khi hệ thống ngày càng phức tạp, việc tự tay chọn model cho từng tác vụ nhỏ sẽ trở nên bất khả thi. Thay vào đó, bạn nên thiết lập một model AI thông minh nhất làm người gác cổng (gatekeeper) hay AI điều phối chính. Bạn chỉ cần giao tiếp với AI này bằng ngôn ngữ tự nhiên, đóng vai trò như một người sếp đưa ra mục tiêu, kết quả mong muốn và những việc không được làm. Model điều phối sẽ tự động phân tích ngữ cảnh và quyết định xem cần gọi model nào tiếp theo để giải quyết vấn đề.",
+        "Dựa trên yêu cầu nhận được, AI điều phối sẽ tự động sinh ra các AI phụ (sub-agent) và giao việc cho chúng. Ví dụ, nó có thể gọi một sub-agent chuyên xử lý kết nối Bluetooth, một sub-agent khác lo cấu hình API, và một sub-agent kiểm tra lỗi giao diện. Việc để AI tự động tạo và cấp quyền cho các sub-agent giúp bạn giải phóng hoàn toàn khỏi các chi tiết kỹ thuật vụn vặt. Bạn chỉ cần ngồi kiểm tra tiến độ và nghiệm thu kết quả cuối cùng thay vì phải tự tay gõ từng dòng lệnh."
+      ],
+      "image": {
+        "src": "/cam-nang/hoi-dap/chon-model-ai-2-v2.webp",
+        "alt": "Ảnh minh họa AI quản lý phân bổ công việc cho các AI phụ",
+        "caption": "Mô hình AI điều phối tự động giao việc cho các sub-agent chuyên trách.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Chọn model theo tính năng đặc thù và ngôn ngữ",
+      "paragraphs": [
+        "Không có một nền tảng trí tuệ nhân tạo nào hoàn hảo ở mọi khía cạnh và mọi ngôn ngữ. Khi xây dựng các tính năng đặc thù, bạn phải liên tục thử nghiệm để tìm ra mảnh ghép phù hợp nhất cho sản phẩm của mình. Điển hình như tính năng nhận diện và giao tiếp bằng giọng nói tiếng Việt. Bản thân giao diện gốc của Claude có khả năng lập trình cực đỉnh, nhưng khi xử lý nghe hiểu trực tiếp âm thanh tiếng Việt thì lại chưa thực sự xuất sắc và đôi khi phản hồi khá chậm chạp.",
+        "Để giải quyết bài toán này, bạn cần thiết kế ứng dụng gọi API (giao diện lập trình ứng dụng) của các model chuyên biệt về xử lý âm thanh, chẳng hạn như dòng GPT hoặc Whisper của OpenAI. Bằng cách lấy điểm mạnh về giọng nói của model này bù đắp cho model kia, sản phẩm do chính bạn tự làm ra sẽ có khả năng nghe hiểu và xuất văn bản tiếng Việt cực kỳ mượt mà. Đây chính là sức mạnh của việc linh hoạt chọn model tùy theo thế mạnh đặc thù của chúng."
+      ]
+    },
+    {
+      "heading": "Phân bổ model theo tốc độ phản hồi và độ khó",
+      "paragraphs": [
+        "Tốc độ phản hồi là yếu tố sống còn quyết định người dùng có tiếp tục sử dụng app của bạn hay không. Khi cấu hình hệ thống, bạn cần phân loại rõ các tác vụ thành hai nhóm: cần kết quả ngay lập tức hay cần chiều sâu logic. Với các tính năng như chat trực tiếp, hỏi đáp thông tin cơ bản hay gợi ý từ khóa, hãy ưu tiên chọn các model nhẹ có tốc độ xuất văn bản cao. Việc trả ra luồng dữ liệu (stream) dưới một giây sẽ tạo cảm giác ứng dụng hoạt động cực kỳ mượt mà.",
+        "Ngược lại, đối với các tác vụ nền tảng đòi hỏi tính toán cao như phân tích dữ liệu lớn, duyệt bản đặc tả (spec) hay lên kế hoạch cấu trúc hệ thống, bạn bắt buộc phải dùng các model có khả năng suy luận sâu. Dù thời gian xử lý có thể kéo dài từ 5 đến 10 phút, nhưng sự đánh đổi này là hoàn toàn xứng đáng. Kết quả trả về sẽ bao quát được mọi rủi ro (edge cases) và bám sát ý tưởng gốc, giúp bạn tránh được thảm họa làm nhanh nhưng phải đập toàn bộ dự án đi xây lại."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Có nên dùng ChatGPT để viết code thay cho Claude không?",
+      "a": "Dù ChatGPT thường xuyên cập nhật và có những điểm nhỉnh hơn, Claude (đặc biệt là dòng 3.5) vẫn được đánh giá cao hơn về độ ổn định trong môi trường lập trình. Khi đã quen với một model tốt cho việc code, bạn nên giữ nguyên để duy trì luồng công việc thay vì đổi liên tục."
+    },
+    {
+      "q": "Làm sao để biết ứng dụng của tôi cần bao nhiêu model?",
+      "a": "Bạn không cần tính toán số lượng ngay từ đầu. Hãy bắt đầu với một model điều phối chính, sau đó tách dần các tính năng ra. Khi ứng dụng lớn lên, hệ thống sẽ tự động cần các model chuyên biệt cho từng tác vụ như xử lý ảnh, dịch thuật, hay tóm tắt văn bản."
+    },
+    {
+      "q": "Sub-agent là gì và tại sao cần dùng chúng?",
+      "a": "Sub-agent là các AI phụ được tạo ra bởi AI điều phối chính để giải quyết một nhiệm vụ cụ thể gọn gàng hơn. Việc chia nhỏ công việc cho các sub-agent giúp hệ thống không bị quá tải ngữ cảnh, xử lý lỗi nhanh hơn và hoạt động trơn tru như một đội ngũ lập trình viên thực thụ."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Tài liệu các model của Anthropic",
+      "url": "https://docs.anthropic.com/en/docs/about-claude/models"
+    },
+    {
+      "label": "Tài liệu các model của OpenAI",
+      "url": "https://platform.openai.com/docs/models"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/ai-skill",
+    "hoi-dap/chi-phi-cong-cu-ai",
+    "hoi-dap/memory-cua-ai-agent",
+    "huong-dan/phan-phoi-qua-mcp"
+  ],
+  "ideas": [
+    "chatbot-ai-cho-website",
+    "app-hoc-ngoai-ngu"
+  ],
+  "cover": {
+    "src": "/cam-nang/hoi-dap/chon-model-ai-cover-v3.webp",
+    "alt": "Ảnh minh hoạ: Nên chọn model AI nào cho từng việc?",
+    "caption": "So sánh câu trả lời của các trợ lý AI trên hai màn hình",
+    "width": 1376,
+    "height": 768
+  }
+}

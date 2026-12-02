@@ -1,0 +1,107 @@
+{
+  "status": "published",
+  "title": "TAM, SAM, SOM: Đo quy mô thị trường trước khi code",
+  "description": "Hướng dẫn chi tiết cách sử dụng mô hình TAM, SAM, SOM để đo lường quy mô thị trường, xác định tiềm năng sinh lời và tìm khoảng trống ngách cho sản phẩm SaaS.",
+  "answer": "TAM, SAM, SOM là mô hình ba tầng giúp người làm app/SaaS đo lường quy mô và tiềm năng sinh lời của một thị trường trước khi bắt tay vào code. TAM là tổng nhu cầu toàn thị trường, SAM là phần thị trường bạn có khả năng phục vụ, và SOM là thị phần thực tế bạn dự kiến chiếm được trong ngắn hạn. Việc tính toán chuẩn xác giúp bạn tránh việc xây dựng sản phẩm ở nơi không có khách hàng.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Khái niệm TAM, SAM, SOM là gì?",
+      "paragraphs": [
+        "Khi xây dựng một sản phẩm phần mềm, việc xác định độ lớn của tệp khách hàng là yếu tố sống còn. Khung đo lường TAM, SAM và SOM giúp bạn hình dung thị trường như một chiếc bánh để biết doanh nghiệp của mình có thể ăn được phần nào. Đây cũng là ngôn ngữ chung tiêu chuẩn giữa những người làm sản phẩm và các nhà đầu tư.",
+        "TAM (Total Addressable Market) là toàn bộ chiếc bánh thị trường. Nó đại diện cho tổng doanh thu hoặc giá trị vốn hóa nếu 100% người có nhu cầu đều mua sản phẩm. Ví dụ, TAM của ngành phần mềm tiếp thị liên kết (affiliate) có thể được dự phóng đạt 60 tỷ USD vào năm 2030.",
+        "SAM (Serviceable Available Market) là phần bánh nằm trong năng lực phân phối và mô hình kinh doanh của bạn. Nếu bạn chỉ nhắm tới thị trường Bắc Mỹ hoặc một ngách cụ thể, SAM sẽ nhỏ hơn TAM rất nhiều. Cuối cùng, SOM (Serviceable Obtainable Market) là phần bánh thực tế bạn tự tin chiếm được trong 12 tháng tới dựa trên nguồn lực hiện tại của team."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/tam-sam-som-1-v2.webp",
+        "alt": "Minh hoạ chiếc bánh thị trường chia thành 3 phần TAM, SAM, SOM.",
+        "caption": "Mô hình TAM, SAM, SOM giống như việc xác định phần bánh bạn có thể ăn được.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Tại sao phải đo lường quy mô trước khi làm sản phẩm?",
+      "paragraphs": [
+        "Thị trường tốt sẽ cứu được một sản phẩm trung bình, nhưng thị trường sai thì sản phẩm có tốt đến mấy cũng thất bại. Nhiều người làm kỹ thuật thường bỏ qua bước nghiên cứu này và lao ngay vào việc xây dựng tính năng. Kết quả là tạo ra những công cụ không ai dùng hoặc chỉ phục vụ một nhóm quá nhỏ, không đủ duy trì chi phí vận hành.",
+        "Việc đo lường giúp bạn trả lời năm câu hỏi cốt lõi: thị trường lớn bao nhiêu, có bao nhiêu đối thủ, vị trí của họ ở đâu, bạn định chiếm phần nào và chiến lược đi là gì. Khi nắm rõ những con số này, bạn sẽ biết rõ ý tưởng của mình có đáng để đầu tư thời gian, công sức và tiền bạc hay không.",
+        "Đặc thù của phần mềm SaaS là chi phí biên rất thấp. Càng phục vụ số lượng lớn thì chi phí trên mỗi người dùng càng giảm và hệ thống AI càng thông minh. Một thị trường đủ lớn (TAM cao) sẽ mở ra cơ hội tăng trưởng đột phá và dễ dàng thu hút các vòng gọi vốn từ quỹ đầu tư."
+      ]
+    },
+    {
+      "heading": "Cách tìm dữ liệu và tính toán thực tế",
+      "paragraphs": [
+        "Để tính toán TAM, bạn cần tìm kiếm các báo cáo ngành, số liệu thống kê hoặc dự phóng tăng trưởng từ các tổ chức nghiên cứu. Hãy xem xét số tiền khách hàng đang thực sự chi trả cho các giải pháp hiện tại. Nếu người dùng đang phàn nàn và đánh giá một sao cho đối thủ, đó chính là dấu hiệu của một thị trường có tiền nhưng chưa được phục vụ tốt.",
+        "Từ TAM, hãy dùng phương pháp thu hẹp để tính SAM. Xác định rõ chân dung khách hàng lý tưởng (ICP) của bạn là cá nhân hay doanh nghiệp. Mức giá bạn định thu là bao nhiêu? Nhân số lượng khách hàng tiềm năng này với giá trị gói đăng ký hàng năm để ra được quy mô SAM.",
+        "Với SOM, hãy cực kỳ thực tế và thận trọng. Đánh giá lại ngân sách marketing, tốc độ phát triển sản phẩm và kênh phân phối hiện có của bạn. Nếu SAM của bạn là 6 tỷ USD, SOM trong năm đầu tiên có thể chỉ là một phần rất nhỏ, nhưng con số đó phải đủ để doanh nghiệp của bạn sống sót và có lãi."
+      ]
+    },
+    {
+      "heading": "Kết hợp số liệu với ma trận định vị (Positioning Matrix)",
+      "paragraphs": [
+        "Biết được quy mô thị trường là chưa đủ nếu bạn không biết mình đứng ở đâu so với đối thủ. Hãy vẽ một ma trận định vị với bốn góc phần tư. Hai trục của ma trận nên là những giá trị mà khách hàng quan tâm nhất, ví dụ như giá cả, tốc độ, độ dễ sử dụng hoặc tính chuyên biệt hóa.",
+        "Đưa tất cả đối thủ bạn tìm được lên ma trận này. Bạn sẽ nhanh chóng nhìn thấy những khoảng trống thị trường chưa có ai khai thác. Thay vì sao chép tính năng của người đi trước, hãy định vị sản phẩm vào đúng khoảng trống đó. Khách hàng sẽ chọn bạn vì sự khác biệt độc bản chứ không phải vì bạn giống hệt đối thủ.",
+        "Ví dụ, nếu 15 đối thủ trên thị trường đều thu phí thuê bao hàng tháng bất kể khách hàng có dùng hiệu quả hay không, bạn có thể định vị mình ở góc phần tư chỉ thu phí dựa trên kết quả thực tế. Sự khác biệt về mô hình định giá này kết hợp với một TAM đủ lớn sẽ tạo ra lợi thế cạnh tranh tuyệt đối."
+      ],
+      "image": {
+        "src": "/cam-nang/thuat-ngu/tam-sam-som-2-v2.webp",
+        "alt": "Minh họa ma trận định vị sản phẩm với khoảng trống thị trường.",
+        "caption": "Sử dụng ma trận định vị giúp bạn tìm ra khoảng trống thị trường chưa có đối thủ.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Tự động hóa quá trình nghiên cứu bằng AI",
+      "paragraphs": [
+        "Việc thu thập dữ liệu để tính TAM, SAM, SOM và phân tích hàng chục đối thủ thường mất rất nhiều tuần. Tuy nhiên, bạn có thể tự động hóa hoàn toàn quy trình này bằng cách sử dụng các AI Agent. Chỉ cần cung cấp một vài từ khóa về ngách sản phẩm, AI có thể quét toàn bộ internet để trích xuất dữ liệu.",
+        "Bạn có thể yêu cầu AI lập bảng so sánh chi tiết về số tiền đầu tư, định giá công ty, mô hình thu phí và tệp khách hàng của từng đối thủ. Báo cáo này giúp bạn nhìn thấy bức tranh toàn cảnh, từ những gã khổng lồ dẫn đầu đến những startup mới nổi đang gọi vốn.",
+        "Một chiến lược hiệu quả là kết hợp liên ngành. Hãy dùng AI để phân tích việc đưa công nghệ vào một ngành truyền thống mà bạn chưa từng làm, ví dụ như trợ lý giọng nói cho phòng khám nha khoa. Sự pha trộn này tạo ra những ngách thị trường mới với quy mô hấp dẫn nhưng chưa có đối thủ cạnh tranh trực tiếp."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Làm sao để biết số liệu TAM tìm được trên mạng là chính xác?",
+      "a": "Không có số liệu TAM nào chính xác tuyệt đối vì nó mang tính dự phóng tương lai. Bạn nên tổng hợp từ nhiều nguồn báo cáo uy tín và quan sát dòng tiền đầu tư thực tế đang đổ vào các công ty trong ngành để kiểm chứng chéo. Quan trọng nhất là logic tính toán của bạn phải hợp lý."
+    },
+    {
+      "q": "Nếu thị trường ngách của tôi quá mới và không có dữ liệu báo cáo thì sao?",
+      "a": "Khi tạo ra một ngách hoàn toàn mới, bạn có thể tính TAM dựa trên chi phí mà khách hàng đang trả cho các phương pháp thủ công hoặc công cụ thay thế. Hãy ước tính số lượng người dùng gặp nỗi đau đó và nhân với số tiền họ sẵn sàng trả để giải quyết triệt để vấn đề."
+    },
+    {
+      "q": "Tôi chỉ build tool nhỏ tự dùng thì có cần tính TAM, SAM, SOM không?",
+      "a": "Nếu bạn chỉ xây dựng công cụ để giải quyết vấn đề cá nhân hoặc nội bộ team, việc này là không cần thiết. Tuy nhiên, ngay khi bạn có ý định thương mại hóa và thu phí người dùng, việc tính toán quy mô thị trường là bước bắt buộc để tránh lãng phí nguồn lực."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Y Combinator: How to Calculate Market Size",
+      "url": "https://www.ycombinator.com/library/4x-how-to-calculate-market-size"
+    },
+    {
+      "label": "Investopedia: Total Addressable Market (TAM)",
+      "url": "https://www.investopedia.com/terms/t/total-addressable-market-tam.asp"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/icp",
+    "huong-dan/nghien-cuu-thi-truong-voi-ai",
+    "thuat-ngu/cau-dinh-vi"
+  ],
+  "ideas": [
+    "chatbot-ai-cho-website",
+    "cong-cu-tang-truong-mang-xa-hoi"
+  ],
+  "cover": {
+    "src": "/cam-nang/thuat-ngu/tam-sam-som-cover-v2.webp",
+    "alt": "Ảnh minh hoạ: TAM, SAM, SOM: Đo quy mô thị trường trước khi code",
+    "caption": "Bóc tách từng lớp quy mô để đo lường tiềm năng sinh lời",
+    "width": 1376,
+    "height": 768
+  }
+}

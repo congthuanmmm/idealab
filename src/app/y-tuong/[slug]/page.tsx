@@ -9,6 +9,7 @@ import { VisitButton } from "@/components/VisitButton";
 import { getIdea, ideaStats, listIdeas, monthlyRevenue } from "@/lib/content";
 import { COLOR_BG, COMPETITION_VI, MONETIZATION_VI, PLATFORM_VI, compact, usd, viDate } from "@/lib/format";
 import { SITE_URL } from "@/lib/site";
+import { entriesForIdea, entryHref } from "@/lib/camnang";
 
 export function generateStaticParams() {
   return listIdeas().map((i) => ({ slug: i.slug }));
@@ -90,6 +91,13 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
             Revenue là doanh thu 30 ngày đã xác minh và công bố công khai, bấm vào nguồn để kiểm tra. Cập nhật {viDate(idea.updatedAt)}.
           </p>
         </section>
+
+        {entriesForIdea(idea.slug).length ? (
+          <section className="mt-12">
+            <h2 className="text-lg font-bold">Đọc trong Cẩm nang Vibe Code</h2>
+            <ul className="mt-3 space-y-1 text-sm">{entriesForIdea(idea.slug).map((e) => <li key={entryHref(e)}><Link href={entryHref(e)} className="text-muted hover:text-foreground hover:underline">{e.title} →</Link></li>)}</ul>
+          </section>
+        ) : null}
 
         <section className="mt-12 grid gap-4 md:grid-cols-3">
           {([["Ý tưởng", idea.sections.idea], ["Ai dùng", idea.sections.audience], ["Vì sao quay lại", idea.sections.retention]] as const).map(([h, t]) => (

@@ -1,0 +1,110 @@
+{
+  "status": "published",
+  "title": "Phân phối sản phẩm qua MCP và marketplace",
+  "description": "Hướng dẫn chi tiết cách phân phối sản phẩm SaaS/App bằng chuẩn kết nối MCP. Từ việc chia sẻ URL thủ công đến chiến lược phủ sóng trên các AI Marketplace.",
+  "answer": "Phân phối sản phẩm qua MCP (Model Context Protocol) và Marketplace là cách đưa ứng dụng của bạn tích hợp thẳng vào các nền tảng AI phổ biến. Bạn có thể cho người dùng cài đặt thủ công qua đường link URL hoặc đưa lên các kho ứng dụng để tiếp cận hàng tỷ người dùng toàn cầu.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Bản chất của phân phối qua cổng MCP",
+      "paragraphs": [
+        "Phân phối sản phẩm qua MCP là chiến lược đưa trực tiếp ứng dụng của bạn vào luồng làm việc của các nền tảng AI. Thay vì yêu cầu người dùng mở trình duyệt, truy cập website hay tải app riêng, bạn biến sản phẩm của mình thành một công cụ nằm sẵn bên trong ChatGPT, Claude, Grok hay Gemini.",
+        "Tiêu chuẩn MCP hoạt động như một cây cầu nối giao tiếp. Khi người dùng ra lệnh, AI sẽ thông qua cổng MCP để truy xuất dữ liệu từ backend của bạn, thực hiện các tác vụ phức tạp và trả về kết quả ngay trên giao diện chat. Điều này thay đổi hoàn toàn thói quen sử dụng phần mềm truyền thống.",
+        "Có hai hình thức phân phối MCP chính: cài đặt thủ công bằng đường dẫn URL và đưa sản phẩm lên các kho ứng dụng (Marketplace) chính thức. Tùy vào giai đoạn phát triển của sản phẩm, bạn có thể chọn phương pháp phù hợp để tiếp cận đúng tệp khách hàng mục tiêu."
+      ]
+    },
+    {
+      "heading": "Phân phối thủ công bằng URL (Không cần chờ duyệt)",
+      "paragraphs": [
+        "Cách nhanh nhất để đưa sản phẩm đến tay người dùng là tự tạo MCP Server và chia sẻ đường link URL. Phương pháp này giúp nhà phát triển hoàn toàn chủ động, không phải phụ thuộc vào quy trình kiểm duyệt khắt khe hay thời gian chờ đợi từ các nền tảng AI lớn.",
+        "Khi hệ thống đã sẵn sàng, người dùng cuối chỉ cần sao chép đường dẫn URL và dán vào phần cài đặt (thường gọi là Connector hoặc Plugin) trên AI của họ. Ngay lập tức, AI sẽ nhận diện được ứng dụng và bắt đầu xử lý các tác vụ được cấp quyền.",
+        "Hình thức này đặc biệt hiệu quả trong giai đoạn thử nghiệm sản phẩm (MVP) hoặc khi xây dựng công cụ vận hành nội bộ cho doanh nghiệp. Ví dụ, bạn có thể đóng gói toàn bộ tài liệu, quy trình, lịch sử cuộc họp thành một MCP URL. Nhân sự chỉ cần gắn link này vào AI là có ngay một trợ lý nắm rõ mọi nghiệp vụ công ty."
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/phan-phoi-qua-mcp-1-v2.webp",
+        "alt": "Minh hoạ robot cắm cáp kết nối dữ liệu",
+        "caption": "Kết nối MCP thủ công giống như việc cắm trực tiếp một sợi cáp dữ liệu vào não của AI.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Đưa sản phẩm lên AI Marketplace (Đại dương xanh)",
+      "paragraphs": [
+        "Bên cạnh việc dùng link thủ công, đưa sản phẩm lên Marketplace của các nền tảng AI là kênh phân phối mang lại sức mạnh tăng trưởng đột phá. Các kho ứng dụng này hoạt động tương tự như App Store hay Google Play, nhưng dành riêng cho hệ sinh thái AI.",
+        "Trải nghiệm người dùng trên Marketplace hoàn toàn tự động. Khách hàng không cần hiểu thuật ngữ kỹ thuật hay copy link. Họ chỉ cần gõ yêu cầu bằng ngôn ngữ tự nhiên (ví dụ: \"tìm cho tôi công cụ thiết kế\"), AI sẽ tự động quét Marketplace, đề xuất sản phẩm của bạn và người dùng chỉ việc bấm \"Allow\" để cấp quyền kết nối.",
+        "Đây là một thị trường \"đại dương xanh\" thực sự. Hiện tại, số lượng nhà cung cấp MCP trên các chợ ứng dụng chỉ đếm ở mức vài nghìn, trong khi quy mô người dùng AI toàn cầu đã vượt mốc 1 tỷ. Việc xuất hiện sớm trên các nền tảng này giúp sản phẩm dễ dàng chiếm lĩnh thị phần mà không tốn quá nhiều chi phí marketing."
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/phan-phoi-qua-mcp-2.webp",
+        "alt": "Giao diện trang web chính thức của Model Context Protocol",
+        "caption": "Trang chủ của Model Context Protocol, nơi định nghĩa các tiêu chuẩn kết nối.",
+        "width": 1440,
+        "height": 900,
+        "credit": "Ảnh chụp màn hình: modelcontextprotocol.io",
+        "creditUrl": "https://modelcontextprotocol.io/"
+      }
+    },
+    {
+      "heading": "Chiến lược phân tầng và chuẩn bị hồ sơ hàng loạt",
+      "paragraphs": [
+        "Để tối ưu hóa nguồn lực, việc phân phối cần được chia thành các tầng (Tier) ưu tiên. Tầng 1 là các nền tảng lõi như ChatGPT, Claude, Gemini, Grok. Dù yêu cầu xét duyệt khó (đôi khi bắt buộc dùng tài khoản Team/Enterprise), đây là nơi tập trung 90% lượng người dùng AI, bắt buộc phải có mặt.",
+        "Tầng 2 và 3 là hàng trăm Directory (danh bạ) và Marketplace ngách dành cho giới lập trình viên, marketer hay quản lý sản phẩm. Việc phủ sóng ở các tầng này giúp tăng độ nhận diện và tạo ra các backlink chất lượng, giúp AI dễ dàng tìm thấy và đề xuất sản phẩm của bạn hơn.",
+        "Để nộp sản phẩm lên hàng loạt nền tảng, bạn cần chuẩn bị một bộ \"hồ sơ\" chuẩn hóa. Bộ hồ sơ này bao gồm: mô tả tính năng, file đặc tả kỹ thuật (Spec), giới hạn quyền hạn (Scope) và chính sách bảo mật. Khi hồ sơ đã chuẩn, bạn có thể dùng chính AI để tự động hóa quá trình điền form và theo dõi trạng thái duyệt trên một bảng tính (Dashboard)."
+      ],
+      "bullets": [
+        "Tier 1: Tập trung vào OpenAI, Claude, Grok, Gemini để tiếp cận tệp người dùng đại chúng.",
+        "Tier 2 & 3: Đẩy lên các Directory ngách để tối ưu hóa tìm kiếm (SEO cho AI).",
+        "Chuẩn bị sẵn bộ hồ sơ MCP chuẩn để tự động hóa quy trình nộp đơn."
+      ]
+    },
+    {
+      "heading": "Thiết lập Instruction để Onboarding người dùng",
+      "paragraphs": [
+        "Khi người dùng kết nối MCP thành công, bước quan trọng tiếp theo là hướng dẫn (Onboarding) để AI biết cách sử dụng công cụ đó. Nếu thiếu bước này, AI có thể trả lời sai lệch hoặc không truy xuất đúng dữ liệu từ backend của bạn.",
+        "Nhà phát triển cần cung cấp sẵn một đoạn lệnh hướng dẫn (Instruction) đính kèm khi kết nối. Đoạn lệnh này quy định rõ: khi nào AI cần gọi MCP, từ khóa nào kích hoạt tính năng, và cách thức trình bày câu trả lời. Bạn yêu cầu AI luôn phải tra cứu dữ liệu từ MCP trước khi phản hồi người dùng, tuyệt đối không được tự bịa thông tin.",
+        "Ngoài ra, bạn có thể đính kèm một đường dẫn tới tệp tài liệu (ví dụ: skill.md). AI sẽ tự động truy cập vào tệp này để đọc toàn bộ quy tắc hành vi, cấu trúc sản phẩm và các tài liệu tham khảo sâu hơn. Điều này giúp trải nghiệm của người dùng cuối trở nên mượt mà và chính xác tuyệt đối."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Đưa MCP lên Marketplace của Claude có cần điều kiện gì không?",
+      "a": "Có, một số nền tảng có yêu cầu khắt khe đối với nhà phát triển. Ví dụ với Claude, bạn thường phải đăng ký gói tài khoản Team hoặc Enterprise mới đủ điều kiện nộp hồ sơ tích hợp MCP lên hệ thống của họ."
+    },
+    {
+      "q": "Khách hàng không rành công nghệ có dùng được MCP không?",
+      "a": "Hoàn toàn được nếu sản phẩm của bạn nằm trên Marketplace. Người dùng chỉ cần chat yêu cầu bằng ngôn ngữ tự nhiên, AI sẽ tự tìm ứng dụng phù hợp và hiển thị nút \"Allow\". Người dùng chỉ việc bấm nút để cấp quyền mà không cần dán link phức tạp."
+    },
+    {
+      "q": "Làm sao để tạo ra một cổng kết nối MCP cho sản phẩm?",
+      "a": "Bạn có thể dùng chính AI để viết code cho MCP. Hãy cung cấp cho AI tài liệu mô tả tính năng, API của sản phẩm và yêu cầu nó viết bản đặc tả (Spec) chuẩn. Sau khi duyệt Spec, AI sẽ tự động build ra MCP server hoàn chỉnh."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Trang chủ chính thức của Model Context Protocol",
+      "url": "https://modelcontextprotocol.io"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/mcp",
+    "huong-dan/dua-san-pham-len-mang",
+    "thuat-ngu/ai-skill",
+    "thuat-ngu/spec"
+  ],
+  "ideas": [
+    "boilerplate-lam-saas-nhanh"
+  ],
+  "cover": {
+    "src": "/cam-nang/huong-dan/phan-phoi-qua-mcp-cover-v2.webp",
+    "alt": "Ảnh minh hoạ: Phân phối sản phẩm qua MCP và marketplace",
+    "caption": "Đưa ứng dụng lên các kho tiện ích để tiếp cận người dùng toàn cầu",
+    "width": 1376,
+    "height": 768
+  }
+}

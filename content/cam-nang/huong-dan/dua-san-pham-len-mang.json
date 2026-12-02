@@ -1,0 +1,105 @@
+{
+  "status": "published",
+  "title": "Đưa sản phẩm lên mạng: deploy, tên miền, email",
+  "description": "Hướng dẫn chi tiết cách đưa app/SaaS lên mạng bằng AI: từ deploy code, trỏ tên miền, thiết lập email tự động đến bảo mật API key trên môi trường production.",
+  "answer": "Để đưa sản phẩm lên mạng, bạn cần deploy code lên các nền tảng đám mây thông qua giao diện dòng lệnh (Terminal). Sau đó, tiến hành trỏ tên miền từ dịch vụ quản lý DNS về server, đồng thời tích hợp các công cụ gửi email tự động và thiết lập biến môi trường để bảo mật toàn bộ API key.",
+  "updated": "2026-12-01",
+  "sections": [
+    {
+      "heading": "Phân tách môi trường UAT và Production",
+      "paragraphs": [
+        "Khi xây dựng ứng dụng, nguyên tắc đầu tiên trước khi đưa sản phẩm ra công chúng là phải tách bạch rõ ràng giữa môi trường kiểm thử và môi trường thực tế. Môi trường kiểm thử nội bộ (UAT - User Acceptance Testing) là nơi bạn và đội ngũ kiểm tra các tính năng mới, rà soát lỗi và đánh giá trải nghiệm trước khi phát hành. Trong khi đó, môi trường thực tế (Production) là phiên bản hoàn thiện, ổn định nhất dành riêng cho người dùng cuối truy cập và sử dụng hàng ngày.",
+        "Việc phân tách này giúp đảm bảo trải nghiệm của khách hàng không bao giờ bị gián đoạn bởi các lỗi phát sinh trong quá trình cập nhật code. Trên các nền tảng triển khai hiện đại, bạn có thể dễ dàng thiết lập hai đường dẫn (URL) riêng biệt cho hai môi trường này hoạt động song song. Chỉ khi mã nguồn đã được kiểm tra kỹ lưỡng và hoạt động trơn tru trên UAT, bạn mới tiến hành đẩy bản cập nhật đó sang môi trường Production để người dùng thực tế trải nghiệm."
+      ]
+    },
+    {
+      "heading": "Deploy ứng dụng và quản lý tên miền",
+      "paragraphs": [
+        "Để đưa ứng dụng lên mạng, bạn không cần thực hiện các thao tác thủ công phức tạp trên giao diện web. Thay vào đó, hãy sử dụng giao diện dòng lệnh (CLI - Command Line Interface) hay còn gọi là Terminal. Việc cấp quyền cho AI hoạt động trực tiếp qua Terminal giúp tự động hóa toàn bộ quá trình đẩy code lên kho lưu trữ GitHub và triển khai (deploy) thẳng lên các nền tảng máy chủ đám mây như Vercel chỉ bằng vài câu lệnh đơn giản.",
+        "Sau khi ứng dụng đã chạy thành công trên server và có link thử nghiệm, bước tiếp theo là gắn một địa chỉ web chuyên nghiệp, dễ nhớ cho người dùng. Bạn có thể mua tên miền từ các nhà cung cấp phổ biến, sau đó sử dụng Cloudflare để quản lý hệ thống phân giải tên miền (DNS). Việc quản lý tập trung trên Cloudflare không chỉ giúp tăng tốc độ truy cập toàn cầu mà còn cung cấp lớp khiên bảo vệ trang web khỏi các cuộc tấn công mạng nguy hiểm.",
+        "Quá trình kết nối tên miền với server triển khai cũng có thể nhờ AI hỗ trợ hoàn toàn. Bạn chỉ cần cung cấp thông tin tên miền đã mua, AI sẽ hướng dẫn chi tiết cách cấu hình các bản ghi DNS trên Cloudflare để trỏ chính xác về Vercel. Chỉ với vài thao tác thiết lập ban đầu, hệ thống hạ tầng mạng của bạn sẽ tự động vận hành trơn tru cho tất cả các lần cập nhật tính năng về sau."
+      ]
+    },
+    {
+      "heading": "Thiết lập hệ thống email tự động hóa",
+      "paragraphs": [
+        "Một sản phẩm SaaS hoàn chỉnh không thể thiếu hệ thống giao tiếp tự động với người dùng để duy trì sự tương tác. Các luồng email giao dịch (transactional emails) quan trọng nhất bao gồm: email chào mừng ngay khi khách hàng đăng ký tài khoản, email xác nhận hóa đơn thanh toán thành công, và email chứa mã xác thực để hỗ trợ đổi mật khẩu. Việc tự động hóa khâu này giúp bạn tiết kiệm tối đa thời gian vận hành thủ công và tăng tính chuyên nghiệp cho sản phẩm.",
+        "Để thiết lập, bạn nên sử dụng các dịch vụ gửi email chuyên dụng dành cho lập trình viên như Resend. Nền tảng này cho phép gửi hàng chục ngàn email mỗi tháng với chi phí cực kỳ tối ưu, đồng thời cung cấp bảng điều khiển trực quan để theo dõi chi tiết ai đã nhận, ai đã mở email. Bạn chỉ cần đăng ký tài khoản và tạo một mã khóa giao tiếp (API key) từ hệ thống của họ để bắt đầu tích hợp.",
+        "Cách tích hợp email vào ứng dụng rất đơn giản khi bạn làm việc cùng AI agent. Bạn chỉ cần lấy API key của dịch vụ email, cung cấp cho AI và yêu cầu nó viết các hàm gửi email tự động dựa trên từng hành động cụ thể của người dùng. AI sẽ tự động xử lý phần code kết nối phức tạp, việc của bạn chỉ là kiểm tra lại nội dung văn bản email và kịch bản gửi sao cho phù hợp nhất với luồng trải nghiệm khách hàng."
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/dua-san-pham-len-mang-1.webp",
+        "alt": "Hình minh họa robot đưa thư đang bay để gửi email tự động",
+        "caption": "Tự động hóa email giúp duy trì tương tác chuyên nghiệp với người dùng.",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "heading": "Quản lý và bảo mật API Key trên Production",
+      "paragraphs": [
+        "Khi đưa sản phẩm ra thị trường, bảo mật mã khóa (API key) là ưu tiên sống còn. API key giống như chìa khóa két sắt của bạn, nếu để lộ, kẻ gian có thể sử dụng tài nguyên máy chủ, gọi các dịch vụ AI đắt tiền và khiến bạn mất tiền oan. Tuyệt đối không bao giờ yêu cầu AI in (print) trực tiếp API key ra khung chat, vì dữ liệu văn bản này có thể bị lưu lại trên máy chủ của các công ty cung cấp mô hình ngôn ngữ lớn.",
+        "Thay vào đó, hãy yêu cầu AI đọc API key từ bộ nhớ tạm (clipboard) của máy tính và lưu thẳng vào các công cụ quản lý mật khẩu an toàn. Khi triển khai ứng dụng lên môi trường Production, toàn bộ API key phải được lưu dưới dạng Biến môi trường (Environment Variables). Đây là khu vực bảo mật đặc biệt trên server giúp ứng dụng đọc được mã khóa để hoạt động, nhưng ẩn hoàn toàn khỏi mã nguồn công khai.",
+        "Bạn cần thiết lập các biến môi trường này ở chế độ bí mật (secret) trên bảng điều khiển của server. Khi bật chế độ này, ngay cả các thành viên trong đội ngũ phát triển hoặc chính bản thân bạn cũng không thể xem lại chuỗi mã khóa gốc trên giao diện quản lý. Điều này ngăn chặn triệt để nguy cơ rò rỉ thông tin nhạy cảm liên quan đến tài chính, cổng thanh toán hoặc dữ liệu cá nhân của người dùng."
+      ],
+      "image": {
+        "src": "/cam-nang/huong-dan/dua-san-pham-len-mang-2.webp",
+        "alt": "Giao diện tài liệu hướng dẫn cấu hình Environment Variables của Vercel",
+        "caption": "Tài liệu hướng dẫn thiết lập biến môi trường trên Vercel để bảo mật API key.",
+        "width": 1440,
+        "height": 900,
+        "credit": "Ảnh chụp màn hình: vercel.com",
+        "creditUrl": "https://vercel.com/docs/projects/environment-variables"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Làm sao để AI tự deploy code mà không cần thao tác tay?",
+      "a": "Bạn cần cấp quyền cho AI truy cập vào Terminal (CLI) trên máy tính của bạn. Từ đó, AI có thể tự động chạy các lệnh git để đẩy code lên GitHub và kích hoạt quá trình deploy tự động trên các nền tảng đám mây."
+    },
+    {
+      "q": "Biến môi trường (Environment Variables) là gì?",
+      "a": "Đây là nơi lưu trữ các thông tin nhạy cảm như API key, mật khẩu cơ sở dữ liệu trực tiếp trên server. Việc dùng biến môi trường giúp ứng dụng hoạt động bình thường mà không cần viết lộ mã khóa vào trong mã nguồn công khai."
+    },
+    {
+      "q": "Có cần mua tên miền ngay khi mới test sản phẩm không?",
+      "a": "Không bắt buộc. Các nền tảng deploy hiện nay luôn cung cấp sẵn một đường link thử nghiệm miễn phí ngay khi bạn đẩy code lên. Bạn chỉ nên mua và trỏ tên miền riêng khi sản phẩm đã hoàn thiện và sẵn sàng ra mắt người dùng thực tế."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Vercel Documentation",
+      "url": "https://vercel.com/docs"
+    },
+    {
+      "label": "Resend Email API",
+      "url": "https://resend.com"
+    },
+    {
+      "label": "Cloudflare DNS",
+      "url": "https://www.cloudflare.com"
+    },
+    {
+      "label": "Build to Own (chương trình học làm sản phẩm với AI)",
+      "url": "https://build2own.dev"
+    }
+  ],
+  "related": [
+    "thuat-ngu/uat-production",
+    "thuat-ngu/api-key",
+    "huong-dan/bao-mat-api-key-voi-ai-agent",
+    "huong-dan/tu-dong-hoa-thanh-toan"
+  ],
+  "ideas": [
+    "boilerplate-lam-saas-nhanh",
+    "chatbot-ai-cho-website"
+  ],
+  "cover": {
+    "src": "/cam-nang/huong-dan/dua-san-pham-len-mang-cover-v2.webp",
+    "alt": "Ảnh minh hoạ: Đưa sản phẩm lên mạng: deploy, tên miền, email",
+    "caption": "Thiết lập địa chỉ tên miền để người dùng dễ dàng tìm đến",
+    "width": 1376,
+    "height": 768
+  }
+}

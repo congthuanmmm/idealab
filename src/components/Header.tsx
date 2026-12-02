@@ -11,6 +11,7 @@ export function Header() {
       <nav className="flex items-center gap-4 text-sm">
         <Link href="/#y-tuong" className="text-muted hover:text-foreground">Ý tưởng</Link>
         <Link href="/#top-san-pham" className="text-muted hover:text-foreground">Top sản phẩm</Link>
+        <Link href="/cam-nang" className="text-muted hover:text-foreground">Cẩm nang Vibe Code</Link>
         <Link href="/phuong-phap" className="text-muted hover:text-foreground">Phương pháp</Link>
         <ThemeToggle />
       </nav>
