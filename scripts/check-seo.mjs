@@ -1,4 +1,4 @@
-const origin = new URL(process.argv[2] ?? "https://ngach.app").origin;
+const origin = new URL(process.argv[2] ?? "https://www.ngach.app").origin;
 const canonicalOrigin = new URL(process.argv[3] ?? origin).origin;
 
 async function get(url) {
