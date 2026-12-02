@@ -96,12 +96,10 @@
     "app-hoc-ngoai-ngu"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/chon-model-ai-cover.webp",
-    "alt": "Bàn tay cầm các bảng màu sơn đa dạng",
-    "caption": "Lựa chọn mô hình phù hợp nhất cho từng tác vụ chuyên biệt",
-    "width": 1280,
-    "height": 853,
-    "credit": "Ảnh: webandi / Pixabay",
-    "creditUrl": "https://pixabay.com/photos/colour-color-card-child-selection-3095458/"
+    "src": "/cam-nang/hoi-dap/chon-model-ai-cover-v3.webp",
+    "alt": "Ảnh minh hoạ: Nên chọn model AI nào cho từng việc?",
+    "caption": "So sánh câu trả lời của các trợ lý AI trên hai màn hình",
+    "width": 1376,
+    "height": 768
   }
 }

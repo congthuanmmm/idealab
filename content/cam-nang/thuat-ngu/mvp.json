@@ -95,12 +95,10 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/mvp-cover.webp",
-    "alt": "Bàn tay nâng niu mầm cây xanh trên đất",
-    "caption": "Nuôi dưỡng phiên bản cốt lõi và đưa ra thị trường từ sớm",
-    "width": 1600,
-    "height": 1066,
-    "credit": "Ảnh: Ron Lach / Pexels",
-    "creditUrl": "https://www.pexels.com/photo/a-person-planting-on-a-soil-7944396/"
+    "src": "/cam-nang/thuat-ngu/mvp-cover-v3.webp",
+    "alt": "Ảnh minh hoạ: MVP là gì và vì sao nên ra mắt sớm",
+    "caption": "Nhà sáng lập đưa bản mẫu đầu tiên cho người khác xem góp ý",
+    "width": 1376,
+    "height": 768
   }
 }

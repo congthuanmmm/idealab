@@ -94,12 +94,10 @@
     "cong-cu-tang-truong-mang-xa-hoi"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/nghien-cuu-thi-truong-voi-ai-cover.webp",
-    "alt": "Chiếc kính viễn vọng bằng đồng thau dưới bầu trời sao",
-    "caption": "Mở rộng tầm nhìn để tìm kiếm những khoảng trống ngách tiềm năng",
-    "width": 1280,
-    "height": 960,
-    "credit": "Ảnh: Hans / Pixabay",
-    "creditUrl": "https://pixabay.com/photos/telescope-insight-outlook-view-122960/"
+    "src": "/cam-nang/huong-dan/nghien-cuu-thi-truong-voi-ai-cover-v3.webp",
+    "alt": "Ảnh minh hoạ: Nghiên cứu thị trường ngách bằng AI",
+    "caption": "Bảng nghiên cứu thị trường với đối thủ, xu hướng và từ khoá ngách",
+    "width": 1376,
+    "height": 768
   }
 }

@@ -102,12 +102,10 @@
     "cong-cu-tang-truong-mang-xa-hoi"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/chuong-trinh-affiliate-cover.webp",
-    "alt": "Hiệu ứng chuỗi domino đang đổ",
-    "caption": "Tạo ra hiệu ứng lan truyền doanh số thông qua mạng lưới đối tác",
-    "width": 1600,
-    "height": 1066,
-    "credit": "Ảnh: cottonbro studio / Pexels",
-    "creditUrl": "https://www.pexels.com/photo/close-up-shot-of-a-domino-and-hand-8102746/"
+    "src": "/cam-nang/huong-dan/chuong-trinh-affiliate-cover-v3.webp",
+    "alt": "Ảnh minh hoạ: Xây chương trình affiliate cho sản phẩm",
+    "caption": "Dòng chảy affiliate: đối tác chia sẻ link, khách mua hàng, đối tác nhận hoa hồng",
+    "width": 1376,
+    "height": 768
   }
 }

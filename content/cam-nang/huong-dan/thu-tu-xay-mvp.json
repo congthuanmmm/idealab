@@ -95,12 +95,10 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/thu-tu-xay-mvp-cover.webp",
-    "alt": "Giàn giáo thép của công trình xây dựng dưới ánh hoàng hôn",
-    "caption": "Xây dựng khung xương vững chắc trước khi khoác lên lớp vỏ đẹp đẽ",
-    "width": 1600,
-    "height": 901,
-    "credit": "Ảnh: Duc Nguyen / Pexels",
-    "creditUrl": "https://www.pexels.com/photo/silhouetted-workers-on-scaffolding-at-sunset-41378425/"
+    "src": "/cam-nang/huong-dan/thu-tu-xay-mvp-cover-v3.webp",
+    "alt": "Ảnh minh hoạ: Thứ tự xây MVP: lõi trước, vỏ sau",
+    "caption": "Thứ tự xây MVP: lõi, dữ liệu, giao diện, thanh toán",
+    "width": 1376,
+    "height": 768
   }
 }

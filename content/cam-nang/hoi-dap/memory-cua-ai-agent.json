@@ -100,12 +100,10 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/memory-cua-ai-agent-cover.webp",
-    "alt": "Bức tường dán đầy giấy ghi chú màu vàng",
-    "caption": "Tổ chức bộ nhớ ngữ cảnh để trợ lý ảo luôn nắm bắt đúng tiến độ",
-    "width": 1600,
-    "height": 1066,
-    "credit": "Ảnh: aboodi vesakaran / Pexels",
-    "creditUrl": "https://www.pexels.com/photo/sticky-note-on-a-wall-in-sunlight-19664321/"
+    "src": "/cam-nang/hoi-dap/memory-cua-ai-agent-cover-v3.webp",
+    "alt": "Ảnh minh hoạ: Memory của AI agent là gì và quản lý ra sao?",
+    "caption": "Ba lớp nhớ của AI agent: ngắn hạn, dài hạn và tài liệu dự án",
+    "width": 1376,
+    "height": 768
   }
 }

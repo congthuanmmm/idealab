@@ -101,12 +101,10 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/build-cho-minh-hay-cho-nguoi-khac-cover.webp",
-    "alt": "Bàn tay thợ mộc đang chế tác gỗ",
-    "caption": "Tự tay làm công cụ giải quyết vấn đề của chính mình trước",
-    "width": 1600,
-    "height": 1068,
-    "credit": "Ảnh: Ksenia Chernaya / Pexels",
-    "creditUrl": "https://www.pexels.com/photo/crop-carpenter-working-with-window-frame-using-plane-5691541/"
+    "src": "/cam-nang/hoi-dap/build-cho-minh-hay-cho-nguoi-khac-cover-v3.webp",
+    "alt": "Ảnh minh hoạ: Nên tự build app cho mình hay làm SaaS cho người khác trước?",
+    "caption": "So sánh build cho mình và build cho người khác",
+    "width": 1376,
+    "height": 768
   }
 }
