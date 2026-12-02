@@ -99,11 +99,9 @@
   ],
   "cover": {
     "src": "/cam-nang/huong-dan/do-luong-voi-posthog-cover.webp",
-    "alt": "Kính lúp soi trên bản đồ hành trình",
+    "alt": "Ảnh minh hoạ: Đo lường người dùng thật và tối ưu chỗ gần tiền",
     "caption": "Theo dõi sát sao hành trình để tìm ra nguồn khách hàng chất lượng",
-    "width": 1600,
-    "height": 1066,
-    "credit": "Ảnh: Ronaldo Guiraldelli / Pexels",
-    "creditUrl": "https://www.pexels.com/photo/close-up-of-a-map-5587499/"
+    "width": 1376,
+    "height": 768
   }
 }
