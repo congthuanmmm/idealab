@@ -46,7 +46,7 @@
         "Trong giai đoạn đầu, bạn nên chấp nhận việc xác nhận từng bước thủ công để kiểm soát rủi ro. Việc theo dõi AI gõ từng dòng lệnh giúp bạn rèn luyện tư duy lập trình và hiểu rõ luồng hoạt động của ứng dụng. Khi đã xây dựng đủ độ tin cậy, việc thả cửa cho AI tự chạy ngầm sẽ biến nó thành một nhân sự mẫn cán hoạt động không ngừng nghỉ."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/vi-sao-lam-viec-tren-terminal-2.webp",
+        "src": "/cam-nang/hoi-dap/vi-sao-lam-viec-tren-terminal-2-v2.webp",
         "alt": "Minh họa lập trình viên ngủ trong khi robot làm việc trên máy tính",
         "caption": "AI agent có thể tự động chạy ngầm và hoàn thành công việc ngay cả khi bạn không trực tiếp giám sát.",
         "width": 1376,

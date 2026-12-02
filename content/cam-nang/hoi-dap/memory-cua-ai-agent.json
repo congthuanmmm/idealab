@@ -21,7 +21,7 @@
         "Ngoài ra, AI cũng có xu hướng tự điền vào chỗ trống nếu Project memory của bạn quá sơ sài. Nếu dự án không có tài liệu cơ bản mô tả sản phẩm dành cho ai và hoạt động thế nào, AI sẽ tự động lấy dữ liệu tổng hợp từ quá trình huấn luyện của nó để đắp vào, dẫn đến kết quả đi lệch hoàn toàn so với ý tưởng gốc."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/memory-cua-ai-agent-1.webp",
+        "src": "/cam-nang/hoi-dap/memory-cua-ai-agent-1-v2.webp",
         "alt": "Hình minh họa robot bối rối vì thông tin lỗi thời",
         "caption": "AI thường bị ảo giác khi trí nhớ của nó cũ hơn so với mã nguồn thực tế.",
         "width": 1376,

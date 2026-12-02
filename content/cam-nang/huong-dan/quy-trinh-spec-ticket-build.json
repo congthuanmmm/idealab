@@ -42,7 +42,7 @@
         "Khi kết quả chưa ưng ý, đừng vội kết luận toàn bộ hệ thống sai và bắt AI làm lại từ đầu. Hãy truy xuất ngược để tìm đúng điểm chưa đạt. Cần bóc tách rõ ràng: phần chức năng nào đã hoạt động tốt, phần thiết kế nào cần điều chỉnh. Bạn có thể chụp màn hình giao diện hiện tại, khoanh đỏ vị trí cần sửa và yêu cầu AI chuyển nút bấm vào đúng khu vực đó. Vòng lặp review và phản hồi cụ thể này là chìa khóa để hoàn thiện sản phẩm mà không làm hỏng các luồng logic đã hoạt động tốt."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/quy-trinh-spec-ticket-build-2.webp",
+        "src": "/cam-nang/huong-dan/quy-trinh-spec-ticket-build-2-v2.webp",
         "alt": "Minh hoạ lập trình viên đang chỉ lỗi sai cho robot AI trên màn hình",
         "caption": "Cần chỉ rõ lỗi sai cụ thể trên giao diện thay vì bắt AI làm lại toàn bộ.",
         "width": 1376,

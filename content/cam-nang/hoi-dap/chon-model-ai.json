@@ -35,7 +35,7 @@
         "Dựa trên yêu cầu nhận được, AI điều phối sẽ tự động sinh ra các AI phụ (sub-agent) và giao việc cho chúng. Ví dụ, nó có thể gọi một sub-agent chuyên xử lý kết nối Bluetooth, một sub-agent khác lo cấu hình API, và một sub-agent kiểm tra lỗi giao diện. Việc để AI tự động tạo và cấp quyền cho các sub-agent giúp bạn giải phóng hoàn toàn khỏi các chi tiết kỹ thuật vụn vặt. Bạn chỉ cần ngồi kiểm tra tiến độ và nghiệm thu kết quả cuối cùng thay vì phải tự tay gõ từng dòng lệnh."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/chon-model-ai-2.webp",
+        "src": "/cam-nang/hoi-dap/chon-model-ai-2-v2.webp",
         "alt": "Ảnh minh họa AI quản lý phân bổ công việc cho các AI phụ",
         "caption": "Mô hình AI điều phối tự động giao việc cho các sub-agent chuyên trách.",
         "width": 1376,

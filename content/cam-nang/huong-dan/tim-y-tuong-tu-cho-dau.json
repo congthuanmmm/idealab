@@ -21,7 +21,7 @@
         "Khi vấn đề được gọi tên cụ thể, bạn mới có thể viết ra một bản mô tả sản phẩm (spec) rõ ràng. Bản spec này chính là cầu nối để AI hiểu đúng bài toán và bắt đầu thiết kế hệ thống, viết code tạo ra sản phẩm khả thi tối thiểu (MVP)."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/tim-y-tuong-tu-cho-dau-1.webp",
+        "src": "/cam-nang/huong-dan/tim-y-tuong-tu-cho-dau-1-v2.webp",
         "alt": "Minh hoạ người dùng làm chủ AI",
         "caption": "Bạn phải là người định nghĩa rõ vấn đề để điều khiển AI, thay vì bị AI dẫn dắt.",
         "width": 1376,
@@ -101,7 +101,7 @@
     "cong-cu-tang-truong-mang-xa-hoi"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/tim-y-tuong-tu-cho-dau-cover.webp",
+    "src": "/cam-nang/huong-dan/tim-y-tuong-tu-cho-dau-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Tìm ý tưởng app từ chỗ đau hằng ngày: khung 4 bước",
     "caption": "Ý tưởng tuyệt vời thường bắt nguồn từ những rắc rối đời thường",
     "width": 1376,

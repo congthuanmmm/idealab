@@ -21,7 +21,7 @@
         "Môi trường UAT cũng đặc biệt hữu ích khi bạn làm việc nhóm. Dù team chỉ có vài người, việc có một đường link UAT riêng giúp mọi thành viên có thể truy cập cùng lúc, trải nghiệm tính năng và để lại phản hồi (feedback). Bạn có thể chụp ảnh màn hình các lỗi trên UAT, gửi lại cho AI kèm theo ngữ cảnh để nó tự động sửa chữa trước khi chốt phiên bản cuối cùng."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/uat-production-1.webp",
+        "src": "/cam-nang/thuat-ngu/uat-production-1-v2.webp",
         "alt": "Hình minh họa vui nhộn so sánh sự hỗn loạn của môi trường UAT và sự chỉn chu của môi trường Production",
         "caption": "Môi trường UAT là nơi bạn thoải mái phá vỡ mọi thứ, còn Production đòi hỏi sự hoàn hảo tuyệt đối.",
         "width": 1376,
@@ -101,7 +101,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/uat-production-cover.webp",
+    "src": "/cam-nang/thuat-ngu/uat-production-cover-v2.webp",
     "alt": "Ảnh minh hoạ: UAT và Production khác nhau thế nào trong quy trình làm app?",
     "caption": "Diễn tập kỹ lưỡng ở hậu trường trước khi chính thức lên sóng",
     "width": 1376,

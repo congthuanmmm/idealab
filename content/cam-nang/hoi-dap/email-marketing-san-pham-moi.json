@@ -13,7 +13,7 @@
         "Nhóm thứ ba là những khách hàng từng trả tiền nhưng đã ngừng sử dụng. Đây vẫn là tệp khách hàng tốt, chỉ cần gửi email cập nhật tính năng mới để kéo họ quay lại. Cuối cùng là những người dùng miễn phí nhưng có tương tác thật, ví dụ như tạo trên 100 yêu cầu hoặc hoạt động liên tục hơn hai tuần. Mỗi nhóm này sẽ nhận một luồng email riêng biệt để tối đa hóa hiệu quả tiếp cận."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/email-marketing-san-pham-moi-1.webp",
+        "src": "/cam-nang/hoi-dap/email-marketing-san-pham-moi-1-v2.webp",
         "alt": "Minh họa robot phân loại thư điện tử vào các hộp khác nhau",
         "caption": "Phân loại tệp khách hàng trong CRM là bước đầu tiên để cá nhân hóa kịch bản email.",
         "width": 1376,

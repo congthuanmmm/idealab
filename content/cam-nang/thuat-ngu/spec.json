@@ -21,7 +21,7 @@
         "Thành phần thứ tư là ranh giới tính năng (những điều không làm). Việc vạch ra giới hạn giúp dự án không bị phình to mất kiểm soát. Cuối cùng, thành phần thứ năm là định nghĩa hoàn thành (Definition of Done). Đây là bộ tiêu chuẩn rõ ràng để bạn và AI biết được khi nào thì phiên bản này được coi là hoàn tất và sẵn sàng đưa vào sử dụng thực tế."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/spec-1.webp",
+        "src": "/cam-nang/thuat-ngu/spec-1-v2.webp",
         "alt": "Minh họa tập trung vào vấn đề cốt lõi trong spec",
         "caption": "Tập trung giải quyết đúng một vấn đề lõi thay vì ôm đồm.",
         "width": 1376,

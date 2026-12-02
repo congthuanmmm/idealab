@@ -21,7 +21,7 @@
         "Điều này giống như việc bạn có thể bán lẻ một đơn vị dữ liệu cực nhỏ thay vì bắt khách hàng mua cả gói lớn. Nếu AI Agent chỉ cần trích xuất một dòng dữ liệu hoặc gọi một API duy nhất, hệ thống vẫn có thể trừ tiền chính xác cho lượng tài nguyên đó mà không lo ngại về chi phí xử lý giao dịch."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/x402-1.webp",
+        "src": "/cam-nang/thuat-ngu/x402-1-v2.webp",
         "alt": "Robot AI đưa đồng xu kỹ thuật số vào máy chủ API tự động",
         "caption": "AI Agent tự động thanh toán các khoản phí siêu nhỏ qua API.",
         "width": 1376,
@@ -101,7 +101,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/x402-cover.webp",
+    "src": "/cam-nang/thuat-ngu/x402-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Giao thức x402: Thanh toán tự động cho AI Agent",
     "caption": "Giao thức thanh toán vi mô dành riêng cho các giao dịch máy móc",
     "width": 1376,

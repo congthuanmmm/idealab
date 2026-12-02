@@ -47,7 +47,7 @@
         "Trong trường hợp này, thay vì bắt AI làm lại từ đầu, hãy xác nhận phần đúng và chỉ ra phần sai. Bạn có thể nói: \"Chức năng xóa đã hoạt động tốt. Tuy nhiên, tôi muốn di chuyển nút xóa này sang cạnh tiêu đề bài viết và đổi thành màu đỏ\". Việc truy xuất ngược để tìm đúng điểm sai giúp AI sửa lỗi nhanh chóng mà không làm hỏng những phần đã hoạt động tốt."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/kiem-tra-ket-qua-ai-2.webp",
+        "src": "/cam-nang/hoi-dap/kiem-tra-ket-qua-ai-2-v2.webp",
         "alt": "Hình minh họa người dùng đang cầm kính lúp kiểm tra bản vẽ trong khi robot đang xây tường",
         "caption": "Bạn cần bóc tách rõ ràng giữa việc AI làm sai chức năng hay chỉ hiển thị sai thiết kế.",
         "width": 1376,

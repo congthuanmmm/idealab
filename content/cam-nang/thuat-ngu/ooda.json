@@ -21,7 +21,7 @@
         "Để quá trình định nghĩa vấn đề hiệu quả, bạn cần trả lời rõ ba câu hỏi: Sản phẩm này giải quyết nỗi đau gì? Đối tượng sử dụng cuối cùng là ai? Luồng người dùng (user flow) sẽ đi qua những bước nào? Hãy dùng AI để lên kế hoạch trước, yêu cầu AI viết tài liệu đặc tả (spec) dựa trên bối cảnh bạn cung cấp trước khi bắt tay vào triển khai."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/ooda-1.webp",
+        "src": "/cam-nang/thuat-ngu/ooda-1-v2.webp",
         "alt": "Minh hoạ người cầm vô lăng điều khiển hướng đi trong khi robot ngồi ghế phụ",
         "caption": "Người dùng phải nắm quyền điều khiển hướng đi, AI chỉ đóng vai trò hỗ trợ triển khai.",
         "width": 1376,
@@ -88,7 +88,7 @@
     "cong-cu-tang-truong-mang-xa-hoi"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/ooda-cover.webp",
+    "src": "/cam-nang/thuat-ngu/ooda-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Vòng lặp OODA cho người làm sản phẩm",
     "caption": "Liên tục quan sát và định hướng lại để đưa ra quyết định chuẩn xác",
     "width": 1376,

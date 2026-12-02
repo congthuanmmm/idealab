@@ -19,7 +19,7 @@
         "Sau khi có quy mô, bước tiếp theo là vẽ Ma trận định vị (Positioning Matrix). Hãy yêu cầu AI lập một ma trận 4 góc phần tư dựa trên các trục giá trị mà khách hàng quan tâm nhất (ví dụ: giá cả, tính năng đặc thù, phân khúc phục vụ). Đưa toàn bộ đối thủ lên ma trận này. Khoảng trống xuất hiện trên biểu đồ chính là nơi bạn có thể định vị sản phẩm của mình, tạo ra sự khác biệt (Unique Selling Point) thay vì đi sao chép những người đi trước."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/nghien-cuu-thi-truong-voi-ai-1.webp",
+        "src": "/cam-nang/huong-dan/nghien-cuu-thi-truong-voi-ai-1-v2.webp",
         "alt": "Minh hoạ mô hình đo lường quy mô thị trường TAM SAM SOM",
         "caption": "Mô hình TAM, SAM, SOM giúp đo lường dung lượng thị trường.",
         "width": 1376,
@@ -33,7 +33,7 @@
         "Để đảm bảo tính hợp pháp và không vi phạm bản quyền, giới công nghệ áp dụng mô hình Clean Room Reverse Engineering. Quy trình này chia làm hai luồng độc lập: một luồng dùng AI phân rã sản phẩm đối thủ để viết ra tài liệu đặc tả (spec), luồng thứ hai sẽ dựa hoàn toàn vào bản spec đó để code ra sản phẩm mới mà không hề nhìn thấy sản phẩm gốc. Cách làm này giúp bạn tạo ra giải pháp tương đương, tối ưu chi phí R&D mà vẫn tuân thủ luật sở hữu trí tuệ."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/nghien-cuu-thi-truong-voi-ai-2.webp",
+        "src": "/cam-nang/huong-dan/nghien-cuu-thi-truong-voi-ai-2-v2.webp",
         "alt": "Robot AI đang phân rã sản phẩm phần mềm để nghiên cứu",
         "caption": "Kỹ thuật Teardown giúp phân rã và hiểu rõ cấu trúc sản phẩm đối thủ.",
         "width": 1376,
