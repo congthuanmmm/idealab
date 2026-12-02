@@ -1,8 +1,11 @@
 import { HomeExplorer } from "@/components/HomeExplorer";
+import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { ideaStats, listIdeas, listProducts } from "@/lib/content";
 import { usd } from "@/lib/format";
 import { SITE_URL } from "@/lib/site";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   const ideas = listIdeas();

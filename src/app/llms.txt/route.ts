@@ -11,10 +11,23 @@ export function GET() {
     "",
     "> Kho ý tưởng app và SaaS miễn phí bằng tiếng Việt. Mỗi ngách gồm 6 sản phẩm thật kèm traffic hằng tháng và doanh thu đã công bố có nguồn.",
     "",
+    `- [Trang chủ](${SITE_URL}): tìm ý tưởng và so sánh sản phẩm theo traffic hoặc doanh thu.`,
+    ...(GROUP_KEYS.some((group) => entries(group).length) ? [`- [Cẩm nang Vibe Code](${SITE_URL}/cam-nang): tài liệu tiếng Việt về cách làm app và SaaS.`] : []),
+    "",
     "## Ý tưởng",
     ...listIdeas().map((i) => `- [${i.title}](${SITE_URL}/y-tuong/${i.slug}): ${i.tagline} Top 1: ${usd(ideaStats(i).topRevenue)}/tháng. Sản phẩm: ${i.products.map((p) => p.name).join(", ")}.`),
     "",
-    ...GROUP_KEYS.flatMap((g) => (entries(g).length ? ["", `## Cẩm nang Vibe Code: ${GROUPS[g].label}`, ...entries(g).map((e) => `- [${e.title}](${SITE_URL}${entryHref(e)}): ${e.description}`)] : [])),
+    ...GROUP_KEYS.flatMap((group) => {
+      const articles = entries(group);
+      if (articles.length === 0) return [];
+      const { label, intro } = GROUPS[group];
+      return [
+        "",
+        `## Cẩm nang Vibe Code: ${label}`,
+        `- [${label}](${SITE_URL}/cam-nang/${group}): ${intro}`,
+        ...articles.map((article) => `- [${article.title}](${SITE_URL}${entryHref(article)}): ${article.description}`),
+      ];
+    }),
     "",
     "## Khác",
     `- [Phương pháp](${SITE_URL}/phuong-phap): nguồn số liệu traffic và revenue.`,
