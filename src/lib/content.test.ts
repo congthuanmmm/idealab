@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { getProduct, ideaStats, listIdeas, listProducts, parseIdeas, visitRel } from "./content";
 import { recordClick, resolveVisit } from "./redirect";
+import { getProductBrief } from "./product-briefs";
 
 describe("content", () => {
   it("has 8 published ideas with 6 products each", () => {
@@ -9,6 +10,16 @@ describe("content", () => {
   });
   it("every revenue has a source and date", () => {
     for (const p of listProducts()) if (p.revenue) expect(p.revenue.sourceUrl && p.revenue.publishedAt).toBeTruthy();
+  });
+  it("provides sourced feature descriptions without replacement characters for every product", () => {
+    for (const { slug } of listProducts()) {
+      const features = getProductBrief(slug)?.features ?? [];
+      expect(features.length, slug).toBeGreaterThanOrEqual(2);
+      for (const { text, sourceUrl } of features) {
+        expect(text, slug).not.toMatch(/[?\uFFFD]/u);
+        expect(sourceUrl, slug).toMatch(/^https:\/\//);
+      }
+    }
   });
   it("rejects duplicate product slugs", () => {
     const idea = listIdeas()[0];

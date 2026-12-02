@@ -59,7 +59,7 @@ function BriefContent({ slug, returnTo }: { slug: string; returnTo: string }) {
     <div className="space-y-3 text-sm">
       <ul className="space-y-2.5">
         {state.brief.features.map(({ text, sourceUrl }) => {
-          const separator = text.indexOf(" ? ");
+          const separator = text.indexOf(" — ");
           return (
             <li key={text} className="rounded-xl border border-border bg-slate-50 p-3.5 dark:bg-slate-800">
               <p className="leading-relaxed">
@@ -71,13 +71,13 @@ function BriefContent({ slug, returnTo }: { slug: string; returnTo: string }) {
                 )}
               </p>
               <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-1.5 inline-block text-xs font-semibold text-blue-700 underline underline-offset-2 dark:text-blue-300">
-                Ngu?n ch?nh th?c ?
+                Nguồn chính thức ↗
               </a>
             </li>
           );
         })}
       </ul>
-      <p className="text-xs text-muted">Ki?m tra ng?y {viDate(state.brief.checkedAt)}</p>
+      <p className="text-xs text-muted">Kiểm tra ngày {viDate(state.brief.checkedAt)}</p>
     </div>
   );
 }

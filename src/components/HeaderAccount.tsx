@@ -14,7 +14,7 @@ export function LoginLink() {
       prefetch={false}
       className="inline-flex min-h-9 items-center rounded-lg bg-blue-700 px-3 font-bold text-white hover:bg-blue-800 dark:bg-blue-300 dark:text-slate-950 dark:hover:bg-blue-200"
     >
-      ??ng nh?p
+      Đăng nhập
     </Link>
   );
 }
