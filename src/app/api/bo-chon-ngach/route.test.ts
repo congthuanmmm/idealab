@@ -1,9 +1,9 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { getVerifiedUser } from "@/lib/supabase/auth";
+import { getVerifiedUser } from "@/lib/clerk-auth";
 import { listIdeas } from "@/lib/content";
 import { POST } from "./route";
 
-vi.mock("@/lib/supabase/auth", () => ({ getVerifiedUser: vi.fn() }));
+vi.mock("@/lib/clerk-auth", () => ({ getVerifiedUser: vi.fn() }));
 vi.mock("@/lib/supabase/server", () => ({ adminClient: () => null }));
 
 function request(body: object, contentType = "application/json") {

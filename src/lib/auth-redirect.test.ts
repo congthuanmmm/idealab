@@ -1,6 +1,4 @@
-import { NextRequest } from "next/server";
 import { describe, expect, it } from "vitest";
-import { POST as logout } from "@/app/auth/logout/route";
 import { loginHref } from "@/lib/auth-links";
 import { safeReturnPath } from "@/lib/auth-redirect";
 
@@ -17,13 +15,4 @@ describe("authentication redirects", () => {
     "rejects an external return path %s",
     (path) => expect(safeReturnPath(path, origin)).toBe("/"),
   );
-
-  it("rejects cross-origin sign-out requests", async () => {
-    const request = new NextRequest(`${origin}/auth/logout`, {
-      method: "POST",
-      headers: { Origin: "https://elsewhere.test" },
-    });
-    const response = await logout(request);
-    expect(response.status).toBe(403);
-  });
 });

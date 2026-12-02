@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { getIdea, listIdeas } from "@/lib/content";
-import { getVerifiedUser } from "@/lib/supabase/auth";
+import { getVerifiedUser } from "@/lib/clerk-auth";
 import { adminClient } from "@/lib/supabase/server";
 
 const inputSchema = z.discriminatedUnion("action", [

@@ -1,8 +1,6 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { SITE_URL } from "@/lib/site";
 
-export const AUTH_RETURN_COOKIE = "idealab-auth-return";
-
 export function authOrigin(request: NextRequest) {
   return process.env.VERCEL_ENV === "production"
     ? new URL(SITE_URL).origin

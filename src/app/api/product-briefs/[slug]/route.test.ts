@@ -1,8 +1,8 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { getVerifiedUser } from "@/lib/supabase/auth";
+import { getVerifiedUser } from "@/lib/clerk-auth";
 import { GET } from "./route";
 
-vi.mock("@/lib/supabase/auth", () => ({ getVerifiedUser: vi.fn() }));
+vi.mock("@/lib/clerk-auth", () => ({ getVerifiedUser: vi.fn() }));
 
 const verifiedUser = vi.mocked(getVerifiedUser);
 const request = new Request("http://localhost/api/product-briefs/trackai");

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { ClerkSignOutButton } from "@/components/ClerkSignOutButton";
 import { loginHref } from "@/lib/auth-links";
 import type { ProductBrief } from "@/lib/product-briefs";
 import { viDate } from "@/lib/format";
@@ -68,10 +69,7 @@ function BriefContent({ slug, returnTo }: { slug: string; returnTo: string }) {
         ))}
       </ul>
       <p className="text-xs text-muted">Kiểm tra ngày {viDate(state.brief.checkedAt)}</p>
-      <form action="/auth/logout" method="post">
-        <input name="next" type="hidden" value={returnTo.split("#")[0]} />
-        <button className="text-xs text-muted underline">Đăng xuất</button>
-      </form>
+      <ClerkSignOutButton redirectUrl={returnTo.split("#")[0]} />
     </div>
   );
 }

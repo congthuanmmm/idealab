@@ -1,6 +1,14 @@
-import { NextResponse, type NextRequest } from "next/server";
+import { NextResponse, type NextFetchEvent, type NextRequest } from "next/server";
+import { clerkMiddleware } from "@clerk/nextjs/server";
 
-export function middleware(req: NextRequest) {
+const handleClerk = clerkMiddleware();
+
+export function middleware(req: NextRequest, event: NextFetchEvent) {
+  if (req.nextUrl.pathname !== "/admin" && !req.nextUrl.pathname.startsWith("/admin/")) {
+    return process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY && process.env.CLERK_SECRET_KEY
+      ? handleClerk(req, event)
+      : NextResponse.next();
+  }
   const user = process.env.ADMIN_USER || "admin";
   const pass = process.env.ADMIN_PASSWORD;
   const header = req.headers.get("authorization") || "";
@@ -12,4 +20,6 @@ export function middleware(req: NextRequest) {
   return new NextResponse("Cần đăng nhập", { status: 401, headers: { "WWW-Authenticate": 'Basic realm="IdeaLab admin"' } });
 }
 
-export const config = { matcher: ["/admin/:path*"] };
+export const config = {
+  matcher: ["/admin/:path*", "/auth/login", "/api/bo-chon-ngach", "/api/product-briefs/:path*"],
+};

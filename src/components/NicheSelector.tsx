@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { ClerkSignOutButton } from "@/components/ClerkSignOutButton";
 import { loginHref } from "@/lib/auth-links";
 import { MONETIZATION_VI, PLATFORM_VI } from "@/lib/format";
 import type { Idea } from "@/lib/schema";
@@ -100,10 +101,7 @@ export function NicheSelector({ articlePath, intro }: { articlePath: string; int
         )}
       </div>
       {results && (
-        <form action="/auth/logout" method="post" className="mt-4">
-          <input name="next" type="hidden" value={`${articlePath}#${sectionId}`} />
-          <button className="text-sm text-muted underline">Đăng xuất</button>
-        </form>
+        <ClerkSignOutButton redirectUrl={`${articlePath}#${sectionId}`} />
       )}
     </section>
   );

@@ -1,6 +1,6 @@
 import { getProduct } from "@/lib/content";
 import { getProductBrief } from "@/lib/product-briefs";
-import { getVerifiedUser } from "@/lib/supabase/auth";
+import { getVerifiedUser } from "@/lib/clerk-auth";
 
 export const dynamic = "force-dynamic";
 
