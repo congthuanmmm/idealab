@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { HeaderAccount, LoginLink } from "./HeaderAccount";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
@@ -15,6 +16,7 @@ export function Header() {
         <Link href="/cam-nang" className="text-muted hover:text-foreground">Cẩm nang Vibe Code</Link>
         <Link href="/phuong-phap" className="text-muted hover:text-foreground">Phương pháp</Link>
         <ThemeToggle />
+        {process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ? <HeaderAccount /> : <LoginLink />}
       </nav>
     </header>
   );

@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { ClerkSignOutButton } from "@/components/ClerkSignOutButton";
 import { loginHref } from "@/lib/auth-links";
 import type { ProductBrief } from "@/lib/product-briefs";
 import { viDate } from "@/lib/format";
@@ -58,18 +57,27 @@ function BriefContent({ slug, returnTo }: { slug: string; returnTo: string }) {
 
   return (
     <div className="space-y-3 text-sm">
-      <ul className="list-disc space-y-2 pl-5">
-        {state.brief.features.map(({ text, sourceUrl }) => (
-          <li key={text}>
-            {text}{" "}
-            <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="text-muted underline underline-offset-2">
-              Nguồn chính thức
-            </a>
-          </li>
-        ))}
+      <ul className="space-y-2.5">
+        {state.brief.features.map(({ text, sourceUrl }) => {
+          const separator = text.indexOf(" ? ");
+          return (
+            <li key={text} className="rounded-xl border border-border bg-slate-50 p-3.5 dark:bg-slate-800">
+              <p className="leading-relaxed">
+                {separator < 0 ? text : (
+                  <>
+                    <strong className="block">{text.slice(0, separator)}</strong>
+                    {text.slice(separator + 3)}
+                  </>
+                )}
+              </p>
+              <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-1.5 inline-block text-xs font-semibold text-blue-700 underline underline-offset-2 dark:text-blue-300">
+                Ngu?n ch?nh th?c ?
+              </a>
+            </li>
+          );
+        })}
       </ul>
-      <p className="text-xs text-muted">Kiểm tra ngày {viDate(state.brief.checkedAt)}</p>
-      <ClerkSignOutButton redirectUrl={returnTo.split("#")[0]} />
+      <p className="text-xs text-muted">Ki?m tra ng?y {viDate(state.brief.checkedAt)}</p>
     </div>
   );
 }
@@ -103,7 +111,7 @@ export function ProductFeaturesButton({ slug, name, from, placement = "table" }:
         type="button"
         aria-haspopup="dialog"
         aria-label={`Tính năng của ${name}`}
-        className="rounded-md border border-border px-2.5 py-1.5 text-xs font-medium hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2"
+        className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-blue-700 bg-blue-700 px-3 text-xs font-bold text-white hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 dark:border-blue-300 dark:bg-blue-300 dark:text-slate-950 dark:hover:bg-blue-200"
         onClick={() => {
           dialog.current?.showModal();
           setOpen(true);
@@ -118,7 +126,7 @@ export function ProductFeaturesButton({ slug, name, from, placement = "table" }:
           setOpen(false);
           trigger.current?.focus();
         }}
-        className="fixed inset-0 m-auto max-h-[80dvh] w-[calc(100%_-_2rem)] max-w-lg overflow-y-auto rounded-2xl border border-border bg-card p-5 text-left text-foreground shadow-xl backdrop:bg-black/60"
+        className="fixed inset-0 m-auto max-h-[80dvh] w-[calc(100%_-_2rem)] max-w-xl overflow-y-auto rounded-2xl border border-slate-300 bg-white p-5 text-left text-slate-900 shadow-2xl backdrop:bg-black/75 dark:border-slate-600 dark:bg-slate-950 dark:text-slate-100"
       >
         <div className="mb-4 flex items-start justify-between gap-3">
           <h3 id={`${id}-title`} className="font-bold">Tính năng của {name}</h3>
