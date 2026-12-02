@@ -1,0 +1,75 @@
+name: Refresh IdeaLab metrics
+
+on:
+  schedule:
+    # Monday 09:00 Asia/Ho_Chi_Minh (UTC+7)
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Summarize proposed updates without opening a PR"
+        type: boolean
+        default: true
+
+concurrency:
+  group: idealab-weekly-metrics
+
+jobs:
+  refresh:
+    if: ${{ vars.IDEA_METRICS_FEED_URL != '' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Refresh and summarize
+        env:
+          IDEA_METRICS_FEED_URL: ${{ vars.IDEA_METRICS_FEED_URL }}
+          IDEA_METRICS_FEED_TOKEN: ${{ secrets.IDEA_METRICS_FEED_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          report="$RUNNER_TEMP/idea-metrics.md"
+          if [ "$DRY_RUN" = "true" ]; then
+            node scripts/refresh-idea-metrics.mjs --dry-run --report "$report"
+          else
+            node scripts/refresh-idea-metrics.mjs --report "$report"
+          fi
+          cat "$report" >> "$GITHUB_STEP_SUMMARY"
+      - name: Validate changed data
+        id: validate
+        run: |
+          if git diff --quiet -- content/ideas; then
+            exit 0
+          fi
+          npm test
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Open or update the data PR
+        if: steps.validate.outputs.changed == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.repository.default_branch }}
+        run: |
+          branch=automation/weekly-idea-metrics
+          report="$RUNNER_TEMP/idea-metrics.md"
+          remote_sha="$(git ls-remote --heads origin "refs/heads/$branch" | cut -f1)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- content/ideas
+          git commit -m 'Refresh weekly IdeaLab metrics'
+          git push --force-with-lease="refs/heads/$branch:$remote_sha" origin "HEAD:refs/heads/$branch"
+          printf '\n- [ ] Đã kiểm nguồn và chênh lệch trước khi xuất bản.\n' >> "$report"
+          pr="$(gh pr list --head "$branch" --base "$BASE" --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --body-file "$report"
+          else
+            gh pr create --base "$BASE" --head "$branch" --title 'Cập nhật dữ liệu IdeaLab hằng tuần' --body-file "$report"
+          fi
