@@ -21,8 +21,8 @@ export default async function OG({ params }: { params: Promise<{ slug: string }>
           <div style={{ fontSize: 64, fontWeight: 700 }}>{idea?.title}</div>
         </div>
         <div style={{ display: "flex", gap: 48, fontSize: 32 }}>
-          <div>6 sản phẩm thật</div>
-          <div>{`Top 1: ${usd(s?.topRevenue)}/tháng`}</div>
+          <div>{idea?.products.length} sản phẩm thật</div>
+          {s?.topRevenue ? <div>{`Top 1: ${usd(s.topRevenue)}/tháng`}</div> : null}
         </div>
       </div>
     ),

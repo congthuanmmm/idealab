@@ -1,0 +1,154 @@
+{
+  "status": "published",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 6
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "high",
+  "updatedAt": "2026-12-03",
+  "slug": "ai-tao-video-ngan",
+  "title": "AI tạo video ngắn",
+  "tagline": "Từ video tham chiếu, kịch bản hoặc ảnh sản phẩm đến clip ngắn cho mạng xã hội.",
+  "emoji": "🎬",
+  "color": "purple",
+  "sections": {
+    "idea": "Chọn một luồng để thử nghiệm, chẳng hạn rút hook từ link tham chiếu hoặc tạo video review ngắn từ ảnh sản phẩm.",
+    "audience": "Creator, đội marketing và người bán hàng cần thử nhiều biến thể nội dung.",
+    "retention": "Người dùng quay lại để tạo nội dung cho chiến dịch mới và thử các cách mở đầu khác nhau."
+  },
+  "keywords": {
+    "store": [
+      "AI video maker"
+    ],
+    "google": [
+      "AI UGC video",
+      "product video generator",
+      "AI short video"
+    ]
+  },
+  "products": [
+    {
+      "slug": "poppy-ai",
+      "name": "Poppy AI",
+      "tagline": "Phân tích nội dung tham chiếu và viết kịch bản trên bảng trực quan",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://getpoppy.ai/",
+      "traffic": {
+        "value": 204020,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/getpoppy-ai",
+        "fetchedAt": "2026-12-03"
+      },
+      "research": {
+        "launch": "2024",
+        "launchUrl": "https://www.starterstory.com/stories/poppyai-write-emails-that-sell",
+        "programUrl": "https://getpoppy.ai/affiliates",
+        "mvp": "Cho Viral Owl, bắt đầu từ ba link video người dùng đưa, rút ra cách mở đầu và tạo năm kịch bản mới."
+      }
+    },
+    {
+      "slug": "arcads",
+      "name": "Arcads",
+      "tagline": "Tạo video quảng cáo UGC bằng avatar AI",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://arcads.ai/",
+      "traffic": {
+        "value": 728600,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/arcads.ai/overview/",
+        "fetchedAt": "2026-12-03"
+      },
+      "research": {
+        "launch": "2024",
+        "launchUrl": "https://www.arcads.ai/blog/arcads-raises-16m-seed",
+        "programUrl": "https://www.arcads.ai/affiliate",
+        "mvp": "Dùng một mẫu UGC và vài avatar để xuất ba biến thể mở đầu. Đo chi phí mỗi lần render trước khi định giá."
+      }
+    },
+    {
+      "slug": "topview",
+      "name": "Topview",
+      "tagline": "Biến ảnh hoặc link sản phẩm thành video quảng cáo",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://topview.ai/",
+      "traffic": {
+        "value": 2460000,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/topview.ai/overview/",
+        "fetchedAt": "2026-12-03"
+      },
+      "research": {
+        "launch": "7/2024",
+        "launchUrl": "https://www.producthunt.com/products/topview-ai/awards",
+        "programUrl": "https://www.topview.ai/affiliate-program",
+        "mvp": "Nhập ảnh hoặc link sản phẩm để xuất clip review 15 giây qua API video."
+      }
+    },
+    {
+      "slug": "joggai",
+      "name": "JoggAI",
+      "tagline": "Tạo video giới thiệu sản phẩm với avatar đọc lời thoại",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://jogg.ai/",
+      "traffic": {
+        "value": 206550,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/jogg.ai/overview/",
+        "fetchedAt": "2026-12-03"
+      },
+      "research": {
+        "launch": "10/2024",
+        "launchUrl": "https://www.producthunt.com/products/jogg-ai/awards",
+        "programUrl": "https://www.jogg.ai/affiliate-program/",
+        "mvp": "Nhập ảnh sản phẩm và lời thoại, dùng avatar có sẵn, chèn phụ đề rồi xuất video dọc 9:16."
+      }
+    },
+    {
+      "slug": "crayo",
+      "name": "Crayo",
+      "tagline": "Tạo video ngắn có giọng đọc và phụ đề từ kịch bản",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://crayo.ai/",
+      "traffic": {
+        "value": 335030,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/crayo.ai/overview/",
+        "fetchedAt": "2026-12-03"
+      },
+      "research": {
+        "launch": "2024",
+        "launchUrl": "https://daniel-bitton.com/",
+        "programUrl": "https://affiliates.crayo.ai/",
+        "mvp": "Tạo giọng đọc, phụ đề và video ngắn theo một mẫu. Ưu tiên chất lượng giọng và phụ đề tiếng Việt."
+      }
+    }
+  ]
+}

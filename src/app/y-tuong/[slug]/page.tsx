@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const idea = getIdea((await params).slug);
   if (!idea) return {};
   const { topRevenue } = ideaStats(idea);
-  const title = `${idea.title}: 6 sản phẩm, top 1 ${usd(topRevenue)}/tháng`;
+  const title = `${idea.title}: ${idea.products.length} sản phẩm${topRevenue ? `, top 1 ${usd(topRevenue)}/tháng` : ""}`;
   return {
     title,
     description: idea.tagline,
@@ -35,6 +35,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
   if (!idea) notFound();
   const stats = ideaStats(idea);
   const products = [...idea.products].sort((a, b) => monthlyRevenue(b) - monthlyRevenue(a));
+  const researchedProducts = products.filter((product) => product.research);
   const { visitCoverage } = stats;
   const from = `/y-tuong/${idea.slug}`;
   const jsonLd = {
@@ -77,7 +78,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
         </div>
 
         <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4">
-          <StatCard label="Doanh thu cao nhất" value={`${usd(stats.topRevenue)}/tháng`} hint={stats.top?.name} />
+          <StatCard label="Doanh thu cao nhất" value={stats.topRevenue ? `${usd(stats.topRevenue)}/tháng` : "Chưa công bố"} hint={stats.topRevenue ? stats.top?.name : undefined} />
           <StatCard label="Tổng lượt truy cập/tháng" value={visitCoverage ? compact(stats.totalTraffic) : "Chưa có"} hint={`${visitCoverage}/${products.length} sản phẩm có số liệu truy cập`} />
           <StatCard label="Thời gian làm MVP" value={`${idea.devTimeWeeks.min}-${idea.devTimeWeeks.max} tuần`} hint="1 dev indie" />
           <StatCard label="Cạnh tranh" value={COMPETITION_VI[idea.competition]} hint={`Thị trường: ${idea.markets.join(", ")}`} />
@@ -87,9 +88,34 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           <h2 className="text-lg font-bold">Tổng quan: {products.length} sản phẩm trong ngách</h2>
           <div className="mt-4"><ProductTable products={products} from={from} /></div>
           <p className="mt-2 text-xs text-muted">
-            Revenue là doanh thu 30 ngày đã xác minh và công bố công khai, bấm vào nguồn để kiểm tra. Cập nhật {viDate(idea.updatedAt)}.
+            Số liệu doanh thu và lượt truy cập có nguồn riêng. Cập nhật {viDate(idea.updatedAt)}.
           </p>
         </section>
+
+        {researchedProducts.length > 0 && (
+          <section className="mt-12">
+            <h2 className="text-lg font-bold">MVP tham khảo</h2>
+            <div className="mt-4 grid gap-4 md:grid-cols-2">
+              {researchedProducts.map(({ slug, name, research, revenueAllTime }) => research && (
+                <article key={slug} className="rounded-xl border border-border bg-card p-5">
+                  <h3 className="font-bold">{name}</h3>
+                  <p className="mt-2 text-sm">{research.mvp}</p>
+                  {revenueAllTime && (
+                    <p className="mt-2 text-sm">
+                      Doanh thu lũy kế {usd(revenueAllTime.amountUsd)} ·{" "}
+                      <a className="underline" href={revenueAllTime.sourceUrl}>{revenueAllTime.sourceLabel}</a>
+                      {" · "}{viDate(revenueAllTime.publishedAt)}
+                    </p>
+                  )}
+                  <div className="mt-3 flex flex-wrap gap-3 text-xs text-muted">
+                    <a className="underline" href={research.launchUrl}>Ra mắt {research.launch}</a>
+                    <a className="underline" href={research.programUrl}>Chương trình hoa hồng</a>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
 
         {entriesForIdea(idea.slug).length ? (
           <section className="mt-12">

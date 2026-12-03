@@ -78,11 +78,17 @@
         "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
       },
       "revenueAllTime": {
-        "amountUsd": 2203905.0,
+        "amountUsd": 2264191,
         "period": "total",
-        "publishedAt": "2026-11-30",
+        "publishedAt": "2026-12-03",
         "sourceUrl": "https://trustmrr.com/startup/postiz",
-        "sourceLabel": "TrustMRR"
+        "sourceLabel": "TrustMRR (xác minh qua Stripe)"
+      },
+      "research": {
+        "launch": "2024",
+        "launchUrl": "https://postiz.com/news",
+        "programUrl": "https://partners.dub.co/postiz",
+        "mvp": "Soạn, lên lịch và đăng bài lên một mạng xã hội. Ưu tiên quyền đăng bài qua API và xử lý lỗi đăng."
       }
     },
     {
@@ -261,5 +267,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-03"
 }

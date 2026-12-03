@@ -5,9 +5,10 @@ import { getProductBrief } from "./product-briefs";
 import { monthlyRevenue, monthlyVisits } from "./format";
 
 describe("content", () => {
-  it("has 9 published ideas with 6 products each", () => {
-    expect(listIdeas()).toHaveLength(9);
-    expect(listProducts()).toHaveLength(54);
+  it("includes the new products and a single existing Postiz entry", () => {
+    for (const slug of ["postiz", "poppy-ai", "arcads", "topview", "joggai", "crayo", "mindtrip"]) {
+      expect(listProducts().filter((p) => p.slug === slug), slug).toHaveLength(1);
+    }
   });
   it("every revenue has a source and date", () => {
     for (const p of listProducts()) if (p.revenue) expect(p.revenue.sourceUrl && p.revenue.publishedAt).toBeTruthy();
@@ -27,9 +28,9 @@ describe("content", () => {
     const dup = { ...listIdeas()[1], products: listIdeas()[1].products.map((p, i) => (i === 0 ? idea.products[0] : p)) };
     expect(() => parseIdeas([idea, dup])).toThrow(/Duplicate product/);
   });
-  it("rejects published idea without 6 products", () => {
+  it("rejects published ideas without products", () => {
     const idea = listIdeas()[0];
-    expect(() => parseIdeas([{ ...idea, products: idea.products.slice(0, 5) }])).toThrow(/6 products/);
+    expect(() => parseIdeas([{ ...idea, products: [] }])).toThrow(/at least one product/);
   });
   it("computes top revenue", () => {
     const i = listIdeas()[0];

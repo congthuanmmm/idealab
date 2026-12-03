@@ -2,7 +2,7 @@
 
 IdeaLab: kho ý tưởng app/SaaS miễn phí, kèm traffic và revenue công bố.
 
-9 ngách × 6 sản phẩm thật. Số liệu traffic và doanh thu hiển thị kèm ngày và nguồn khi có dữ liệu. Nút **Xem trang** đi qua `/go/<slug>` để đếm click.
+Số liệu traffic và doanh thu hiển thị kèm ngày và nguồn khi có dữ liệu. Nút **Xem trang** đi qua `/go/<slug>` để đếm click.
 
 ## Chạy local
 
@@ -15,7 +15,7 @@ npm run build
 
 ## Nội dung
 
-Mỗi ngách là một file `content/ideas/<slug>.json`, được kiểm tra bằng Zod (`src/lib/schema.ts`) khi build. Ngách đã `published` phải có đúng 6 sản phẩm.
+Mỗi ngách là một file `content/ideas/<slug>.json`, được kiểm tra bằng Zod (`src/lib/schema.ts`) khi build. Ngách đã `published` phải có ít nhất một sản phẩm.
 
 Thêm link affiliate: điền `affiliateUrl` cho sản phẩm. Nút Visit Site sẽ tự chuyển sang link này và thêm `rel="sponsored"`.
 

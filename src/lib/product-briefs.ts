@@ -4,6 +4,36 @@ type Evidence = readonly [sourceUrl: string, ...features: SourcedFeature[]];
 // Mỗi dòng tóm tắt mô tả của nhà phát triển trên URL đi kèm.
 const checkedAt = "2026-12-02";
 const evidence: Readonly<Record<string, Evidence>> = {
+  "poppy-ai": [
+    "https://getpoppy.ai/",
+    "Gom video, tài liệu và ghi chú tham chiếu vào một bảng trực quan.",
+    "Dùng AI để viết nội dung và kịch bản dựa trên tài liệu trong bảng.",
+  ],
+  arcads: [
+    "https://www.arcads.ai/",
+    "Tạo quảng cáo theo phong cách UGC với diễn viên AI đọc kịch bản.",
+    "Tạo nhiều biến thể để thử các cách mở đầu và thông điệp quảng cáo.",
+  ],
+  topview: [
+    "https://www.topview.ai/",
+    "Tạo video quảng cáo từ ảnh hoặc link sản phẩm.",
+    "Dùng avatar AI để trình bày và giới thiệu sản phẩm.",
+  ],
+  joggai: [
+    "https://www.jogg.ai/",
+    "Tạo video từ link sản phẩm và tài nguyên hình ảnh.",
+    "Dùng avatar AI và giọng đọc để trình bày nội dung theo kịch bản.",
+  ],
+  crayo: [
+    "https://crayo.ai/",
+    "Tạo kịch bản và giọng đọc cho video ngắn.",
+    "Thêm phụ đề tự động và chọn video nền trước khi xuất.",
+  ],
+  mindtrip: [
+    "https://mindtrip.ai/press/ai-powered-trip-planner-mindtrip-officially-launches-2024-05-01",
+    "Gợi ý lịch trình và điểm đến theo sở thích của khách du lịch.",
+    "Hiển thị địa điểm trên bản đồ cùng thông tin để lên kế hoạch chuyến đi.",
+  ],
   trackai: [
     "https://trackai.app/",
     "Phân tích ảnh bữa ăn — Chụp món ăn để nhận diện thành phần và xem ước tính calo, đạm, chất béo và carb.",

@@ -9,13 +9,17 @@ export function GET() {
   const lines = [
     "# IdeaLab",
     "",
-    "> Kho ý tưởng app và SaaS miễn phí bằng tiếng Việt. Mỗi ngách gồm 6 sản phẩm thật kèm traffic hằng tháng và doanh thu đã công bố có nguồn.",
+    "> Kho ý tưởng app và SaaS miễn phí bằng tiếng Việt. Mỗi ngách có sản phẩm thật kèm nguồn traffic và doanh thu khi có dữ liệu.",
     "",
     `- [Trang chủ](${SITE_URL}): tìm ý tưởng và so sánh sản phẩm theo traffic hoặc doanh thu.`,
     ...(GROUP_KEYS.some((group) => entries(group).length) ? [`- [Cẩm nang Vibe Code](${SITE_URL}/cam-nang): tài liệu tiếng Việt về cách làm app và SaaS.`] : []),
     "",
     "## Ý tưởng",
-    ...listIdeas().map((i) => `- [${i.title}](${SITE_URL}/y-tuong/${i.slug}): ${i.tagline} Top 1: ${usd(ideaStats(i).topRevenue)}/tháng. Sản phẩm: ${i.products.map((p) => p.name).join(", ")}.`),
+    ...listIdeas().map((i) => {
+      const { topRevenue } = ideaStats(i);
+      const revenue = topRevenue ? ` Top 1: ${usd(topRevenue)}/tháng.` : "";
+      return `- [${i.title}](${SITE_URL}/y-tuong/${i.slug}): ${i.tagline}${revenue} Sản phẩm: ${i.products.map((p) => p.name).join(", ")}.`;
+    }),
     "",
     ...GROUP_KEYS.flatMap((group) => {
       const articles = entries(group);

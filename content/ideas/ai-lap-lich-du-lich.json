@@ -1,0 +1,61 @@
+{
+  "status": "published",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 6
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "high",
+  "updatedAt": "2026-12-03",
+  "slug": "ai-lap-lich-du-lich",
+  "title": "AI lập lịch du lịch",
+  "tagline": "Gợi ý lịch trình theo sở thích, kèm bản đồ và link đặt dịch vụ.",
+  "emoji": "🗺️",
+  "color": "green",
+  "sections": {
+    "idea": "Lập lịch đi hai ngày tại một địa phương, gom điểm dừng lên bản đồ và dẫn đến trang đặt dịch vụ.",
+    "audience": "Khách tự túc muốn sắp xếp điểm đến, giờ đi và thời gian di chuyển.",
+    "retention": "Người dùng quay lại để điều chỉnh lịch trong chuyến đi và chuẩn bị chuyến kế tiếp."
+  },
+  "keywords": {
+    "store": [
+      "trip planner"
+    ],
+    "google": [
+      "AI travel planner",
+      "lịch trình du lịch tự túc"
+    ]
+  },
+  "products": [
+    {
+      "slug": "mindtrip",
+      "name": "Mindtrip",
+      "tagline": "Lập lịch du lịch bằng AI theo sở thích và bản đồ",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://mindtrip.ai/",
+      "traffic": {
+        "value": 2160000,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/mindtrip.ai/overview/",
+        "fetchedAt": "2026-12-03"
+      },
+      "research": {
+        "launch": "5/2024",
+        "launchUrl": "https://mindtrip.ai/press/ai-powered-trip-planner-mindtrip-officially-launches-2024-05-01",
+        "programUrl": "https://resources.mindtrip.ai/creators/creator-academy/how-to-earn-commissions-on-mindtrip",
+        "mvp": "Lập lịch đi hai ngày tại một địa phương, kèm bản đồ và link đặt dịch vụ bên ngoài."
+      }
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 import { z } from "zod";
 
-export const PRODUCTS_PER_IDEA = 6;
 const webUrl = z.url({ protocol: /^https?$/ });
 
 const traffic = z.object({
   value: z.number().nonnegative(),
   unit: z.enum(["visits", "installs"]),
   period: z.string(),
+  measuredMonth: z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/).optional(),
   source: z.string(),
   sourceUrl: webUrl.optional(),
   fetchedAt: z.iso.date(),
@@ -37,6 +37,12 @@ export const productSchema = z.object({
   traffic: traffic.optional(),
   revenue: revenue.optional(),
   revenueAllTime: revenue.optional(),
+  research: z.object({
+    launch: z.string(),
+    launchUrl: webUrl,
+    programUrl: webUrl,
+    mvp: z.string(),
+  }).optional(),
 });
 
 export const ideaSchema = z.object({

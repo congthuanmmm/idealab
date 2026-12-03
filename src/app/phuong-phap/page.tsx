@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 };
 
 const ITEMS: [string, string][] = [
-  ["Chọn ngách và sản phẩm", "Mỗi ngách có đúng 6 sản phẩm thật đang hoạt động, chủ yếu chọn từ TrustMRR (nơi founder kết nối Stripe, RevenueCat... để xác minh doanh thu) và từ App Store / Google Play. Chúng tôi ưu tiên sản phẩm có doanh thu được xác minh, website còn hoạt động và đại diện cho nhiều cách làm khác nhau trong ngách."],
+  ["Chọn ngách và sản phẩm", "Mỗi ngách giới thiệu các sản phẩm thật đang hoạt động, chủ yếu chọn từ TrustMRR (nơi founder kết nối Stripe, RevenueCat... để xác minh doanh thu) và từ App Store / Google Play. Chúng tôi ưu tiên sản phẩm có doanh thu được xác minh, website còn hoạt động và đại diện cho nhiều cách làm khác nhau trong ngách."],
   ["Revenue công bố", "Cột revenue chỉ hiển thị doanh thu đã được công bố công khai, kèm ngày và đường dẫn nguồn để bạn tự kiểm tra. Hiện phần lớn là doanh thu 30 ngày gần nhất được TrustMRR xác minh trực tiếp từ cổng thanh toán. Không có nguồn thì ghi \"Chưa công bố\". IdeaLab không ước tính hay đoán doanh thu."],
   ["Traffic/tháng", "Traffic là số lượt truy cập website trong tháng gần nhất theo Similarweb. Nếu Similarweb không có dữ liệu, chúng tôi dùng số lượt truy cập 30 ngày mà founder kết nối Google Analytics trên TrustMRR. Sản phẩm chỉ có app mà chưa có số liệu sẽ ghi \"Chưa có\"."],
   ["Phần phân tích", "Các đoạn Ý tưởng, Ai dùng, Vì sao quay lại và từ khóa ASO/SEO được AI viết nháp từ mô tả công khai của sản phẩm, sau đó được biên tập lại. Đây là gợi ý để bạn nghiên cứu tiếp, không phải lời khuyên đầu tư."],

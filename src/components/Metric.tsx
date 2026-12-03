@@ -17,7 +17,8 @@ export function RevenueCell({ product }: { product: Product }) {
 export function TrafficCell({ product }: { product: Product }) {
   const t = product.traffic;
   if (!t) return <span className="text-muted">Chưa có</span>;
-  const source = `${t.source.split(" (")[0]} · ${viDate(t.fetchedAt)}`;
+  const month = t.measuredMonth?.split("-").reverse().join("/");
+  const source = `${t.source.split(" (")[0]} · ${month ? `Ước tính toàn cầu ${month}` : viDate(t.fetchedAt)}`;
   return (
     <span className="flex flex-col">
       <span className="font-bold">{compact(t.value)}{t.unit === "installs" ? " lượt cài" : " lượt"}{t.period === "month" ? "/tháng" : t.period === "year" ? "/năm" : ""}</span>

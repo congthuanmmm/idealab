@@ -68,7 +68,7 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
               <div className="mt-4 flex flex-wrap gap-2 text-xs">
                 <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">{PLATFORM_VI[i.platform]}</span>
                 <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">{i.count} sản phẩm</span>
-                <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">Top 1: {usd(i.topRevenue)}/tháng</span>
+                {i.topRevenue > 0 && <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">Top 1: {usd(i.topRevenue)}/tháng</span>}
               </div>
             </Link>
           ))}
