@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { MarketReportArticle } from "@/components/MarketReportArticle";
+import { stepAnchor } from "@/lib/bat-dau";
 import { getIdea } from "@/lib/content";
 import { getMarketReport } from "@/lib/market-reports";
 import { displayMarketScore, scoreOutOfTen } from "@/lib/market-score";
@@ -63,6 +64,11 @@ export default async function ReportPage({ params }: ReportPageProps) {
           ) : (
             <p className="rounded-xl border border-border bg-card p-5 text-muted">Ngách này chưa có báo cáo đã kiểm tra.</p>
           )}
+          <aside className="mt-10 rounded-xl border border-border bg-card p-5">
+            <p className="text-xs uppercase tracking-widest text-muted">Bước tiếp theo</p>
+            <p className="mt-1 font-bold">Chọn một sản phẩm trong ngách để học: họ làm gì, thu tiền thế nào, còn thiếu gì.</p>
+            <Link href={stepAnchor(3)} className="mt-2 inline-block text-sm font-semibold underline underline-offset-4 hover:text-muted">Xem hướng dẫn bước 3 →</Link>
+          </aside>
         </article>
       </main>
     </>

@@ -53,7 +53,10 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
       <section id="y-tuong" className="mt-14 scroll-mt-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-xl font-bold">Khám phá ngách</h2>
-          <Link href="/cam-nang/huong-dan/xac-thuc-y-tuong-7-ngay#bo-chon-ngach" className="inline-flex min-h-11 items-center text-sm font-semibold text-indigo-700 underline underline-offset-4 dark:text-indigo-200">Mở bộ chọn ngách</Link>
+          <div className="flex flex-wrap items-center gap-x-4">
+            <Link href="/bat-dau" className="inline-flex min-h-11 items-center text-sm font-semibold text-indigo-700 underline underline-offset-4 dark:text-indigo-200">Mới vào? Xem quy trình 5 bước</Link>
+            <Link href="/cam-nang/huong-dan/xac-thuc-y-tuong-7-ngay#bo-chon-ngach" className="inline-flex min-h-11 items-center text-sm font-semibold text-indigo-700 underline underline-offset-4 dark:text-indigo-200">Mở bộ chọn ngách</Link>
+          </div>
         </div>
         {shownIdeas.length ? (
           <ol id="danh-sach-ngach" className="mt-4 divide-y divide-border border-y border-border">

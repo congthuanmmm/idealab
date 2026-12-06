@@ -12,6 +12,7 @@ export function GET() {
     "> Kho ý tưởng app và SaaS miễn phí bằng tiếng Việt. Mỗi ngách có sản phẩm thật kèm nguồn traffic và doanh thu khi có dữ liệu.",
     "",
     `- [Trang chủ](${SITE_URL}): tìm ý tưởng và so sánh sản phẩm theo traffic hoặc doanh thu.`,
+    `- [Bắt đầu](${SITE_URL}/bat-dau): quy trình 5 bước từ chọn ngách đến build và ra mắt, kèm bài Cẩm nang nên đọc ở từng bước.`,
     ...(GROUP_KEYS.some((group) => entries(group).length) ? [`- [Cẩm nang Vibe Code](${SITE_URL}/cam-nang): tài liệu tiếng Việt về cách làm app và SaaS.`] : []),
     "",
     "## Ý tưởng",

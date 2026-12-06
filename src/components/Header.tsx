@@ -10,6 +10,7 @@ export function Header() {
         <Image src="/brand/ngach-app.png" width={217} height={73} loading="eager" alt="" className="absolute -left-[24px] -top-[13px] max-w-none max-[374px]:-left-[18px] max-[374px]:-top-[10px] max-[374px]:h-auto max-[374px]:w-[163px]" />
       </Link>
       <nav aria-label="Điều hướng chính" className="col-span-2 row-start-2 flex flex-wrap items-center gap-x-4 gap-y-0.5 text-xs font-medium sm:text-sm lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:justify-end [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">
+        <Link href="/bat-dau" className="font-semibold text-foreground hover:underline">Bắt đầu</Link>
         <Link href="/#y-tuong" className="text-muted hover:text-foreground">Ý tưởng</Link>
         <Link href="/#top-san-pham" className="text-muted hover:text-foreground">Top sản phẩm</Link>
         <Link href="/cam-nang" className="text-muted hover:text-foreground">Cẩm nang Vibe Code</Link>

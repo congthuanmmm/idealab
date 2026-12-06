@@ -6,6 +6,7 @@ import { GROUP_KEYS, allEntries, entries, entryHref } from "@/lib/camnang";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: SITE_URL, changeFrequency: "weekly", priority: 1 },
+    { url: `${SITE_URL}/bat-dau`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/phuong-phap`, changeFrequency: "monthly", priority: 0.5 },
     ...(allEntries().length ? [{ url: `${SITE_URL}/cam-nang`, changeFrequency: "weekly" as const, priority: 0.7 }] : []),
     ...GROUP_KEYS.filter((g) => entries(g).length).map((g) => ({ url: `${SITE_URL}/cam-nang/${g}`, changeFrequency: "weekly" as const, priority: 0.6 })),

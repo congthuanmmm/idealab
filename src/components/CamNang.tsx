@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { NicheSelector } from "@/components/NicheSelector";
+import { STEP_COUNT, stepAnchor, stepOfEntry } from "@/lib/bat-dau";
 import { GROUPS, entries, entry, entryHref, relatedEntries, type Group, type Img } from "@/lib/camnang";
 import { getIdea } from "@/lib/content";
 import { SITE_URL } from "@/lib/site";
@@ -52,6 +53,7 @@ export function EntryPage({ group, slug }: { group: Group; slug: string }) {
   ];
   if (e.faq.length) ld.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: e.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
   const related = relatedEntries(e);
+  const flow = stepOfEntry(e);
   const ideas = e.ideas.flatMap((s) => getIdea(s) ?? []);
   return (
     <>
@@ -61,6 +63,12 @@ export function EntryPage({ group, slug }: { group: Group; slug: string }) {
         <nav aria-label="Breadcrumb" className="mt-4 text-xs text-muted">
           <Link href="/cam-nang" className="hover:text-foreground">{MENU}</Link> / <Link href={`/cam-nang/${group}`} className="hover:text-foreground">{g.label}</Link>
         </nav>
+        {flow ? (
+          <p className="mt-4 text-xs text-muted">
+            <Link href={stepAnchor(flow.number)} className="font-semibold text-foreground hover:underline">Bước {flow.number}/{STEP_COUNT} · {flow.step.title}</Link>
+            {" "}trong <Link href="/bat-dau" className="underline underline-offset-2 hover:text-foreground">quy trình Bắt đầu</Link>
+          </p>
+        ) : null}
         <h1 className="text-gradient mt-4 text-3xl font-bold leading-tight sm:text-4xl">{e.title}</h1>
         <p className="mt-3 text-xs text-muted">Cập nhật <time dateTime={e.updated}>{new Date(e.updated).toLocaleDateString("vi-VN")}</time></p>
         <p className="mt-6 text-lg leading-relaxed">{e.answer}</p>
@@ -119,6 +127,12 @@ export function EntryPage({ group, slug }: { group: Group; slug: string }) {
           <div className="mt-14 rounded-xl border border-border bg-card p-6">
             <p className="text-xs uppercase tracking-widest text-muted">Ý tưởng liên quan trên Ngach.app</p>
             <ul className="mt-3 space-y-2">{ideas.map((i) => <li key={i.slug}><Link href={`/y-tuong/${i.slug}`} className="font-bold hover:underline">{i.title} →</Link></li>)}</ul>
+          </div>
+        ) : null}
+        {flow?.next ? (
+          <div className="mt-10 rounded-xl border border-border bg-card p-5">
+            <p className="text-xs uppercase tracking-widest text-muted">Bước tiếp theo</p>
+            <Link href={stepAnchor(flow.number + 1)} className="mt-1 inline-block font-bold hover:underline">{flow.next.title} →</Link>
           </div>
         ) : null}
         {related.length ? (

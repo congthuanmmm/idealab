@@ -7,6 +7,7 @@ import { ProductTable } from "@/components/ProductTable";
 import { getIdea, ideaStats, listIdeas, monthlyRevenue } from "@/lib/content";
 import { COMPETITION_VI, MONETIZATION_VI, PLATFORM_VI, compact, usd, viDate } from "@/lib/format";
 import { SITE_URL } from "@/lib/site";
+import { stepAnchor } from "@/lib/bat-dau";
 import { entriesForIdea, entryHref } from "@/lib/camnang";
 
 export function generateStaticParams() {
@@ -116,6 +117,12 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
             </div>
           </section>
         )}
+
+        <section className="mt-12 rounded-xl border border-border bg-card p-5">
+          <p className="text-xs uppercase tracking-widest text-muted">Quy trình Bắt đầu</p>
+          <p className="mt-1 font-bold">Đang xem ngách này? Bước tiếp theo là mở báo cáo thị trường, rồi chọn một sản phẩm để học.</p>
+          <Link href={stepAnchor(2)} className="mt-2 inline-block text-sm font-semibold underline underline-offset-4 hover:text-muted">Xem hướng dẫn bước 2 →</Link>
+        </section>
 
         {entriesForIdea(idea.slug).length ? (
           <section className="mt-12">
