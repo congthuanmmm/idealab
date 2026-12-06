@@ -2,17 +2,17 @@ import Link from "next/link";
 import type { ProductWithIdea } from "@/lib/content";
 import type { Product } from "@/lib/schema";
 import { ProductIcon } from "./ProductIcon";
-import { ProductFeaturesButton } from "./ProductFeaturesButton";
+import { ProductReportLink } from "./ProductReportLink";
 import { RevenueCell, TrafficCell } from "./Metric";
 import { VisitButton } from "./VisitButton";
 
 const rankMedals = ["🥇", "🥈", "🥉"];
 
-export function ProductTable({ products, from, showIdea = false }: { products: (Product | ProductWithIdea)[]; from: string; showIdea?: boolean }) {
+export function ProductTable({ products, from, nicheSlug, showIdea = false }: { products: (Product | ProductWithIdea)[]; from: string; nicheSlug?: string; showIdea?: boolean }) {
   return (
     <div>
       {products.some((p) => p.affiliateUrl) && (
-        <p className="mb-3 text-xs leading-relaxed text-muted">IdeaLab có thể nhận hoa hồng từ các liên kết được đánh dấu Tiếp thị.</p>
+        <p className="mb-3 text-xs leading-relaxed text-muted">Ngach.app có thể nhận hoa hồng từ các liên kết được đánh dấu Tiếp thị.</p>
       )}
       <div className="md:rounded-xl md:border md:border-border md:bg-card">
         <table role="table" aria-label="So sánh sản phẩm" className="block w-full text-left text-sm md:table">
@@ -53,7 +53,7 @@ export function ProductTable({ products, from, showIdea = false }: { products: (
                 </td>
                 {showIdea && "idea" in p && (
                   <td role="cell" className="col-span-2 text-xs text-muted md:px-3 md:py-3">
-                    <Link href={`/y-tuong/${p.idea.slug}`} className="hover:underline">{p.idea.emoji} {p.idea.title}</Link>
+                    <Link href={`/y-tuong/${p.idea.slug}`} className="hover:underline">{p.idea.title}</Link>
                   </td>
                 )}
                 <td role="cell" className="border-t border-border pt-2.5 tabular-nums md:border-0 md:px-3 md:py-3">
@@ -67,7 +67,9 @@ export function ProductTable({ products, from, showIdea = false }: { products: (
                 <td role="cell" className="col-span-2 md:px-3 md:py-3">
                   <div className="grid grid-cols-2 gap-2 [&>*]:justify-center md:flex md:flex-col md:items-end">
                     <VisitButton product={p} from={from} />
-                    <ProductFeaturesButton slug={p.slug} name={p.name} from={from} />
+                    {("idea" in p || nicheSlug) && (
+                      <ProductReportLink slug={p.slug} name={p.name} nicheSlug={"idea" in p ? p.idea.slug : nicheSlug!} />
+                    )}
                     {p.affiliateUrl && <span className="col-span-2 text-right text-xs text-muted">Tiếp thị</span>}
                   </div>
                 </td>

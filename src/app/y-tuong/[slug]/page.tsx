@@ -5,7 +5,7 @@ import { Header } from "@/components/Header";
 import { StatCard } from "@/components/Metric";
 import { ProductTable } from "@/components/ProductTable";
 import { getIdea, ideaStats, listIdeas, monthlyRevenue } from "@/lib/content";
-import { COLOR_BG, COMPETITION_VI, MONETIZATION_VI, PLATFORM_VI, compact, usd, viDate } from "@/lib/format";
+import { COMPETITION_VI, MONETIZATION_VI, PLATFORM_VI, compact, usd, viDate } from "@/lib/format";
 import { SITE_URL } from "@/lib/site";
 import { entriesForIdea, entryHref } from "@/lib/camnang";
 
@@ -44,7 +44,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "IdeaLab", item: SITE_URL },
+          { "@type": "ListItem", position: 1, name: "Ngach.app", item: SITE_URL },
           { "@type": "ListItem", position: 2, name: idea.title, item: `${SITE_URL}${from}` },
         ],
       },
@@ -63,10 +63,10 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
       <Header />
       <main className="mx-auto max-w-5xl px-4">
         <nav className="text-xs text-muted">
-          <Link href="/" className="hover:text-foreground">IdeaLab</Link> <span>/</span> <span>{idea.title}</span>
+          <Link href="/" className="hover:text-foreground">Ngach.app</Link> <span>/</span> <span>{idea.title}</span>
         </nav>
         <div className="mt-6 flex items-start gap-4">
-          <span className={`grid size-14 shrink-0 place-items-center rounded-xl text-3xl ${COLOR_BG[idea.color]}`}>{idea.emoji}</span>
+          <span aria-hidden="true" className="grid size-14 shrink-0 place-items-center rounded-xl bg-hover text-2xl font-bold text-foreground">{idea.title.charAt(0).toLocaleUpperCase("vi")}</span>
           <div>
             <h1 className="text-2xl font-bold sm:text-3xl">{idea.title}</h1>
             <p className="mt-1 text-sm text-muted">{idea.tagline}</p>
@@ -86,7 +86,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
 
         <section className="mt-12">
           <h2 className="text-lg font-bold">Tổng quan: {products.length} sản phẩm trong ngách</h2>
-          <div className="mt-4"><ProductTable products={products} from={from} /></div>
+          <div className="mt-4"><ProductTable products={products} from={from} nicheSlug={idea.slug} /></div>
           <p className="mt-2 text-xs text-muted">
             Số liệu doanh thu và lượt truy cập có nguồn riêng. Cập nhật {viDate(idea.updatedAt)}.
           </p>

@@ -1,6 +1,7 @@
 import { getProduct } from "@/lib/content";
 import { getProductBrief } from "@/lib/product-briefs";
 import { getVerifiedUser } from "@/lib/clerk-auth";
+import { getMarketReport } from "@/lib/market-reports";
 
 export const dynamic = "force-dynamic";
 
@@ -12,9 +13,10 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
   }
 
   const { slug } = await params;
-  if (!getProduct(slug)) {
+  const product = getProduct(slug);
+  if (!product) {
     return Response.json({ error: "not_found" }, { status: 404, headers });
   }
 
-  return Response.json({ brief: getProductBrief(slug) }, { headers });
+  return Response.json({ brief: getProductBrief(slug), report: getMarketReport(product.idea.slug) }, { headers });
 }

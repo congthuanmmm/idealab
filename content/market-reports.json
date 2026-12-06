@@ -1,0 +1,1943 @@
+{
+  "ai-tao-anh-chan-dung": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Ảnh nghề nghiệp từ xa đã có người bán tại Việt Nam. Cơ hội cần kiểm chứng là giao ảnh dùng được cho CV mà vẫn giữ nhận diện.",
+    "verdict": "validate",
+    "summary": "Thử bán thủ công gói ảnh hồ sơ từ xa theo từng đơn cho người đang cập nhật CV. Chỉ tiếp tục tự động hóa khi có đủ khách trả tiền và chọn dùng ảnh thật, còn nếu phần lớn khách không nhận ra mình trong ảnh thì dừng lại.",
+    "competitors": [
+      {
+        "name": "ID PLUS Studio",
+        "price": "3,81 USD chỉnh online; 10,65 USD gói CV hai ảnh",
+        "angle": "Đối thủ thay thế trong nước, nhận chỉnh ảnh từ xa hoặc chụp trực tiếp.",
+        "sourceUrl": "https://idphoto.vn/bang-gia/"
+      },
+      {
+        "name": "Gạo Nâu Profile",
+        "price": "Ảnh CV từ 34,25 USD, chưa VAT theo bài của hãng",
+        "angle": "Phân khúc studio cao hơn có hướng dẫn tạo dáng và xử lý ảnh.",
+        "sourceUrl": "https://gaonauprofile.com/blog/bao-cao-nganh-chup-anh-profile-vn-2026/"
+      }
+    ],
+    "demand": "ID PLUS bán gói hồ sơ CV và chỉnh ảnh online theo ảnh khách gửi. Gạo Nâu bán gói CV có hướng dẫn tạo dáng và xử lý ảnh. Đây là bằng chứng có dịch vụ thu phí trong nước, chưa đo nhu cầu trả tiền cho ảnh do AI tạo.",
+    "entry": "Thử gói ảnh hồ sơ nghề nghiệp nhận file từ xa, xem trước ảnh có đánh dấu và chọn ảnh còn giữ nhận diện. Bắt đầu bằng chỉnh nền, ánh sáng và trang phục dựa trên chính ảnh người dùng cung cấp, với lựa chọn xóa tệp sau giao.",
+    "risks": "Giữ đặc điểm khuôn mặt qua các lần chỉnh là rủi ro chính. Nếu phải tạo lại hoặc hoàn tiền thường xuyên, biên lợi nhuận có thể mất nhanh. Cần quy trình đồng ý và xóa ảnh.",
+    "validation": "Bán thủ công gói 4,91 USD qua landing có mẫu đã được cấp phép tới 100 người thực sự đang cập nhật CV. Tiếp tục nếu có ít nhất tám khách trả tiền và sáu khách chọn một ảnh dùng thật sau tối đa một lượt sửa. Nếu ít người mua nhưng người mua dùng ảnh, thử lại thông điệp và giá. Nếu phần lớn khách không nhận ra mình trong ảnh, dừng tự động hóa.",
+    "rejectedNumbers": "Tổng nhóm nền chỉ là đầu vào tham chiếu. Không dùng tổng này hoặc giá niêm yết của ID PLUS Studio làm bằng chứng về số khách sẽ mua đề xuất.",
+    "gap": {
+      "scope": "Việt Nam · ảnh hồ sơ nghề nghiệp từ xa",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 1,
+          "reason": "ID PLUS bán gói hồ sơ CV và chỉnh ảnh online theo ảnh khách gửi. Gạo Nâu bán gói CV có hướng dẫn tạo dáng và xử lý ảnh. Đây là bằng chứng có dịch vụ thu phí trong nước, chưa đo nhu cầu trả tiền cho ảnh do AI tạo."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Các gói trong nước đã nhận ảnh từ xa và chỉnh sửa, chưa thấy bằng chứng rằng phương án đó bỏ sót nhóm đang cập nhật CV."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Luồng thử qua landing với người đang cập nhật CV khả thi, nhưng chưa có số tiếp cận."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "Cần nhận ảnh có quyền sử dụng và kiểm tra chất lượng ảnh nguồn."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 2,
+          "reason": "Phải giữ nhận diện và hạn chế chi tiết trang phục do AI bịa."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Cần lưu ảnh riêng tư và xóa theo yêu cầu."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 0,
+          "reason": "Có thể giao ảnh qua trang tải đơn giản."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Cục Thống kê công bố lực lượng lao động từ 15 tuổi trở lên năm 2025 là 53,5 triệu người, tỷ lệ qua đào tạo có bằng hoặc chứng chỉ là 29,2%. Từ hai số làm tròn này lấy xấp xỉ 15,622 triệu làm nhóm tham chiếu, không phải số người đổi ảnh hồ sơ mỗi năm. Nhu cầu, tiếp cận và mua đều là giả định.",
+      "tam": "15.622.000 đơn vị nền × 1%–2,5% giả định có nhu cầu × 4,91 USD mỗi giao dịch. Giá là giả định để thử.",
+      "sam": "TAM × 60% phù hợp nhóm khách × 30% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 500 cơ hội đủ điều kiện trong SAM trong 12 tháng × 5%–10% giả định mua × 4,91 USD mỗi giao dịch, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · ảnh hồ sơ nghề nghiệp từ xa",
+        "populationBase": 15622000,
+        "needShare": [
+          0.01,
+          0.025
+        ],
+        "eligibilityShare": 0.6,
+        "serviceableShare": 0.3,
+        "qualifiedProspects": 500,
+        "conversion": [
+          0.05,
+          0.1
+        ],
+        "price": 4.91,
+        "currency": "USD",
+        "oneTimePurchase": true
+      }
+    },
+    "sources": [
+      {
+        "claim": "Quy mô lực lượng lao động Việt Nam năm 2025 là 53,5 triệu và tỷ lệ qua đào tạo có bằng/chứng chỉ là 29,2%.",
+        "sourceUrl": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/01/thong-cao-bao-chi-ve-tinh-hinh-dan-so-lao-dong-viec-lam-quy-iv-va-nam-2025/",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Bảng giá ID PLUS niêm yết chỉnh online 3,81 USD và gói hồ sơ CV hai ảnh 10,65 USD.",
+        "sourceUrl": "https://idphoto.vn/bang-gia/",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Gạo Nâu tự công bố giá gói ảnh CV từ 34,25 USD trước VAT.",
+        "sourceUrl": "https://gaonauprofile.com/blog/bao-cao-nganh-chup-anh-profile-vn-2026/",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Studio đã nhận chỉnh ảnh từ xa",
+          "detail": "ID PLUS nhận ảnh khách gửi và có bảng giá chỉnh trực tuyến. Cạnh tranh bằng sự tiện lợi phải đo số lần khách cần gửi lại ảnh hoặc yêu cầu chỉnh, vì giao từ xa đã là một lựa chọn."
+        },
+        {
+          "title": "Một hồ sơ nghề nghiệp chỉ cần ít ảnh",
+          "detail": "Gói CV hai ảnh của ID PLUS cho thấy có một sản phẩm đầu ra hẹp để so sánh. Việc khách chọn dùng ảnh trong hồ sơ thật có giá trị đo lường cao hơn số ảnh tạo được."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "ID PLUS Studio · chỉnh ảnh hoặc chụp theo yêu cầu",
+          "detail": "Dịch vụ online giải quyết nhu cầu có ảnh mà không đến tiệm. Gói CV trực tiếp bổ sung bước chụp và chỉnh. Để cạnh tranh cần đo thời gian giao ảnh dùng được và số lần sửa so với dịch vụ online."
+        },
+        {
+          "title": "Gạo Nâu Profile · chụp có hướng dẫn",
+          "detail": "Phân khúc studio tư vấn tạo dáng và xử lý ảnh cho bối cảnh nghề nghiệp. Mức giá này không đại diện cho người chỉ muốn thay nền hoặc chỉnh ánh sáng trên ảnh đã có."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Ảnh giữ nhận diện",
+          "evidence": "Studio có chỉnh ảnh theo yêu cầu. Chưa có bài so sánh ảnh từ xa giữ nhận diện trong cùng nhóm khách.",
+          "decision": "Nhờ khách chọn ảnh họ thực sự muốn dùng và ghi nhận lý do từ chối. Ưu tiên chỉnh ảnh nguồn trước khi tạo ảnh mới."
+        },
+        {
+          "title": "Giao và xóa ảnh",
+          "evidence": "Dịch vụ online đã tồn tại. Chưa rõ khách có chọn một nơi khác vì thời gian giao hoặc chính sách xóa ảnh.",
+          "decision": "Đo từ lúc nhận file đến ảnh được chọn. Hỏi người mua có muốn xóa ảnh sau khi giao."
+        },
+        {
+          "title": "Tạo ảnh thẻ pháp lý",
+          "evidence": "Studio quy định riêng gói visa và hộ chiếu. Chưa có căn cứ ảnh tạo đáp ứng quy định từng loại giấy tờ.",
+          "decision": "Giới hạn MVP ở CV và hồ sơ nghề nghiệp."
+        }
+      ],
+      "economics": "Năm đầu giả định tiếp cận 500 người đang cập nhật hồ sơ, 5–10% mua một lần. Với 4,91 USD/đơn, doanh thu gộp khoảng 123–246 USD. Ví dụ nếu xử lý và sửa ảnh tốn 2 USD/đơn, phần còn lại là 2,91 USD trước quảng cáo, hoàn tiền và chi phí cố định. Đo chi phí cả những lượt tạo lại và hủy đơn."
+    }
+  },
+  "ai-thiet-ke-noi-that": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Bản phối một phòng có thể giúp chủ nhà cân nhắc trước khi mua đồ. Khách sẽ trả tiền cho việc chọn đồ dễ hơn hay chỉ thấy ảnh đẹp?",
+    "verdict": "validate",
+    "summary": "Thử bán bản phối phòng khách dựa trên ảnh và số đo của khách. Chỉ build nếu khách trả tiền và dùng bản phối để chọn hoặc loại món đồ. Nếu bản phối đẹp nhưng ít giúp chọn đồ, thử bán bản bố trí có số đo.",
+    "competitors": [
+      {
+        "name": "Trọng Design",
+        "price": "Gói tối giản 5,71 USD/m² theo bảng giá",
+        "angle": "Dịch vụ thiết kế phòng khách có mặt bằng bố trí và phối cảnh 3D, ghi riêng chính sách diện tích nhỏ.",
+        "sourceUrl": "https://trongdesign.vn/thiet-ke-phong-khach"
+      },
+      {
+        "name": "De.Dcor",
+        "price": "Niêm yết 5,71 USD/m² cho gói thiết kế tham chiếu",
+        "angle": "Dịch vụ nội thất, gồm phương án thiết kế và phối cảnh 3D theo phạm vi gói.",
+        "sourceUrl": "https://dedcor.vn/"
+      }
+    ],
+    "demand": "Các đơn vị nội thất trong nước niêm yết dịch vụ phối cảnh phòng khách có thu phí. Khách mua dịch vụ đó còn nhận được tư vấn và hồ sơ bố trí. Chưa có bằng chứng họ sẽ mua riêng bản xem trước khi đổi đồ.",
+    "entry": "Thử một bản phối trước–sau từ ảnh phòng khách và số đo khách cung cấp. Giữ nguyên cửa và đồ họ muốn giữ, kèm nhãn kích thước để khách kiểm trước khi chọn đồ. Kênh thử là người vừa nhận căn hộ hoặc đang mua sofa ở Việt Nam.",
+    "risks": "Ảnh góc rộng và vùng khuất dễ làm sai tỷ lệ. Nếu AI di chuyển cửa hoặc làm đồ có vẻ vừa dù số đo không khớp, bản phối sẽ khó dùng khi mua sắm.",
+    "validation": "Chào gói 5,67 USD tới 30 người đã có ảnh và kích thước phòng. Với khách mua, giao thủ công bản có vùng cố định và hỏi họ đã dùng nó để loại hoặc chọn món đồ nào. Tiếp tục nếu ít nhất sáu người trả tiền và bốn người dùng kết quả trong quyết định chọn đồ. Nếu ảnh đẹp nhưng không giúp quyết định, thử bản bố trí có số đo trước khi đầu tư thêm vào tạo ảnh.",
+    "rejectedNumbers": "Tổng nhóm nền chỉ là đầu vào tham chiếu. Không dùng tổng này hoặc giá niêm yết của Trọng Design làm bằng chứng về số khách sẽ mua đề xuất.",
+    "gap": {
+      "scope": "Việt Nam · hộ cân nhắc làm mới phòng khách",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 1,
+          "reason": "Các đơn vị nội thất trong nước niêm yết dịch vụ phối cảnh phòng khách có thu phí. Khách mua dịch vụ đó còn nhận được tư vấn và hồ sơ bố trí. Chưa có bằng chứng họ sẽ mua riêng bản xem trước khi đổi đồ."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Dịch vụ thiết kế có tư vấn và hồ sơ bố trí. Chưa xác nhận khách muốn tách riêng phần xem trước."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Người đang tìm sofa hoặc vừa nhận căn hộ tạo nhóm có thể tuyển thử."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "Cần ảnh phòng, số đo và vùng cố định do khách cung cấp."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 2,
+          "reason": "Giữ cửa, đồ đạc và tỷ lệ khi tạo ảnh vẫn là điểm cần kiểm chứng."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Duyệt ảnh lỗi và giới hạn số lượt tạo để kiểm soát chi phí."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 0,
+          "reason": "Có thể giao cặp ảnh và ghi chú số đo bằng web."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Điều tra dân số và nhà ở giữa kỳ 2024 của Cục Thống kê ghi nhận 28.146.939 hộ dân cư. Đây là tổng số hộ, không phải số công trình cải tạo. Tỷ lệ hộ có ý định làm mới phòng khách, phù hợp quy trình tự phục vụ và có thể tiếp cận là giả định.",
+      "tam": "28.146.939 đơn vị nền × 0,75%–2% giả định có nhu cầu × 5,67 USD mỗi giao dịch. Giá là giả định để thử.",
+      "sam": "TAM × 45% phù hợp nhóm khách × 25% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 300 cơ hội đủ điều kiện trong SAM trong 12 tháng × 5%–12% giả định mua × 5,67 USD mỗi giao dịch, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · hộ cân nhắc làm mới phòng khách",
+        "populationBase": 28146939,
+        "needShare": [
+          0.0075,
+          0.02
+        ],
+        "eligibilityShare": 0.45,
+        "serviceableShare": 0.25,
+        "qualifiedProspects": 300,
+        "conversion": [
+          0.05,
+          0.12
+        ],
+        "price": 5.67,
+        "currency": "USD",
+        "oneTimePurchase": true
+      }
+    },
+    "sources": [
+      {
+        "claim": "Điều tra giữa kỳ 2024 ghi nhận 28.146.939 hộ dân cư; đây là tổng số hộ toàn quốc.",
+        "sourceUrl": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2025/01/thong-cao-bao-chi-ket-qua-dieu-tra-dan-so-va-nha-o-giua-ky-nam-2024/",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Trọng Design công bố gói thiết kế tối giản 5,71 USD/m² có phối cảnh 3D.",
+        "sourceUrl": "https://trongdesign.vn/thiet-ke-phong-khach",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "De.Dcor niêm yết đơn giá 5,71 USD/m² trên trang giới thiệu gói thiết kế nội thất.",
+        "sourceUrl": "https://dedcor.vn/",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Dịch vụ trong nước bán cả bản bố trí lẫn phối cảnh",
+          "detail": "Trọng Design công bố gói theo diện tích gồm layout và phối cảnh 3D. Mẻ thử có thể nhắm việc hẹp hơn là quyết định giữ hoặc đổi một món đồ trước khi cần tư vấn trọn gói."
+        },
+        {
+          "title": "Ảnh đẹp chưa đủ để mua đồ",
+          "detail": "Các gói thiết kế có bước bàn giao layout và chỉnh sửa. Độ phù hợp kích thước cần được thử riêng vì phối cảnh có thể nhìn thuyết phục dù đồ không vừa."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "Trọng Design · thiết kế phòng hoàn chỉnh",
+          "detail": "Gói tối giản gồm tư vấn, layout và phối cảnh 3D có lượt chỉnh. Giá tính theo diện tích nên không thể so trực tiếp với giá bản phối thử một ảnh."
+        },
+        {
+          "title": "De.Dcor · phương án nội thất theo phạm vi gói",
+          "detail": "Phối cảnh nằm trong dịch vụ thiết kế rộng hơn. Người mua thuê chuyên môn và quá trình chỉnh sửa, trong khi MVP chỉ hỗ trợ chọn hoặc loại một phương án."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Thử ghép một món đồ vào phòng",
+          "evidence": "Dịch vụ trọn gói giải quyết rộng hơn. Chưa biết người mua sẵn trả bao nhiêu chỉ để chọn đồ.",
+          "decision": "Giao một bản trước–sau và hỏi họ đã loại hoặc chọn món nào."
+        },
+        {
+          "title": "Giữ cửa, lối đi và đồ hiện có",
+          "evidence": "Một bản ảnh không kiểm chứng được kích thước thực. MVP có thể dùng vùng khóa và số đo khách cung cấp.",
+          "decision": "Nếu ảnh sai vùng cố định, thử bản bố trí có số đo trước khi cải tiến chất lượng ảnh."
+        },
+        {
+          "title": "Tư vấn thi công",
+          "evidence": "Đối thủ chuyên nghiệp đã có layout và quy trình chỉnh sửa.",
+          "decision": "Giới hạn sản phẩm ở bước cân nhắc đồ, không dùng kết quả làm bản vẽ thi công."
+        }
+      ],
+      "economics": "Năm đầu giả định 15–36 đơn từ 300 hộ tiếp cận được. Với 5,67 USD/đơn, doanh thu gộp khoảng 85–204 USD. Nếu chi phí dựng và kiểm tra bản phối là 3 USD/đơn, còn 2,67 USD trước quảng cáo và hoàn tiền. Cần ghi thời gian đo lại, sửa vùng cố định và xử lý trường hợp ảnh nguồn thiếu số đo."
+    }
+  },
+  "boilerplate-lam-saas-nhanh": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Đo xem một bộ khởi tạo có giúp builder ở Việt Nam triển khai luồng thanh toán QR đầu tiên nhanh hơn không.",
+    "verdict": "validate",
+    "summary": "Mở đặt trước bộ khởi tạo thanh toán QR sau khi cho builder thử luồng thu tiền trong sandbox. Chỉ build bản đầy đủ nếu họ tự hoàn thành luồng và có người đặt trước. Nếu chỉ thấy hữu ích khi được hỗ trợ, thử bán dịch vụ cài đặt.",
+    "competitors": [
+      {
+        "name": "Next.js Vietnam Starter Kit",
+        "price": "13 USD theo bài giới thiệu của tác giả",
+        "angle": "Đối thủ địa phương hóa, có song ngữ, tích hợp backend NestJS và mẫu thanh toán payOS.",
+        "sourceUrl": "https://dev.to/fadow/how-i-built-a-nestjs-nextjs-starter-kit-with-i18n-vien-and-why-you-should-too-5efa"
+      },
+      {
+        "name": "Next.js SaaS Starter",
+        "price": "Miễn phí theo giấy phép MIT",
+        "angle": "Tham chiếu quốc tế, có xác thực, dashboard và Stripe.",
+        "sourceUrl": "https://github.com/nextjs/saas-starter"
+      }
+    ],
+    "demand": "Một tác giả đã chào bán starter Next.js định hướng Việt Nam có mẫu thanh toán payOS và song ngữ. payOS công bố QR động, webhook và API cho người kinh doanh. Đây là tín hiệu quy trình có đối thủ và hạ tầng, chưa cho biết số giấy phép bán được.",
+    "entry": "Thử bộ khởi tạo nhỏ cho luồng bán một lần bằng QR: tạo đơn, tiếp nhận thông báo xác nhận và mở quyền sau khi đã trả, kèm demo và checklist kiểm tra cấu hình. Giá trị cần xác thực là thời gian deploy được luồng đầu tiên và công sức bảo trì.",
+    "risks": "Đơn gắn nhầm tài khoản hoặc webhook bị xử lý hai lần có thể mở quyền sai. Hỗ trợ cấu hình và theo kịp thay đổi API dễ vượt doanh thu bán một lần.",
+    "validation": "Cho 12 builder đang có dự án Việt Nam làm cùng nhiệm vụ sandbox bằng demo bộ kit và cách họ đang làm. Đo thời gian tự tạo đơn, xác nhận và mở quyền. Mở đặt trước giá 22,45 USD với chính sách hoàn rõ ràng. Chỉ build bản đầy đủ nếu ít nhất 8 hoàn thành không cần trợ giúp trực tiếp và ít nhất 3 đặt trước. Nếu họ làm nhanh nhưng không đặt, thử bán hướng dẫn hoặc dịch vụ rà soát.",
+    "rejectedNumbers": "Tổng nhóm nền chỉ là đầu vào tham chiếu. Không dùng tổng này hoặc giá niêm yết của Next.js Vietnam Starter Kit làm bằng chứng về số khách sẽ mua đề xuất.",
+    "gap": {
+      "scope": "Việt Nam · nhóm nhỏ cần triển khai SaaS thu tiền nội địa",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 1,
+          "reason": "Một tác giả đã chào bán starter Next.js định hướng Việt Nam có mẫu thanh toán payOS và song ngữ. payOS công bố QR động, webhook và API cho người kinh doanh. Đây là tín hiệu quy trình có đối thủ và hạ tầng, chưa cho biết số giấy phép bán được."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Đã có starter hướng Việt Nam và starter mã nguồn mở. Cơ hội giảm thời gian cấu hình cần được đo trực tiếp."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Có thể tuyển builder đang triển khai dự án thật để so với cách hiện tại."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "payOS có API và webhook, cần thêm dữ liệu đơn hàng thử nghiệm."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 2,
+          "reason": "Cần xử lý xác nhận trùng lặp và kiểm tra quyền trước khi mở tính năng."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Cần cập nhật phụ thuộc và duy trì bộ kiểm tra sandbox."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 0,
+          "reason": "Có thể dùng tài liệu cài đặt và demo hiện có."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Bộ Khoa học và Công nghệ công bố 78.502 doanh nghiệp công nghệ số đang hoạt động ở thời điểm báo cáo tháng 11/2025. Ước tính dùng tổng này làm mẫu số doanh nghiệp, gồm nhiều doanh nghiệp không làm SaaS. Tỷ lệ có dự án thích hợp, chọn Next.js, tiếp cận và mua là giả định. Mỗi doanh nghiệp tính tối đa một giấy phép trong 12 tháng, chưa tính builder chưa đăng ký doanh nghiệp.",
+      "tam": "78.502 đơn vị nền × 2%–5% giả định có nhu cầu × 22,45 USD mỗi giao dịch. Giá là giả định để thử.",
+      "sam": "TAM × 50% phù hợp nhóm khách × 30% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 80 cơ hội đủ điều kiện trong SAM trong 12 tháng × 5%–12,5% giả định mua × 22,45 USD mỗi giao dịch, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · nhóm nhỏ cần triển khai SaaS thu tiền nội địa",
+        "populationBase": 78502,
+        "needShare": [
+          0.02,
+          0.05
+        ],
+        "eligibilityShare": 0.5,
+        "serviceableShare": 0.3,
+        "qualifiedProspects": 80,
+        "conversion": [
+          0.05,
+          0.125
+        ],
+        "price": 22.45,
+        "currency": "USD",
+        "oneTimePurchase": true
+      }
+    },
+    "sources": [
+      {
+        "claim": "Bộ Khoa học và Công nghệ nêu 78.502 doanh nghiệp công nghệ số đang hoạt động ở thời điểm báo cáo tháng 11/2025.",
+        "sourceUrl": "https://mst.gov.vn/but-toc-chuyen-doi-so-quoc-gia-doanh-nghiep-cong-nghe-so-tang-truong-manh-ha-tang-5g-mo-rong-chua-tung-co-197251115181734895.htm",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Tác giả Next.js Vietnam Starter tự công bố giá 13 USD, i18n Việt–Anh và mẫu thanh toán payOS.",
+        "sourceUrl": "https://dev.to/fadow/how-i-built-a-nestjs-nextjs-starter-kit-with-i18n-vien-and-why-you-should-too-5efa",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Kho mã chính thức có giấy phép MIT và mô tả xác thực, Stripe, dashboard.",
+        "sourceUrl": "https://github.com/nextjs/saas-starter",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "payOS công bố QR động, webhook và API trong bài bảng giá 2026.",
+        "sourceUrl": "https://payos.vn/bang-gia-payos-2026-goi-mien-phi-goi-pro-va-cach-tinh-phi-tung-giao-dich/",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "payOS có gói cho luồng thử nhỏ",
+          "detail": "Bảng giá công bố lựa chọn miễn phí và các mức tính theo giao dịch. Builder có thể kiểm tra luồng tạo đơn và nhận xác nhận trước khi quyết định dùng gói thu phí."
+        },
+        {
+          "title": "Bộ khởi tạo miễn phí đã có sẵn",
+          "detail": "Next.js SaaS Starter cung cấp dashboard, xác thực và Stripe. Một bộ kit thu tiền ở Việt Nam cần chứng minh phần nội địa hóa làm giảm thời gian triển khai hoặc lỗi xác nhận thanh toán."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "Next.js Vietnam Starter Kit · nội địa hóa",
+          "detail": "Tác giả quảng bá song ngữ, NestJS và mẫu payOS. Đây là so sánh gần nhất cho nhu cầu trong nước. Cần xem demo để đo người mua tự cài được tới bước nào."
+        },
+        {
+          "title": "Next.js SaaS Starter · mã nguồn mở",
+          "detail": "Starter MIT đi kèm xác thực, dashboard và Stripe. Đây là mốc tốt cho tốc độ dựng nền. Phần Việt Nam cần thử là QR, kiểm tra giao dịch và cấp quyền sau khi nhận tiền."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Thanh toán QR tới bước mở quyền",
+          "evidence": "payOS có API và webhook, bộ kit địa phương đã có ví dụ payOS. Chưa đo thời gian một builder mới hoàn tất quy trình.",
+          "decision": "So thời gian tự hoàn thành trong sandbox với cách builder đang làm."
+        },
+        {
+          "title": "Xử lý giao dịch không khớp",
+          "evidence": "Xác nhận đến muộn, người dùng quay lại trước webhook hoặc thông báo lặp là các trường hợp cần test.",
+          "decision": "Đưa vào demo cùng log đối soát. Nếu người thử vẫn cần hỗ trợ trực tiếp nhiều, ưu tiên tài liệu hoặc dịch vụ cài đặt."
+        },
+        {
+          "title": "Dashboard và xác thực tổng quát",
+          "evidence": "Có starter MIT để tái sử dụng.",
+          "decision": "Không dùng số lượng màn hình để định giá gói. Đo giá trị ở chỗ thu tiền nội địa."
+        }
+      ],
+      "economics": "Năm đầu giả định tiếp cận 80 nhóm và bán được 4–10 giấy phép một lần. Với 22,45 USD/giấy phép, doanh thu gộp khoảng 90–225 USD. Nếu hỗ trợ trung bình 30 phút với chi phí giả định 12 USD/giờ, còn 16,45 USD/giấy phép trước marketing và bảo trì. Đo thêm số lượt cần trợ giúp và thời gian cập nhật khi API thay đổi."
+    }
+  },
+  "cong-cu-theo-doi-thuong-hieu-tren-ai": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Thị trường Việt Nam đã có công cụ theo dõi GEO. Câu hỏi là agency có trả thêm cho báo cáo giải thích vì sao khách thấy kết quả khác dashboard hay không.",
+    "verdict": "validate",
+    "summary": "Thử bán báo cáo đối soát theo từng sự việc cho agency đã gặp chênh lệch. GEOscore và Peec đã bán các chức năng theo dõi và báo cáo, nên cơ hội cần kiểm chứng ở đây là giúp khách quyết định có cần sửa nội dung hay đo lại. Kết quả pilot sẽ quyết định có tự động hóa quy trình hay dừng.",
+    "competitors": [
+      {
+        "name": "GEOscore Starter",
+        "price": "Khoảng 38 USD/tháng",
+        "angle": "Theo dõi hằng ngày cho một thương hiệu, 10 báo cáo theo yêu cầu mỗi tháng.",
+        "sourceUrl": "https://www.geoscore.vn/pricing"
+      },
+      {
+        "name": "Onlai Giữ chuẩn Nâng cao",
+        "price": "Từ khoảng 126 USD/tháng, gồm thuế GTGT",
+        "angle": "Dịch vụ duy trì hồ sơ doanh nghiệp và kiểm tra 5 câu trên các hệ thống AI mỗi tháng sau khi có Hồ sơ gốc.",
+        "sourceUrl": "https://onlai.vn/dich-vu/geo/"
+      },
+      {
+        "name": "Peec AI Essential · mốc quốc tế",
+        "price": "245 USD/tháng, hoặc 205 USD/tháng khi trả năm",
+        "angle": "10.000 credit, có bảng chia sẻ cho khách, báo cáo tự động và xuất CSV.",
+        "sourceUrl": "https://peec.ai/pricing-agencies"
+      }
+    ],
+    "demand": "GEOscore và Onlai đang bán dịch vụ theo dõi hiển thị trên AI tại Việt Nam. Tín hiệu này cho thấy đã có nguồn cung. Trong một bài đăng quốc tế, người dùng Peec kể rằng dashboard ghi nhận lượt nhắc nhưng khách nhập cùng câu hỏi trên điện thoại lại không thấy thương hiệu. Chưa có dữ liệu về tần suất của tình huống này ở agency Việt Nam.",
+    "entry": "Khách hàng mục tiêu là agency SEO Việt Nam đang gửi báo cáo AI định kỳ. Khi khách thấy câu trả lời khác dashboard, agency cần xác định hai lần kiểm tra khác nhau ở đâu và có cần đổi nội dung hay theo dõi thêm. Việc đối chiếu cần câu hỏi, câu trả lời gốc, trích dẫn và điều kiện của từng lần kiểm tra.",
+    "risks": "Thời điểm, địa phương và phiên đăng nhập có thể thay đổi cùng lúc, nên hai kết quả khác nhau chưa đủ để xác định nguyên nhân. Pilot cần ghi các điều kiện quan sát được và đánh dấu phần chưa kiểm soát. Ảnh chụp của khách cần được phép sử dụng và che thông tin tài khoản trước khi lưu.",
+    "validation": "Tuyển agency Việt Nam từ các giới thiệu của cộng đồng SEO và yêu cầu mang theo một chênh lệch thật đã từng phát sinh. Dùng 20 truy vấn tiếng Việt, chạy ở hai ngày và hai địa phương. Giữ mỗi môi trường đo thành một nhóm riêng và ghi rõ biến nào chưa kiểm soát được. Cho chuyên viên SEO và đại diện khách chấm mù bản mẫu cùng báo cáo hiện tại: có thể xác định chuyện gì thay đổi và cần kiểm tra gì tiếp theo hay không? Chỉ build nếu ít nhất 70% lượt chấm chọn bản mẫu, ít nhất 2 agency trả 29 USD cho kỳ kế tiếp và thời gian xử lý đạt tối đa 45 phút/báo cáo. Nếu khách thích nhưng không mua lại, thử bán theo sự việc thay vì thuê bao. Nếu bản mẫu không giúp họ quyết định rõ hơn, dừng hướng đối soát.",
+    "rejectedNumbers": "Số doanh nghiệp trong Niên giám thống kê gồm cả nhóm chưa làm SEO/GEO, nên không thể xem là lượng khách có nhu cầu đã xác nhận. Giá gói duy trì của Onlai bao gồm cả vận hành hồ sơ. Phản hồi quốc tế về Peec là một trường hợp tự thuật, chưa đủ để gán tỷ lệ gặp vấn đề cho nhóm doanh nghiệp Việt Nam.",
+    "gap": {
+      "scope": "Việt Nam · doanh nghiệp quảng cáo và nghiên cứu thị trường",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 1,
+          "reason": "Hai dịch vụ đã bán tại Việt Nam. Phản hồi quốc tế gợi ý tình huống đối soát, nhưng chưa xác thực tần suất trong nước."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Peec đã có xuất báo cáo và chia sẻ dashboard. Chưa thử quy trình đối soát với agency Việt Nam sử dụng bất kỳ đối thủ nào."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Có ngành thống kê và có thể tuyển đơn vị đang cung cấp GEO để đối chiếu."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "Cần lưu truy vấn, nguồn và điều kiện chạy theo từng lần."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 2,
+          "reason": "Cần phân biệt biến động tự nhiên với thay đổi có ý nghĩa cho khách."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Cần lập lịch kiểm tra và theo dõi chi phí mỗi lần chạy."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 0,
+          "reason": "Bản đối soát đầu tiên có thể giao dưới dạng báo cáo web."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Bảng 173 của Niên giám thống kê ghi nhận 13.881 doanh nghiệp quảng cáo và nghiên cứu thị trường đang hoạt động có kết quả sản xuất kinh doanh tại 31/12/2023. Đây là mẫu nền rộng để lọc ra đơn vị có thể cần báo cáo GEO, gồm cả doanh nghiệp chưa làm SEO hoặc không có khách mua GEO.",
+      "tam": "13.881 doanh nghiệp nền × 4–12% giả định cần đối soát GEO × 224 USD/khách/năm, giá giả định đã làm tròn.",
+      "sam": "TAM × 35% giả định phù hợp với phiên bản tiếng Việt và kênh bán ban đầu. Chưa có tỷ lệ đo thực tế.",
+      "som": "140 cơ hội đủ điều kiện trong 12 tháng × 5–10% giả định mua × 224 USD/khách/năm. Tương ứng 7–14 hợp đồng.",
+      "estimate": {
+        "scope": "Việt Nam · doanh nghiệp quảng cáo và nghiên cứu thị trường",
+        "populationBase": 13881,
+        "needShare": [
+          0.04,
+          0.12
+        ],
+        "eligibilityShare": 1,
+        "serviceableShare": 0.35,
+        "qualifiedProspects": 140,
+        "conversion": [
+          0.05,
+          0.1
+        ],
+        "price": 224,
+        "currency": "USD",
+        "oneTimePurchase": false
+      }
+    },
+    "sources": [
+      {
+        "sourceUrl": "https://www.nso.gov.vn/wp-content/uploads/2026/01/NG-TONG-CUC-2024_OKIN_Final.pdf#page=491",
+        "claim": "Bảng 173 ghi nhận 13.881 doanh nghiệp trong ngành quảng cáo và nghiên cứu thị trường tại thời điểm cuối 2023.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.geoscore.vn/pricing",
+        "claim": "GEOscore công bố Starter tương đương khoảng 38 USD/tháng cho một thương hiệu, với theo dõi hằng ngày.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://onlai.vn/dich-vu/geo/",
+        "claim": "Onlai công bố Giữ chuẩn Nâng cao từ khoảng 126 USD/tháng sau bước Hồ sơ gốc, có đo định kỳ 5 câu qua AI.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá hiển thị làm tròn tới USD gần nhất.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://peec.ai/pricing-agencies",
+        "claim": "Peec công bố giá Essential và các tính năng báo cáo, chia sẻ, xuất dữ liệu trên bảng giá agency.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+        "claim": "Google giới thiệu báo cáo Search Console dành riêng cho mức hiển thị trong các tính năng tìm kiếm AI.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.reddit.com/r/AISearchLab/comments/1rx0wti/the_client_thinks_im_making_up_numbers_because/",
+        "claim": "Một người dùng tự thuật kết quả trên điện thoại khách khác dashboard Peec. Chưa xác minh độc lập hoặc xác định đại diện cho người dùng Việt Nam.",
+        "label": "secondary",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Google mở thêm dữ liệu bên thứ nhất",
+          "detail": "Search Console đã công bố báo cáo riêng cho mức hiển thị trong các tính năng AI của Google. Agency có thêm nguồn đối chiếu cho tài sản đã xác minh. Phạm vi của Google và phạm vi các công cụ đa nền tảng khác nhau, nên cần giải thích hai chỉ số đo gì trước khi đặt cạnh nhau."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "GEOscore · theo dõi thuê bao",
+          "detail": "Starter mua cho một thương hiệu, theo dõi hằng ngày, giới hạn báo cáo theo yêu cầu. Đây là lựa chọn người dùng có thể mua sẵn để theo dõi liên tục. Cần thử trực tiếp cách ghép kết quả khách tự chụp với một lần đo trước khi kết luận có khoảng trống."
+        },
+        {
+          "title": "Onlai · dịch vụ triển khai và duy trì hồ sơ",
+          "detail": "Giữ chuẩn Nâng cao đi sau bước Hồ sơ gốc và có kiểm tra định kỳ. Người mua đang chi cho cả vận hành hồ sơ doanh nghiệp, nên giá gói dịch vụ khó dùng để suy ra ngân sách riêng cho báo cáo đối soát."
+        },
+        {
+          "title": "Peec · mốc quốc tế cho quy trình agency",
+          "detail": "Essential đã có dashboard chia sẻ, báo cáo tự động và xuất CSV. Nhóm tính năng này làm yếu giả thuyết rằng xuất báo cáo là khác biệt đủ mạnh. Cần so phần đối soát một sự việc cụ thể trên prompt tiếng Việt với quy trình hiện hành của agency."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Đối soát một kết quả khách không tái hiện được",
+          "evidence": "Có một phản hồi quốc tế. Chưa có trường hợp Việt Nam được xác minh.",
+          "decision": "Ưu tiên pilot thủ công với chênh lệch thật có ảnh hoặc bản ghi."
+        },
+        {
+          "title": "Theo dõi lượt nhắc và xuất báo cáo",
+          "evidence": "GEOscore bán theo dõi định kỳ. Peec đã cung cấp báo cáo chia sẻ và xuất dữ liệu.",
+          "decision": "Dùng dữ liệu từ công cụ hiện có cho pilot. Hoãn build dashboard riêng."
+        },
+        {
+          "title": "So sánh địa phương cho truy vấn tiếng Việt",
+          "evidence": "Biến địa phương có thể làm kết quả khác nhau, nhưng quy mô và tác động với khách Việt chưa đo.",
+          "decision": "Chỉ đầu tư khi thử lặp có khác biệt ổn định và giúp khách đổi một quyết định thực tế."
+        }
+      ],
+      "economics": "Kịch bản năm đầu là 7–14 hợp đồng × 224 USD/năm, tương đương 1.568–3.136 USD giá trị hợp đồng gộp. Doanh thu thực thu phụ thuộc vào ngày ký và kỳ thanh toán. Pilot thủ công thử ở 29 USD/báo cáo. Giả sử công biên tập 12 USD/giờ và chi phí dữ liệu 2 USD/lần, một báo cáo làm trong 90 phút tốn 20 USD, còn 9 USD trước chi phí bán hàng và quản trị. Nếu làm được trong 45 phút thì chi phí trực tiếp còn 11 USD. Đây là kịch bản để kiểm tra bằng hóa đơn và thời gian thực tế."
+    }
+  },
+  "chatbot-ai-cho-website": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Đánh giá một bot tiếng Việt chuyên trả lời chính sách shop, dẫn nguồn và chuyển nhân viên khi thiếu căn cứ.",
+    "verdict": "validate",
+    "summary": "Thử widget trả lời chính sách bằng tiếng Việt trên tập câu hỏi đã ẩn dữ liệu cá nhân. Subiz đã có huấn luyện và chuyển cho nhân viên, nên chỉ build nếu widget trả lời tốt hơn quy trình hiện tại và có shop trả phí để thử.",
+    "competitors": [
+      {
+        "name": "Fchat Chatbot",
+        "price": "11,38 USD/tháng, gồm VAT",
+        "angle": "Live chat và chatbot, bảng giá hiển thị 5.000 khách hàng và 3 nhân viên.",
+        "sourceUrl": "https://fchat.vn/price"
+      },
+      {
+        "name": "Subiz Cơ bản",
+        "price": "151,98 USD/năm",
+        "angle": "Chat website, bot kịch bản và hộp thư đa kênh.",
+        "sourceUrl": "https://subiz.com.vn/vi/index.html"
+      }
+    ],
+    "demand": "Fchat bán nhóm tính năng chatbot và live chat, Subiz công khai gói có cửa sổ chat web và bot kịch bản. Ủy ban Cạnh tranh Quốc gia dẫn ước tính của Bộ Công Thương về quy mô thương mại điện tử Việt Nam năm 2024 khoảng 25 tỷ USD. Doanh số thương mại điện tử chỉ cho thấy bối cảnh bán hàng trực tuyến, không đo nhu cầu trả tiền cho chatbot website.",
+    "entry": "Gắn một widget tiếng Việt chuyên trả lời câu hỏi đổi trả, bảo hành, giao hàng từ chính sách có liên kết kiểm tra. Câu hỏi không có căn cứ phải chuyển nhân viên và nội dung có dữ liệu cá nhân được loại khỏi tập đánh giá.",
+    "risks": "Bot trả lời sai điều kiện đổi trả có thể làm phát sinh tranh chấp. Khi chính sách đổi, bản trích dẫn cũ và chuyển nhân viên sai tình huống sẽ làm giảm độ tin cậy.",
+    "validation": "Thu thập 80 câu hỏi tiếng Việt đã ẩn dữ liệu cá nhân từ các website bán lẻ ở hai nhóm hàng. Chấm mù so với bot hiện tại trong cùng tập, ưu tiên đáp án chính sách và tình huống phải chuyển nhân viên. Chỉ build khi độ chính xác đạt ít nhất 90%, không bịa trường hợp đổi trả và có 2 shop bật thử có phí. Nếu sai ở câu hỏi đổi trả, thu hẹp bot vào một nhóm chính sách và chạy lại tập chấm mù.",
+    "rejectedNumbers": "Loại doanh số thương mại điện tử khỏi mô hình khách mua chatbot. Doanh số bán hàng bao gồm nhiều kênh và không cho biết bao nhiêu website cần chatbot trả phí.",
+    "gap": {
+      "scope": "Việt Nam · doanh nghiệp bán lẻ ngoài nhóm phương tiện cơ giới",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 1,
+          "reason": "Fchat bán nhóm tính năng chatbot và live chat, Subiz công khai gói có cửa sổ chat web và bot kịch bản. Ủy ban Cạnh tranh Quốc gia dẫn ước tính của Bộ Công Thương về quy mô thương mại điện tử Việt Nam năm 2024 khoảng 25 tỷ USD. Doanh số thương mại điện tử chỉ cho thấy bối cảnh bán hàng trực tuyến, không đo nhu cầu trả tiền cho chatbot website."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Subiz đã hỗ trợ nạp chính sách và chuyển cho người thật. Chưa có đối chứng về độ chính xác hoặc độ mới của chính sách."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Có thể tuyển shop đã có website, chính sách công khai và người hỗ trợ."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "Cần tài liệu chính sách và câu hỏi đã ẩn dữ liệu cá nhân."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 2,
+          "reason": "Trả lời có căn cứ và biết dừng khi thiếu dữ liệu là rủi ro lõi."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Cần đồng bộ chính sách, chuyển nhân viên và theo dõi chi phí."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 1,
+          "reason": "Cần thử nhúng widget trên trang của shop và tránh xung đột giao diện."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Bảng 173 của Niên giám thống kê ghi nhận 56.386 doanh nghiệp bán lẻ, trừ ô tô, mô tô, xe máy và xe có động cơ khác, đang hoạt động có kết quả sản xuất kinh doanh tại 31/12/2023. Quy mô nền gồm cả nhà bán lẻ không vận hành website riêng và không tính hộ kinh doanh.",
+      "tam": "56.386 đơn vị nền × 8%–20% giả định có nhu cầu × 136,53 USD mỗi khách/năm. Giá là giả định để thử.",
+      "sam": "TAM × 100% phù hợp nhóm khách × 25% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 240 cơ hội đủ điều kiện trong SAM trong 12 tháng × 5%–10% giả định mua × 136,53 USD mỗi khách/năm, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · doanh nghiệp bán lẻ ngoài nhóm phương tiện cơ giới",
+        "populationBase": 56386,
+        "needShare": [
+          0.08,
+          0.2
+        ],
+        "eligibilityShare": 1,
+        "serviceableShare": 0.25,
+        "qualifiedProspects": 240,
+        "conversion": [
+          0.05,
+          0.1
+        ],
+        "price": 136.53,
+        "currency": "USD",
+        "oneTimePurchase": false
+      }
+    },
+    "sources": [
+      {
+        "sourceUrl": "https://www.nso.gov.vn/wp-content/uploads/2026/01/NG-TONG-CUC-2024_OKIN_Final.pdf#page=489",
+        "claim": "Bảng 173 đếm 56.386 doanh nghiệp ngành bán lẻ ngoài xe có động cơ tại cuối 2023.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://vcc.gov.vn/default.aspx?category_id=9343771e-96be-48b5-a35d-b8ea9bc1aa93&do=detail&id=8f42e869-85e2-4a33-9f1e-be933176b16d&page=news",
+        "claim": "Ủy ban Cạnh tranh Quốc gia dẫn số liệu Bộ Công Thương ước tính TMĐT Việt Nam năm 2024 đạt khoảng 25 tỷ USD.",
+        "label": "secondary",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://fchat.vn/price",
+        "claim": "Fchat công bố gói Chatbot 11,38 USD/tháng có live chat và chatbot.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://subiz.com.vn/vi/index.html",
+        "claim": "Subiz Cơ bản 151,98 USD/năm gồm cửa sổ chat website và bot kịch bản.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://subiz.com.vn/vi/index.html",
+        "claim": "Subiz niêm yết riêng gói Cơ bản có bot kịch bản và gói Nâng cao có chatbot AI. Giá Nâng cao quy đổi khoảng 298,10 USD/năm.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://subiz.com.vn/blog/du-lieu-huan-luyen-chatbot-ai/",
+        "claim": "Tài liệu hãng hướng dẫn nạp dữ liệu chính sách, giới hạn trả lời theo kho tri thức và chuyển hội thoại cho người thật.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Chatbot theo kịch bản và chatbot AI đã tách gói",
+          "detail": "Fchat công bố gói Chatbot có chatbot và live chat. Subiz liệt kê bot theo kịch bản ở gói Cơ bản và chatbot AI ở gói Nâng cao. Hai loại gói này tạo đối chứng cụ thể cho pilot: đo với giải pháp khách đang dùng, và thử một phương án AI sẵn có nếu khách có quyền truy cập."
+        },
+        {
+          "title": "Chất lượng chính sách là biến cần kiểm tra",
+          "detail": "Tài liệu Subiz hướng dẫn nạp trang chính sách, cấu hình bot chỉ trả lời theo kho tri thức và chuyển hội thoại cho người thật. Vì các chức năng đã có, pilot cần đo kết quả trên câu hỏi tiếng Việt có ngoại lệ, nhất là khi chính sách trên website vừa thay đổi."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "Fchat · vận hành hội thoại và mẫu trả lời",
+          "detail": "Gói Chatbot gộp live chat và chatbot cho ba nhân viên. Với shop đang dùng gói này, phương án cải thiện rẻ nhất có thể là cập nhật kịch bản trả lời và làm rõ bước chuyển người. Nên tính phương án đó vào chi phí và chất lượng đối chứng."
+        },
+        {
+          "title": "Subiz Cơ bản · gom hội thoại với bot theo kịch bản",
+          "detail": "Gói Cơ bản đưa chat website, bot kịch bản và nhiều kênh nhắn tin vào cùng hệ thống. Với câu hỏi ổn định và thường gặp, một kịch bản đủ rõ có thể đáp ứng tốt dù không cần truy xuất tài liệu theo từng câu."
+        },
+        {
+          "title": "Subiz Nâng cao · hỗ trợ theo kho tri thức",
+          "detail": "Khoảng 298,10 USD/năm theo giá niêm yết quy đổi. Gói Nâng cao bổ sung chatbot AI. Hướng dẫn của hãng có nạp tài liệu chính sách và chuyển cho người thật. Chưa kiểm nghiệm khả năng dẫn chứng chính xác, xử lý phiên bản chính sách và phân biệt điều kiện đổi trả của từng trường hợp."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Trả lời đổi trả có nguồn và phiên bản",
+          "evidence": "Subiz có thể nạp chính sách. Chưa có kết quả cho thấy đáp án thiếu nguồn hoặc dùng nhầm phiên bản thường xảy ra ở shop Việt Nam.",
+          "decision": "Dùng câu hỏi có ngoại lệ, rồi đổi một chính sách trong môi trường thử. Chấm riêng độ chính xác, liên kết nguồn và việc dùng đúng bản mới."
+        },
+        {
+          "title": "Chuyển người khi dữ kiện thiếu",
+          "evidence": "Live chat và chuyển cho người thật đã xuất hiện trong giải pháp nội địa.",
+          "decision": "Chỉ coi là giá trị gia tăng nếu nhân viên nhận được câu hỏi, lý do chuyển và thông tin đủ để xử lý mà không bắt khách kể lại."
+        },
+        {
+          "title": "Hộp thư đa kênh",
+          "evidence": "Fchat và Subiz đã bán nhiều chức năng quản lý hội thoại.",
+          "decision": "Dùng kênh hỗ trợ hiện có của shop trong pilot. Đo chất lượng phần trả lời chính sách trước khi thêm tích hợp."
+        }
+      ],
+      "economics": "Kịch bản năm đầu là 12–24 shop × 136,53 USD/năm = 1.638,36–3.276,72 USD giá trị hợp đồng gộp. Đây là giá trị theo giả định chuyển đổi. Số thu thực tế phụ thuộc thời điểm ký và kỳ thanh toán. Giả sử mỗi shop phát sinh 24 USD/năm chi phí xử lý hội thoại, cộng 30 phút thiết lập và 15 phút hỗ trợ mỗi tháng ở mức 12 USD/giờ. Chi phí trực tiếp là 66 USD/shop/năm và phần còn lại là 70,53 USD trước chi phí tìm khách, phí thanh toán và thuế. Pilot cần ghi số phút kỹ thuật và hỗ trợ thực tế, nhất là những lần chính sách thay đổi."
+    }
+  },
+  "cong-cu-tang-truong-mang-xa-hoi": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Một liên kết duyệt riêng có thể giảm nhầm phiên bản khi agency gửi bài qua Zalo. Báo cáo xem liệu khách có chịu đổi quy trình.",
+    "verdict": "validate",
+    "summary": "Thử đưa liên kết bản duyệt vào quy trình Zalo đang dùng. Mirkaat đã có duyệt qua liên kết, nên chỉ build nếu bài thử cho thấy cách này giảm thời gian duyệt, hạn chế nhầm phiên bản và có agency mua.",
+    "competitors": [
+      {
+        "name": "Mirkaat Việt Nam",
+        "price": "11,38 USD/tháng theo trang giới thiệu Việt Nam",
+        "angle": "Lên lịch đa nền tảng, giao diện tiếng Việt và múi giờ Việt Nam.",
+        "sourceUrl": "https://www.mirkaat.com/vi/social-media-scheduler/vietnam"
+      },
+      {
+        "name": "Postiz Standard",
+        "price": "29 USD/tháng",
+        "angle": "Mốc quốc tế cho quản lý mạng xã hội đa kênh, tối đa 5 kênh.",
+        "sourceUrl": "https://postiz.com/pricing"
+      }
+    ],
+    "demand": "Mirkaat có trang riêng cho Việt Nam niêm yết phần mềm lên lịch đa nền tảng bằng tiếng Việt. Postiz cung cấp gói theo số kênh. Sự hiện diện của đối thủ cho thấy có giải pháp thay thế, chưa xác nhận agency sẽ mua thêm công cụ duyệt nội dung riêng.",
+    "entry": "Bán quy trình duyệt nội dung tiếng Việt trên điện thoại cho agency đang gửi bản nháp qua Zalo: liên kết riêng tư, phiên bản, phản hồi và dấu thời gian duyệt. Đăng bài tiếp tục bằng công cụ agency đang sử dụng.",
+    "risks": "Khách có thể quay lại Zalo nếu mở liên kết bất tiện. Liên kết bị chuyển tiếp cũng có thể làm lộ bản nháp của thương hiệu.",
+    "validation": "Chạy thử nguyên mẫu duyệt nội dung có liên kết riêng tư song song với quy trình Zalo cho 40 bản nháp mới. Chỉ build nếu thời gian trung vị từ gửi đến duyệt giảm tối thiểu 25%, số lần gửi nhầm phiên bản giảm và tối thiểu 3 nhóm chuyển sang gói trả phí. Nếu duyệt nhanh hơn nhưng khách vẫn quay lại Zalo, thử mở bản duyệt từ tin nhắn trước khi thêm tính năng.",
+    "rejectedNumbers": "Tổng nhóm nền chỉ là đầu vào tham chiếu. Không dùng tổng này hoặc giá niêm yết của Mirkaat Việt Nam làm bằng chứng về số khách sẽ mua đề xuất.",
+    "gap": {
+      "scope": "Việt Nam · doanh nghiệp quảng cáo và nghiên cứu thị trường",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 1,
+          "reason": "Mirkaat có trang riêng cho Việt Nam niêm yết phần mềm lên lịch đa nền tảng bằng tiếng Việt. Postiz cung cấp gói theo số kênh. Sự hiện diện của đối thủ cho thấy có giải pháp thay thế, chưa xác nhận agency sẽ mua thêm công cụ duyệt nội dung riêng."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Mirkaat đã hỗ trợ duyệt qua liên kết. Chưa đo tần suất nhầm phiên bản hoặc lợi ích của quy trình mở từ Zalo ở agency Việt Nam."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Agency gửi bản nháp cho khách qua Zalo là nhóm cụ thể để chạy thử."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "Cần hỗ trợ ảnh và video với giới hạn tải hợp lý."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 1,
+          "reason": "Cần giữ đúng phiên bản đã duyệt và tránh truy cập trái phép."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 0,
+          "reason": "MVP duyệt riêng chưa cần kết nối API đăng bài."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 1,
+          "reason": "Cần luồng xem và duyệt trên điện thoại đủ nhanh để khách chịu dùng."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Niên giám thống kê ghi nhận 13.881 doanh nghiệp trong ngành quảng cáo và nghiên cứu thị trường tại 31/12/2023. Số nền gồm cả các đơn vị không quản lý mạng xã hội cho khách và không đếm freelancer hay nhóm nội bộ ngành khác.",
+      "tam": "13.881 đơn vị nền × 12%–25% giả định có nhu cầu × 113,7 USD mỗi khách/năm. Giá là giả định để thử.",
+      "sam": "TAM × 100% phù hợp nhóm khách × 30% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 200 cơ hội đủ điều kiện trong SAM trong 12 tháng × 6%–12% giả định mua × 113,7 USD mỗi khách/năm, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · doanh nghiệp quảng cáo và nghiên cứu thị trường",
+        "populationBase": 13881,
+        "needShare": [
+          0.12,
+          0.25
+        ],
+        "eligibilityShare": 1,
+        "serviceableShare": 0.3,
+        "qualifiedProspects": 200,
+        "conversion": [
+          0.06,
+          0.12
+        ],
+        "price": 113.7,
+        "currency": "USD",
+        "oneTimePurchase": false
+      }
+    },
+    "sources": [
+      {
+        "sourceUrl": "https://www.nso.gov.vn/wp-content/uploads/2026/01/NG-TONG-CUC-2024_OKIN_Final.pdf#page=491",
+        "claim": "Bảng 173 ghi nhận 13.881 doanh nghiệp trong ngành quảng cáo và nghiên cứu thị trường cuối 2023.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.mirkaat.com/vi/social-media-scheduler/vietnam",
+        "claim": "Trang Mirkaat Việt Nam công bố 11,38 USD/tháng và giao diện tiếng Việt.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://postiz.com/pricing",
+        "claim": "Postiz công bố Standard 29 USD/tháng cho 5 kênh.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://ir.vng.com.vn/vi/business-report/zalo-ai",
+        "claim": "Báo cáo thường niên VNG công bố Zalo đạt 79,6 triệu người dùng hoạt động hằng tháng vào cuối năm 2025. Chỉ số không đếm số agency mua công cụ duyệt.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.mirkaat.com/terms",
+        "claim": "Điều khoản Mirkaat mô tả phê duyệt qua liên kết riêng gửi qua email và lưu ý người có liên kết có thể thực hiện thao tác.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://help.planable.io/hc/en-us/articles/22581435847324-How-to-get-client-approval-for-content-in-Planable",
+        "claim": "Planable phân biệt liên kết công khai dành cho xem và phản hồi với phê duyệt chính thức bằng quyền Approver.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Có thể giữ Zalo làm điểm mở bản nháp",
+          "detail": "Báo cáo thường niên 2025 của VNG ghi nhận 79,6 triệu người dùng Zalo hoạt động hằng tháng vào cuối kỳ. Chỉ số này phản ánh quy mô kênh liên lạc. Pilot vẫn cần đo riêng số khách của agency sẵn lòng mở và duyệt một đường dẫn từ tin nhắn."
+        },
+        {
+          "title": "Duyệt qua liên kết đã có đối thủ trực tiếp",
+          "detail": "Điều khoản Mirkaat nêu rằng khách có thể duyệt hoặc góp ý từ liên kết riêng gửi qua email mà không cần tài khoản. Vì vậy, đề xuất cần chứng minh lợi ích từ cách mở qua Zalo và việc xác thực đúng bản duyệt, đồng thời so với sản phẩm đang bán."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "Mirkaat · lịch đăng tiếng Việt và cho khách duyệt",
+          "detail": "Mirkaat có giao diện tiếng Việt, lịch theo giờ Việt Nam và tài liệu mô tả duyệt qua liên kết riêng. Điều khoản hãng nói người có liên kết có thể duyệt. Muốn thuyết phục agency dùng thêm công cụ, pilot nên đo xem liên kết có cơ chế thu hồi và khóa theo phiên bản giúp giảm nhầm bản đến mức nào."
+        },
+        {
+          "title": "Postiz Standard · điều phối lịch đăng nhiều kênh",
+          "detail": "Gói Standard có năm kênh, lịch, đăng chéo và bình luận trên bài. Đây là đối chứng cho nhóm cần quản lý đăng bài. Sản phẩm hẹp nên xuất rõ bản đã duyệt để đội tiếp tục đưa vào lịch đang dùng."
+        },
+        {
+          "title": "Planable · phê duyệt gắn với quyền người dùng",
+          "detail": "Theo tài liệu Planable, khách xem và góp ý qua liên kết công khai mà không cần tài khoản. Phê duyệt chính thức yêu cầu tài khoản có quyền Approver. Đây là mốc để kiểm tra lựa chọn giữa thao tác nhanh và bằng chứng ai đã duyệt, với cùng một nhóm khách Việt Nam."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Bấm duyệt từ Zalo trên điện thoại",
+          "evidence": "Zalo có độ phủ lớn, và Mirkaat đã hỗ trợ duyệt qua liên kết. Chưa có dữ liệu về việc khách của agency Việt thích luồng mới hơn trao đổi trong chat.",
+          "decision": "Thử khách mở liên kết từ chính luồng chat đang dùng. Đo tỷ lệ mở, tỷ lệ duyệt và thời gian tới khi nhận phản hồi."
+        },
+        {
+          "title": "Chốt bản duyệt theo đúng phiên bản",
+          "evidence": "Planable có quy trình phân quyền. Điều khoản Mirkaat lưu ý người có liên kết riêng có thể duyệt.",
+          "decision": "Khóa quyết định cùng phiên bản và thời điểm. Kiểm tra tình huống đổi bản sau khi duyệt hoặc liên kết bị chuyển tiếp."
+        },
+        {
+          "title": "Lập lịch và đăng bài",
+          "evidence": "Mirkaat và Postiz đã bán công cụ lên lịch đa kênh.",
+          "decision": "Giữ công cụ đăng hiện có và đo xem luồng duyệt có giảm thời gian tổng thể hay chỉ chuyển việc sang bước khác."
+        }
+      ],
+      "economics": "Kịch bản năm đầu là 12–24 agency × 113,70 USD/năm = 1.364,40–2.728,80 USD giá trị hợp đồng gộp. Tiền thực thu phụ thuộc kỳ thanh toán. Giả sử hạ tầng tốn 2 USD/agency mỗi tháng và hỗ trợ mất 15 phút/tháng ở mức 12 USD/giờ. Chi phí trực tiếp là 60 USD/năm và phần còn lại là 53,70 USD/agency trước chi phí tìm khách, phí thanh toán và thuế. Nếu hỗ trợ tăng lên 30 phút/tháng, phần còn lại chỉ còn 17,70 USD. Pilot cần ghi cả số yêu cầu hỗ trợ do liên kết, thay đổi bản và quyền người duyệt."
+    }
+  },
+  "ai-tao-video-ngan": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Studio Việt Nam đã có công cụ cắt video và tạo phụ đề. Cơ hội hẹp là giao nhiều biến thể mà vẫn giữ đúng tên thương hiệu và nhịp cắt.",
+    "verdict": "validate",
+    "summary": "Thử dịch vụ cắt biến thể từ footage tiếng Việt đã được cấp quyền. Chỉ làm công cụ riêng khi biên tập viên tiết kiệm thời gian mà lỗi không tăng và studio đặt đợt tiếp theo. Công cụ dựng sẵn đã có nhiều tính năng tương tự.",
+    "competitors": [
+      {
+        "name": "CapCut Pro trên App Store Việt Nam",
+        "price": "8,45 USD/tháng theo mục mua trong ứng dụng",
+        "angle": "Bộ biên tập video tổng quát hỗ trợ tiếng Việt. Giá áp dụng theo kênh iOS.",
+        "sourceUrl": "https://apps.apple.com/vn/app/capcut-video-photo-editor/id1500855883"
+      },
+      {
+        "name": "AdSys Team",
+        "price": "Từ 1,9 USD/video cho luồng tự dựng",
+        "angle": "Dịch vụ trong nước nhận cảnh quay thô và trả bản nháp có phụ đề để chỉnh trước khi xuất. Giá công bố tính theo video.",
+        "sourceUrl": "https://adsysteam.com/dich-vu/edit-video-tu-dong"
+      }
+    ],
+    "demand": "CapCut có mục mua trả phí trên App Store Việt Nam. AdSys Team chào dịch vụ tự dựng video từ cảnh quay thô và niêm yết giá theo video. Đây là bằng chứng có giải pháp thay thế, chưa đo số studio gặp khó khi cắt clip tiếng Việt.",
+    "entry": "Thử cắt các clip dọc từ một video được cấp quyền, khóa từ điển tên sản phẩm và cho editor sửa phụ đề, điểm cắt trên màn hình duyệt. Hướng đến studio có nội dung tiếng Việt cần bàn giao nhiều biến thể.",
+    "risks": "Tên thương hiệu, tiếng địa phương và nhịp cắt có thể sai. Sửa lại nhiều lần hoặc lưu video nguồn quá lâu có thể triệt tiêu phần thời gian và chi phí tiết kiệm.",
+    "validation": "Chạy thử một bộ 30 video đã được cấp quyền, cho hai biên tập viên chấm mù bản cắt giữa quy trình hiện tại và nguyên mẫu với checklist lỗi phụ đề, lỗi tên thương hiệu và nhịp cắt. Chỉ build nếu cắt được ít nhất 30% thời gian chỉnh sửa ở mức lỗi không tăng và có 2 studio mua thêm một đợt biên tập. Nếu tiết kiệm thời gian nhưng lỗi tên sản phẩm tăng, giữ biên tập viên duyệt và thử riêng từ điển tên thương hiệu.",
+    "rejectedNumbers": "Tổng nhóm nền chỉ là đầu vào tham chiếu. Không dùng tổng này hoặc giá niêm yết của CapCut Pro trên App Store Việt Nam làm bằng chứng về số khách sẽ mua đề xuất.",
+    "gap": {
+      "scope": "Việt Nam · doanh nghiệp điện ảnh, truyền hình, ghi âm và âm nhạc",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 1,
+          "reason": "CapCut có mục mua trả phí trên App Store Việt Nam. AdSys Team chào dịch vụ tự dựng video từ cảnh quay thô và niêm yết giá theo video. Đây là bằng chứng có giải pháp thay thế, chưa đo số studio gặp khó khi cắt clip tiếng Việt."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Công cụ hiện tại đã cắt video và tạo phụ đề. Chưa so sánh lỗi tên thương hiệu trong bộ clip của studio."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Studio có đơn bàn giao nhiều biến thể là nhóm có thể tuyển thử."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "Cần clip được cấp quyền và bộ tên thương hiệu đã xác nhận."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 2,
+          "reason": "Chọn đoạn đúng nghĩa và chép đúng tên riêng khó kiểm chứng trước thử nghiệm."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Cần hàng đợi xử lý video, lưu tệp và kiểm soát chi phí xuất."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 1,
+          "reason": "Cần màn hình cho editor sửa phụ đề và điểm cắt trước khi xuất."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Bảng 173 của Niên giám thống kê ghi nhận 1.827 doanh nghiệp đang hoạt động có kết quả sản xuất kinh doanh trong ngành điện ảnh, sản xuất chương trình truyền hình, ghi âm và xuất bản âm nhạc tại 31/12/2023. Đây là mẫu nền gồm ngành rộng hơn sản xuất video ngắn, không bao phủ cá nhân sản xuất nội dung.",
+      "tam": "1.827 đơn vị nền × 10%–24% giả định có nhu cầu × 136,53 USD mỗi khách/năm. Giá là giả định để thử.",
+      "sam": "TAM × 100% phù hợp nhóm khách × 45% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 70 cơ hội đủ điều kiện trong SAM trong 12 tháng × 7%–14% giả định mua × 136,53 USD mỗi khách/năm, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · doanh nghiệp điện ảnh, truyền hình, ghi âm và âm nhạc",
+        "populationBase": 1827,
+        "needShare": [
+          0.1,
+          0.24
+        ],
+        "eligibilityShare": 1,
+        "serviceableShare": 0.45,
+        "qualifiedProspects": 70,
+        "conversion": [
+          0.07,
+          0.14
+        ],
+        "price": 136.53,
+        "currency": "USD",
+        "oneTimePurchase": false
+      }
+    },
+    "sources": [
+      {
+        "sourceUrl": "https://www.nso.gov.vn/wp-content/uploads/2026/01/NG-TONG-CUC-2024_OKIN_Final.pdf#page=490",
+        "claim": "Bảng 173 ghi nhận 1.827 doanh nghiệp trong ngành điện ảnh, truyền hình, ghi âm và âm nhạc cuối 2023.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://apps.apple.com/vn/app/capcut-video-photo-editor/id1500855883",
+        "claim": "CapCut công bố hỗ trợ tiếng Việt, mục mua trong ứng dụng niêm yết Pro Monthly Subscription 8,45 USD.",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "AdSys Team niêm yết dịch vụ tự dựng từ 1,9 USD/video, có bước chỉnh bản nháp trước khi xuất.",
+        "sourceUrl": "https://adsysteam.com/dich-vu/edit-video-tu-dong",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Trình dựng và dịch vụ nội địa đã có giá công khai",
+          "detail": "CapCut Pro có giá trên App Store Việt Nam. AdSys Team công bố giá dựng theo clip và cho sửa bản nháp trước khi xuất. Studio đã có cả công cụ tự làm và lựa chọn mua đầu ra."
+        },
+        {
+          "title": "Khâu duyệt có thể quyết định chi phí thật",
+          "detail": "Một bản cắt xong nhanh vẫn phải sửa nếu sai tên sản phẩm, thiếu đoạn ngữ cảnh hoặc nhịp cắt lệch brief. Pilot cần đo thời gian của biên tập viên tới bản được duyệt."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "CapCut Pro · trình dựng tổng quát",
+          "detail": "Người dựng có thể sửa trực tiếp và định hình từng phiên bản. Giá tham chiếu áp dụng trên iOS. Thử một công cụ hẹp cần đo giảm thao tác lặp trên cùng video gốc."
+        },
+        {
+          "title": "AdSys Team · dịch vụ theo clip",
+          "detail": "Khách gửi cảnh quay và nhận bản nháp có phụ đề để chỉnh trước khi xuất. Mức giá từ hãng tạo mốc so sánh dịch vụ. Cần đối chiếu phạm vi sửa, số biến thể và thời gian giao với pilot."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Giữ nguyên tên thương hiệu qua nhiều biến thể",
+          "evidence": "Hai lựa chọn đã có khâu phụ đề và chỉnh sửa. Chưa có đánh giá đối đầu về tên sản phẩm tiếng Việt.",
+          "decision": "Chấm mù trên video đã cấp quyền và kiểm riêng số lỗi tên thương hiệu."
+        },
+        {
+          "title": "Editor duyệt và sửa ngay",
+          "evidence": "AdSys đã cho chỉnh bản nháp. Khác biệt tiềm năng nằm ở thời gian từ nháp tới duyệt cho một studio cụ thể.",
+          "decision": "Đo thời gian chỉnh điểm cắt và sửa phụ đề thay vì số clip xuất được."
+        },
+        {
+          "title": "Tạo nội dung hoàn toàn từ đầu",
+          "evidence": "Thị trường đã có công cụ dựng rộng. Nhu cầu pilot là cắt footage đã cấp quyền.",
+          "decision": "Hoãn tạo cảnh mới, tập trung một loại video và một quy trình duyệt."
+        }
+      ],
+      "economics": "Năm đầu giả định tiếp cận 70 cơ hội, chuyển đổi 7–14% và thu 136,53 USD/khách/năm. Giá trị hợp đồng kỳ vọng khoảng 669–1.338 USD trước chi phí. Giả sử mỗi khách tốn 4 USD/tháng cho xử lý và lưu tệp, phần còn lại là 88,53 USD/khách/năm trước công biên tập và hỗ trợ. Đo chi phí theo số biến thể và phút video xuất, gồm các lượt phải chạy lại."
+    }
+  },
+  "ai-dem-calo-bang-anh": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Chụp ảnh giúp nhập bữa nhanh hơn nếu người dùng có thể sửa khẩu phần, dầu và nước sốt của món Việt trước khi lưu.",
+    "verdict": "validate",
+    "summary": "Thử nhật ký chụp ảnh món ăn luân phiên với cách nhập tay cho người trưởng thành đang tự ghi bữa. Chỉ xây dựng khi thời gian nhập nhanh hơn, tỷ lệ phải sửa sau lưu thấp và có người đặt trước, còn nếu người dùng vẫn bỏ ghi dù thao tác nhanh hơn thì dừng hướng này.",
+    "competitors": [
+      {
+        "name": "CaloAI",
+        "price": "5,67 USD/tháng hoặc 18,99 USD/năm",
+        "angle": "Nhận diện món từ ảnh và theo dõi dinh dưỡng. App Store không liệt kê tiếng Việt trong các ngôn ngữ.",
+        "sourceUrl": "https://apps.apple.com/vn/app/caloai-ai-calorie-counter/id6749605179"
+      },
+      {
+        "name": "Yazio",
+        "price": "Các SKU 12 tháng niêm yết 11,38–38,01 USD",
+        "angle": "Nhật ký ăn uống và gói Pro mua trong ứng dụng. Giá có thể phụ thuộc SKU.",
+        "sourceUrl": "https://apps.apple.com/vn/app/ai-calorie-counter-by-yazio/id946099227?platform=mac"
+      }
+    ],
+    "demand": "Viện Dinh dưỡng dẫn khảo sát STEPS 2021 ghi tỷ lệ thừa cân, béo phì ở người trưởng thành là 19,5%. Tỷ lệ này phản ánh bối cảnh dinh dưỡng. Hiện chưa có dữ liệu cho biết bao nhiêu người Việt ghi bữa bằng ảnh hoặc chấp nhận trả tiền. CaloAI và Yazio có gói trả phí niêm yết trên App Store Việt Nam.",
+    "entry": "Thử nhật ký ảnh cho người đã ghi bữa hằng ngày, ưu tiên món Việt thường gặp và cho sửa khẩu phần, dầu, nước sốt trước khi lưu. So với cách nhập tay trên chính bữa ăn của họ.",
+    "risks": "Ảnh thường không cho thấy lượng dầu, nước sốt hoặc nguyên liệu ẩn. Nếu người dùng phải sửa quá nhiều, lợi thế của chụp ảnh biến mất.",
+    "validation": "Cho 24 người trưởng thành đang ghi bữa dùng luân phiên bản ảnh và cách nhập tay trong 7 ngày. Build khi thời gian nhập trung vị giảm ít nhất 30%, tỷ lệ phải sửa lại sau lưu không quá 20% và ít nhất 5 người đặt trước gói 11,38 USD/năm. Nếu chỉ đạt thời gian, thu hẹp bộ món và thử lại. Nếu người dùng bỏ ghi dù thao tác nhanh hơn, dừng hướng này. Nếu nhập nhanh hơn nhưng phải sửa nhiều sau khi lưu, ưu tiên xác nhận khẩu phần trước khi mở rộng nhận diện món.",
+    "rejectedNumbers": "Tổng nhóm nền chỉ là đầu vào tham chiếu. Không dùng tổng này hoặc giá niêm yết của CaloAI làm bằng chứng về số khách sẽ mua đề xuất.",
+    "gap": {
+      "scope": "Việt Nam · người trưởng thành ghi bữa ăn",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 1,
+          "reason": "Viện Dinh dưỡng dẫn khảo sát STEPS 2021 ghi tỷ lệ thừa cân, béo phì ở người trưởng thành là 19,5%. Tỷ lệ này phản ánh bối cảnh dinh dưỡng. Hiện chưa có dữ liệu cho biết bao nhiêu người Việt ghi bữa bằng ảnh hoặc chấp nhận trả tiền. CaloAI và Yazio có gói trả phí niêm yết trên App Store Việt Nam."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Có ứng dụng chụp bữa ăn. Chưa có bài so sánh trên cùng bộ món Việt để xác định lỗi có tính lặp lại."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Người đã ghi bữa hằng ngày là nhóm thử cụ thể và có quy trình cũ để đối chiếu."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 2,
+          "reason": "Cần dữ liệu món Việt và định lượng tham chiếu có nguồn."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 2,
+          "reason": "Một ảnh khó suy ra khối lượng và nguyên liệu. Cần bước xác nhận trước khi tính."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Cần kết nối dữ liệu dinh dưỡng và giới hạn lưu ảnh."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 0,
+          "reason": "Có thể thử một luồng ghi ảnh và sửa nhanh trên điện thoại."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Điều tra dân số giữa kỳ 2024 ghi nhận 101.112.656 người, trong đó 67,4% từ 15–64 tuổi, tương đương khoảng 68,15 triệu. Đây là khung dân số tham chiếu có cả người dưới 18 tuổi. Tỷ lệ nhu cầu giả định chỉ xét người từ 18 tuổi đã ghi bữa ăn và muốn giảm thời gian nhập.",
+      "tam": "68.149.930 đơn vị nền × 0,2%–0,6% giả định có nhu cầu × 11,38 USD mỗi khách/năm. Giá là giả định để thử.",
+      "sam": "TAM × 100% phù hợp nhóm khách × 15% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 500 cơ hội đủ điều kiện trong SAM trong 12 tháng × 4%–8% giả định mua × 11,38 USD mỗi khách/năm, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · người trưởng thành ghi bữa ăn",
+        "populationBase": 68149930,
+        "needShare": [
+          0.002,
+          0.006
+        ],
+        "eligibilityShare": 1,
+        "serviceableShare": 0.15,
+        "qualifiedProspects": 500,
+        "conversion": [
+          0.04,
+          0.08
+        ],
+        "price": 11.38,
+        "currency": "USD",
+        "oneTimePurchase": false
+      }
+    },
+    "sources": [
+      {
+        "claim": "Điều tra giữa kỳ 2024 ghi dân số 101.112.656 và tỷ trọng 15–64 là 67,4%.",
+        "sourceUrl": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2025/01/thong-cao-bao-chi-ket-qua-dieu-tra-dan-so-va-nha-o-giua-ky-nam-2024/",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Viện Dinh dưỡng dẫn STEPS 2021 và tỷ lệ người trưởng thành có BMI từ 25 trở lên là 19,5%.",
+        "sourceUrl": "https://viendinhduong.vn/vi/proper-nutrition-and-health/nguoi-truong-thanh-19-59-tuoi/beo-phi-keo-theo-nhung-roi-loan-suc-khoe-nao-6b0ccef729f600b76c03a0c2",
+        "label": "secondary",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "CaloAI: 5,67 USD/tháng hoặc 18,99 USD/năm. Nhận diện món từ ảnh và theo dõi dinh dưỡng. App Store không liệt kê tiếng Việt trong các ngôn ngữ.",
+        "sourceUrl": "https://apps.apple.com/vn/app/caloai-ai-calorie-counter/id6749605179",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Yazio: Các SKU 12 tháng niêm yết 11,38–38,01 USD. Nhật ký ăn uống và gói Pro mua trong ứng dụng. Giá có thể phụ thuộc SKU.",
+        "sourceUrl": "https://apps.apple.com/vn/app/ai-calorie-counter-by-yazio/id946099227?platform=mac",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Tài liệu dinh dưỡng đăng tại Viện Dinh dưỡng có bảng thành phần một số thực phẩm thông dụng.",
+        "sourceUrl": "https://viendinhduong.vn/storage/app/uploads/public/2026/05/26/q_3958qbyt_huong_dan_dinh_duong_bua_an_hoc_uong.pdf#page=12",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Đã có dữ liệu tham chiếu cho nguyên liệu",
+          "detail": "Tài liệu dinh dưỡng đăng trên Viện Dinh dưỡng có bảng thành phần của một số thực phẩm thông dụng. Có thể dùng làm điểm khởi đầu khi lập danh mục nguyên liệu, còn khối lượng và cách chế biến của một suất ăn vẫn cần người dùng xác nhận."
+        },
+        {
+          "title": "Ngách khả thi hẹp hơn thị trường dinh dưỡng",
+          "detail": "Tỷ lệ BMI từ 25 trở lên cho biết bối cảnh sức khỏe, chưa cho biết ai đang ghi khẩu phần. Pilot chỉ tuyển người đã ghi bữa và có dữ liệu của tuần trước để đo chi phí chuyển từ luồng cũ."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "CaloAI · giảm thao tác nhập bữa",
+          "detail": "App Store mô tả nhận diện món từ ảnh và theo dõi dinh dưỡng. Người dùng đã có thể thử luồng bắt đầu bằng ảnh. Danh sách ngôn ngữ công khai không có tiếng Việt, nhưng cần thử trực tiếp bộ món Việt và bước sửa khẩu phần trước khi kết luận về chất lượng."
+        },
+        {
+          "title": "Yazio · nhật ký thay thế",
+          "detail": "Yazio có nhật ký ăn uống và gói mua trong ứng dụng. So với một app mới, người đang ghi bữa có thể ưu tiên việc tiếp tục dùng nhật ký cũ. Bài thử cần tính cả thời gian sửa và số bữa bị bỏ ghi, ngoài thời gian nhận diện."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Món Việt có khẩu phần linh hoạt",
+          "evidence": "Ảnh cung cấp hình ảnh món. Lượng dầu, nước sốt và phần đã ăn phải được hỏi thêm hoặc sửa tay.",
+          "decision": "Đo thời gian từ chụp tới lưu trên một bộ món thường gặp, có luôn bước xác nhận khẩu phần."
+        },
+        {
+          "title": "Sửa ngay khi ghi bữa",
+          "evidence": "CaloAI đã bắt đầu từ ảnh. Chưa có kết quả đối chiếu số bước sửa với người dùng Việt.",
+          "decision": "So tỷ lệ sửa sau lưu và số bữa bỏ ghi với cách nhập tay trong cùng một tuần."
+        },
+        {
+          "title": "Quản lý cân nặng trọn gói",
+          "evidence": "BMI và giá trên cửa hàng ứng dụng chưa cho thấy ai trả tiền cho một gói tổng hợp mới.",
+          "decision": "Giới hạn pilot ở ghi bữa. Đọc đặt trước sau khi đã thử trên bữa thật."
+        }
+      ],
+      "economics": "Kịch bản năm đầu có 500 cơ hội × 4–8% chuyển đổi × 11,38 USD/gói năm, tương đương khoảng 228–455 USD giá trị đặt mua gộp. Nếu giả sử chi phí biến đổi là 0,01 USD/ảnh và mỗi khách ghi một ảnh/ngày, riêng xử lý ảnh đã tốn khoảng 3,65 USD/khách/năm. Còn khoảng 7,73 USD để trang trải dữ liệu, hỗ trợ và phí khác. Đây là giả định chi phí, cần đo trên ảnh món Việt thật và quy định số lượt thử miễn phí."
+    }
+  },
+  "ai-lap-lich-du-lich": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Thử lịch cuối tuần Đà Nẵng–Hội An cho khách Việt đi tự túc, với thông tin đã kiểm tra và bản dùng được khi mất mạng.",
+    "verdict": "validate",
+    "summary": "Thử bán lịch Đà Nẵng–Hội An có phương án khi trời mưa và dùng offline, bởi công cụ miễn phí đã đủ để tạo danh sách địa điểm. Chỉ làm bản tự phục vụ nếu khách mua và dùng lịch trong chuyến thật.",
+    "competitors": [
+      {
+        "name": "Wanderlog",
+        "price": "Gói năm 26,6–76,07 USD theo SKU hiển thị",
+        "angle": "Bản miễn phí có lập lịch và bản đồ. App Store Việt Nam hiển thị nhiều giá Pro.",
+        "sourceUrl": "https://apps.apple.com/vn/app/wanderlog-travel-planner/id1476732439?platform=mac"
+      },
+      {
+        "name": "Trip.com AI Trip Planner",
+        "price": "Miễn phí cho tính năng lập lịch",
+        "angle": "Tạo hành trình có thể chỉnh sửa và liên kết đặt dịch vụ.",
+        "sourceUrl": "https://www.trip.com/ask/questions/ai-trip-planner.html"
+      }
+    ],
+    "demand": "Cục Du lịch Quốc gia Việt Nam ghi nhận khoảng 137 triệu lượt khách nội địa năm 2025. Có đối thủ công khai công cụ lên lịch miễn phí. Lượt khách chưa cho biết bao nhiêu nhóm tự túc có vấn đề với giờ mở cửa hoặc sẽ mua lịch trình.",
+    "entry": "Bán thử lịch trình tiếng Việt cho nhóm tự túc Đà Nẵng–Hội An cuối tuần. Tập trung thông tin đã kiểm tra theo ngày, lựa chọn khi trời mưa và bản gọn xem offline, thay vì tập trung sinh nhiều điểm tham quan.",
+    "risks": "Giờ mở cửa, thời tiết và phương tiện có thể thay đổi sát ngày. Chi phí kiểm tra lại từng lịch có thể vượt giá bán thấp.",
+    "validation": "Đặt hai phiên bản landing page cạnh bản lịch mẫu miễn phí, đo khách trả 2,25 USD để có lịch riêng và thực sự mở bản offline khi đi. Sau 200 lượt truy cập đủ điều kiện, build nếu có ít nhất 8 đơn và ít nhất 5 nhóm xác nhận đã dùng trong chuyến. Có đơn mà ít dùng thì sửa dữ liệu và kiểm tra lại. Dừng mô hình bán lịch nếu cả hai phiên bản đều dưới 2 đơn. Nếu khách mua nhưng ít mở bản offline trong chuyến đi, thử lại cách giao và mở lịch trước khi xây luồng tự phục vụ.",
+    "rejectedNumbers": "Tổng nhóm nền chỉ là đầu vào tham chiếu. Không dùng tổng này hoặc giá niêm yết của Wanderlog làm bằng chứng về số khách sẽ mua đề xuất.",
+    "gap": {
+      "scope": "Việt Nam · lượt du lịch nội địa",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 0,
+          "reason": "Nguồn thống kê mô tả quy mô nhóm nền. Chưa thấy tín hiệu trực tiếp về nhu cầu cho luồng trả phí này."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Có công cụ lên lịch miễn phí. Chưa chứng minh lịch ngoại tuyến địa phương giải quyết đủ vấn đề để khách mua."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Có thể tuyển nhóm đã có ngày đi và đang lên lịch tự túc."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "Cần kiểm tra giờ mở cửa và thời gian di chuyển từ nguồn địa phương."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 1,
+          "reason": "Cần tránh gợi ý hành trình vi phạm khung giờ hoặc thiếu phương án thay thế."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Cần cơ chế cập nhật tài liệu, điểm đến và ngày kiểm tra."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 0,
+          "reason": "Có thể giao bản xem offline trước khi build app."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Cục Du lịch Quốc gia Việt Nam công bố khoảng 137 triệu lượt khách nội địa trong năm 2025. Một người có thể phát sinh nhiều lượt và một nhóm có thể mua chung. Mô hình tính cơ hội mua theo lượt, giả định phần lượt đủ điều kiện đã lọc cả du lịch tự túc lẫn việc chỉ một người đại diện thanh toán.",
+      "tam": "137.000.000 đơn vị nền × 0,1%–0,4% giả định có nhu cầu × 2,25 USD mỗi giao dịch. Giá là giả định để thử.",
+      "sam": "TAM × 100% phù hợp nhóm khách × 10% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 400 cơ hội đủ điều kiện trong SAM trong 12 tháng × 4%–8% giả định mua × 2,25 USD mỗi giao dịch, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · lượt du lịch nội địa",
+        "populationBase": 137000000,
+        "needShare": [
+          0.001,
+          0.004
+        ],
+        "eligibilityShare": 1,
+        "serviceableShare": 0.1,
+        "qualifiedProspects": 400,
+        "conversion": [
+          0.04,
+          0.08
+        ],
+        "price": 2.25,
+        "currency": "USD",
+        "oneTimePurchase": true
+      }
+    },
+    "sources": [
+      {
+        "claim": "Cục Du lịch Quốc gia Việt Nam công bố khoảng 137 triệu lượt khách nội địa năm 2025.",
+        "sourceUrl": "https://vietnamtourism.gov.vn/printer/66328",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Wanderlog: Gói năm 26,6–76,07 USD theo SKU hiển thị. Bản miễn phí có lập lịch và bản đồ. App Store Việt Nam hiển thị nhiều giá Pro.",
+        "sourceUrl": "https://apps.apple.com/vn/app/wanderlog-travel-planner/id1476732439?platform=mac",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Trip.com AI Trip Planner: Miễn phí cho tính năng lập lịch. Tạo hành trình có thể chỉnh sửa và liên kết đặt dịch vụ.",
+        "sourceUrl": "https://www.trip.com/ask/questions/ai-trip-planner.html",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Cổng thông tin du lịch Đà Nẵng công bố giờ mở cửa và bảng giá vé của nhiều điểm tham quan.",
+        "sourceUrl": "https://danangfantasticity.com/en/tin-tuc/len-lich-kham-pha-da-nang-2026-cap-nhat-gia-ve-tham-quan-cac-diem-khu-du-lich",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Dữ liệu địa phương có thể đối chiếu",
+          "detail": "Cổng thông tin du lịch Đà Nẵng có bảng giá vé và giờ mở cửa cho nhiều điểm. Nội dung hữu ích để kiểm tra, nhưng lịch trình vẫn cần ghi ngày kiểm chứng, nhất là các điểm có giờ tham quan thay đổi."
+        },
+        {
+          "title": "Lượt khách khác với số chuyến có thể bán lịch",
+          "detail": "Số lượt nội địa toàn quốc chưa tách nhóm đi tự túc cuối tuần ở Đà Nẵng–Hội An. Kênh bán đầu tiên chỉ cần nhóm đã chốt ngày đi để đo mua và sử dụng."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "Wanderlog · bàn làm việc lên lịch",
+          "detail": "Bản miễn phí có lịch và bản đồ, nên khâu sắp xếp các điểm đã có lựa chọn. Bản mẫu nên so khả năng dùng ngay trong chuyến thật, gồm lịch đi bộ, cách mở ngoại tuyến và bước đổi lịch nếu trời mưa."
+        },
+        {
+          "title": "Trip.com · tạo lịch rồi đặt dịch vụ",
+          "detail": "Trip.com cho sửa hành trình tự động và nối sang luồng đặt dịch vụ. Điều cần kiểm chứng trước khi bán riêng là liệu khách trả cho công kiểm tra và sắp xếp tại chỗ, khi luồng gợi ý điểm đến đã miễn phí."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Lịch địa phương có ngày xác minh",
+          "evidence": "Nguồn địa phương ghi giờ và vé, nhưng dữ liệu niêm yết cần được rà lại trước ngày đi.",
+          "decision": "Thử một tuyến trong hai ngày, có ngày kiểm tra và lịch thay thế nếu có điểm đóng cửa."
+        },
+        {
+          "title": "Sử dụng ngoại tuyến trong chuyến đi",
+          "evidence": "Wanderlog đã có lịch và bản đồ. Chưa có dữ liệu cho thấy khách mua lịch mới chỉ để dùng ngoại tuyến.",
+          "decision": "Đo xác nhận sử dụng trong chuyến và hỏi họ đã dùng thông tin nào để đổi lộ trình."
+        },
+        {
+          "title": "Sinh lịch cho mọi tỉnh thành",
+          "evidence": "Đã có công cụ lập lịch miễn phí. Mở rộng điểm đến làm tăng chi phí kiểm tra thông tin.",
+          "decision": "Giữ một tuyến cho đến khi thấy mua lặp lại ở các nhóm khách mới."
+        }
+      ],
+      "economics": "Giả định 400 khách đủ điều kiện × 4–8% mua × 2,25 USD/lịch, năm đầu có 16–32 đơn, tương đương 36–72 USD doanh thu gộp. Với mức công giả định 6 USD/giờ, mỗi đơn 2,25 USD chỉ đủ trả khoảng 22 phút làm thủ công trước phí. Cần tách thời gian cập nhật lịch dùng chung khỏi thời gian cá nhân hóa mỗi đơn để quyết định liệu giá này có nuôi được quy trình."
+    }
+  },
+  "app-hoc-ngoai-ngu": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Bài luyện nói ngắn cho phỏng vấn thực tập là một cách thu hẹp ngách học tiếng Anh tới nhóm có mục tiêu gần và có thể đo được.",
+    "verdict": "validate",
+    "summary": "Thử gói luyện nói phỏng vấn thực tập qua các câu lạc bộ sinh viên, kết hợp chấm mù bản ghi âm đầu kỳ và cuối kỳ cùng việc đo tỷ lệ quay lại. Chỉ xây dựng khi sinh viên chủ động quay lại luyện tập và đặt trước phần tiếp theo, còn nếu ít người quay lại dù bài đã phù hợp thì dừng lại.",
+    "competitors": [
+      {
+        "name": "ELSA Speak",
+        "price": "60,5 USD/năm cho ELSA Premium",
+        "angle": "Luyện nói, phát âm và nhập vai hội thoại. Giá hiển thị trên App Store Việt Nam.",
+        "sourceUrl": "https://apps.apple.com/vn/app/elsa-speak-english-learning/id1083804886?platform=ipad"
+      },
+      {
+        "name": "Duolingo",
+        "price": "Super Duolingo có SKU 22,79–32,72 USD",
+        "angle": "Bản miễn phí và gói Super. Các SKU được trích không ghi kỳ hạn.",
+        "sourceUrl": "https://apps.apple.com/vn/app/duolingo-language-chess/id570060128"
+      }
+    ],
+    "demand": "Có gói trả phí luyện nói hoặc học ngoại ngữ trên App Store Việt Nam, từ những nhà cung cấp ELSA và Duolingo. Quy mô sinh viên gợi ý nhóm có thể tiếp cận qua câu lạc bộ hoặc trung tâm hướng nghiệp. Chưa có tỷ lệ công khai cho nhu cầu trả tiền luyện nói trước phỏng vấn thực tập.",
+    "entry": "Thử bài luyện nói tiếng Anh theo tình huống phỏng vấn thực tập, có câu mẫu do giảng viên hoặc người tuyển dụng duyệt và phản hồi dễ sửa. Tập trung vào mức dễ hiểu và nội dung câu trả lời.",
+    "risks": "Nhận dạng có thể chấm lệch giọng hoặc phản hồi thiếu nhất quán. Bài luyện chỉ dùng trong mùa tuyển thực tập cũng có thể khiến tỷ lệ quay lại thấp.",
+    "validation": "Tổ chức thử 14 ngày qua hai câu lạc bộ sinh viên. Chấm mù đoạn ghi âm đầu kỳ và cuối kỳ theo cùng một tình huống, rồi đo tỉ lệ tự quay lại trong tuần hai. Build nếu ít nhất 50% người hoàn thành tuần đầu quay lại luyện từ 3 buổi và ít nhất 4 người đặt trước. Nếu người học quay lại nhưng phản hồi sai làm giảm điểm dễ hiểu, sửa rubric và thử lại. Dừng nếu ít người quay lại dù bài phù hợp. Nếu hoàn thành buổi đầu nhưng ít người quay lại tuần hai, thử rút ngắn mỗi bài và đo lại số buổi.",
+    "rejectedNumbers": "Tổng nhóm nền chỉ là đầu vào tham chiếu. Không dùng tổng này hoặc giá niêm yết của ELSA Speak làm bằng chứng về số khách sẽ mua đề xuất.",
+    "gap": {
+      "scope": "Việt Nam · sinh viên đại học luyện nói tiếng Anh",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 1,
+          "reason": "Có gói trả phí luyện nói hoặc học ngoại ngữ trên App Store Việt Nam, từ những nhà cung cấp ELSA và Duolingo. Quy mô sinh viên gợi ý nhóm có thể tiếp cận qua câu lạc bộ hoặc trung tâm hướng nghiệp. Chưa có tỷ lệ công khai cho nhu cầu trả tiền luyện nói trước phỏng vấn thực tập."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Đã có app luyện phát âm và hội thoại. Chưa xác nhận họ thiếu phản hồi phù hợp phỏng vấn thực tập Việt Nam."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Có thể tuyển người chuẩn bị ứng tuyển qua câu lạc bộ và trung tâm hướng nghiệp."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "Cần bộ câu hỏi và ví dụ được người tuyển dụng hoặc giảng viên duyệt."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 2,
+          "reason": "Cần kiểm chứng phản hồi trên giọng của người học và với tiêu chí dễ hiểu."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Cần xử lý ghi âm, tùy chọn xóa và đo chi phí mỗi buổi."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 0,
+          "reason": "Có thể giao bài luyện ngắn trên web di động."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Bảng của Bộ Giáo dục và Đào tạo ghi quy mô 2.036.689 sinh viên đại học ở cột năm học 2022–2023, không bao gồm các trường khối an ninh, quốc phòng. Dùng mốc lịch sử này làm khung tham chiếu. Chỉ tính phần giả định có nhu cầu luyện nói tiếng Anh theo tình huống phỏng vấn thực tập.",
+      "tam": "2.036.689 đơn vị nền × 4%–12% giả định có nhu cầu × 15,18 USD mỗi khách/năm. Giá là giả định để thử.",
+      "sam": "TAM × 100% phù hợp nhóm khách × 20% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 300 cơ hội đủ điều kiện trong SAM trong 12 tháng × 4%–8% giả định mua × 15,18 USD mỗi khách/năm, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · sinh viên đại học luyện nói tiếng Anh",
+        "populationBase": 2036689,
+        "needShare": [
+          0.04,
+          0.12
+        ],
+        "eligibilityShare": 1,
+        "serviceableShare": 0.2,
+        "qualifiedProspects": 300,
+        "conversion": [
+          0.04,
+          0.08
+        ],
+        "price": 15.18,
+        "currency": "USD",
+        "oneTimePurchase": false
+      }
+    },
+    "sources": [
+      {
+        "claim": "Bảng số liệu giáo dục đại học của Bộ GD&ĐT ghi 2.036.689 sinh viên ở mốc năm học 2022–2023.",
+        "sourceUrl": "https://moet.gov.vn/content/tintuc/Lists/News/Attachments/10554/7-gd-dh-22-23.pdf#page=1",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "ELSA Speak: 60,5 USD/năm cho ELSA Premium. Luyện nói, phát âm và nhập vai hội thoại. Giá hiển thị trên App Store Việt Nam.",
+        "sourceUrl": "https://apps.apple.com/vn/app/elsa-speak-english-learning/id1083804886?platform=ipad",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Duolingo: Super Duolingo có SKU 22,79–32,72 USD. Bản miễn phí và gói Super. Các SKU được trích không ghi kỳ hạn.",
+        "sourceUrl": "https://apps.apple.com/vn/app/duolingo-language-chess/id570060128",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "UEH công bố hoạt động phỏng vấn thử 2026 cho sinh viên năm ba và năm tư, với góp ý từ chuyên gia tuyển dụng.",
+        "sourceUrl": "https://ueh.edu.vn/su-kien/hoat-dong-phong-van-thu-2026-%E2%80%9Cready4career-san-sang-cho-hanh-trinh-nghe-nghiep%E2%80%9D-77574?app=true",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Có điểm tiếp cận trước kỳ tuyển thực tập",
+          "detail": "UEH tổ chức phỏng vấn thử cho sinh viên năm ba và năm tư. Đây là ví dụ về kênh có thể tìm người luyện trước đợt ứng tuyển, chưa chứng minh sinh viên trả tiền cho app hoặc các buổi thử đều dùng tiếng Anh."
+        },
+        {
+          "title": "Mục tiêu có hạn chót và rủi ro quay lại thấp",
+          "detail": "Sinh viên có thể luyện nhiều ngay trước buổi phỏng vấn rồi ngừng. Một khóa ngắn có thể hợp với nhu cầu này hơn gói năm, nhưng cần đo hành vi mua và luyện lại trước khi thay mô hình định giá."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "ELSA Speak · luyện phát âm và đối thoại",
+          "detail": "ELSA đã cung cấp phản hồi phát âm và nhập vai. Một bài luyện phát âm chung có đối thủ sẵn. Bản thử cần chấm câu trả lời có đủ dẫn chứng và có đúng câu hỏi ở vai trò ứng tuyển hay không."
+        },
+        {
+          "title": "Duolingo · bài học theo nhịp đều",
+          "detail": "Duolingo có lựa chọn miễn phí và Super. Người mới có thể dùng app để luyện đều. Sản phẩm phỏng vấn cần được so theo khả năng hoàn thành câu trả lời trong một phiên giả lập và số buổi tự quay lại, ngoài số bài đã mở."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Góp ý theo vị trí thực tập",
+          "evidence": "Hoạt động phỏng vấn thử có thật trong trường. Chưa xác nhận sinh viên cần phản hồi tự động sau buổi đó.",
+          "decision": "Thử một vai trò, dùng tiêu chí do người tuyển dụng duyệt và chấm mù đầu kỳ–cuối kỳ."
+        },
+        {
+          "title": "Luyện phát âm tổng quát",
+          "evidence": "ELSA đã có phản hồi phát âm và hội thoại.",
+          "decision": "Dùng điểm dễ hiểu để hỗ trợ bài luyện phỏng vấn. Hoãn tính năng chấm phát âm toàn diện."
+        },
+        {
+          "title": "Bán lẻ theo mùa hay bán qua trường",
+          "evidence": "Một sự kiện tại trường gợi ý kênh tuyển người, chưa xác nhận trường có ngân sách.",
+          "decision": "Thử thanh toán từ sinh viên trước. Chỉ nghiên cứu hợp đồng theo lớp nếu có người phụ trách và mục đích sử dụng cụ thể."
+        }
+      ],
+      "economics": "Giả định 300 người đủ điều kiện × 4–8% mua × 15,18 USD/gói năm, tương đương 12–24 khách và khoảng 182–364 USD giá trị đặt mua gộp. Giả sử mỗi khách luyện 30 buổi, riêng phần giọng nói và xử lý ở mức 0,10 USD/buổi sẽ tốn 3 USD/khách. Các mức dùng và chi phí là giả định. Pilot cần ghi chi phí thực trên một bài hoàn tất trước khi mở gói có lượt luyện lớn."
+    }
+  },
+  "ai-viet-cv-tim-viec": {
+    "checkedAt": "2026-12-06",
+    "teaser": "Công cụ tạo CV đã có sẵn. Giá trị cần kiểm chứng là giúp ứng viên rà từng thay đổi theo một tin tuyển dụng thật mà vẫn giữ đúng kinh nghiệm.",
+    "verdict": "validate",
+    "summary": "Thử gói rà CV theo một tin tuyển dụng thật, vì các nền tảng tuyển dụng đã cung cấp công cụ tạo CV miễn phí. Chỉ tự động hóa khi ứng viên dùng bản đã sửa để nộp và có người trả tiền.",
+    "competitors": [
+      {
+        "name": "TopCV",
+        "price": "Tạo CV online miễn phí",
+        "angle": "Mẫu CV, chỉnh sửa trực tuyến và kết nối luồng ứng tuyển.",
+        "sourceUrl": "https://www.topcv.vn/cach-tao-cv-online-tren-topcv"
+      },
+      {
+        "name": "Vieclam24h",
+        "price": "Tài liệu công khai chưa ghi phí tính năng AI",
+        "angle": "Hướng dẫn chính thức mô tả AI hỗ trợ viết kinh nghiệm công việc và gợi ý câu hỏi phỏng vấn.",
+        "sourceUrl": "https://cdn1.vieclam24h.vn/pdf/default/2024/02/05/ai-assistant-tutorial_170711335788.pdf#page=1"
+      }
+    ],
+    "demand": "Cục Thống kê ghi khoảng 1,06 triệu người thất nghiệp trong độ tuổi lao động bình quân năm 2025. TopCV và Vieclam24h đã có quy trình tạo CV trực tuyến phục vụ ứng viên Việt Nam. Chưa biết bao nhiêu người cần đối chiếu CV với một tin tuyển dụng cụ thể và sẵn sàng trả thêm.",
+    "entry": "Thử gói rà một CV theo một tin tuyển dụng thật, đánh dấu chỗ nào có bằng chứng trong CV gốc, yêu cầu bổ sung ở chỗ còn thiếu và xuất bản cuối để ứng viên tự duyệt.",
+    "risks": "AI có thể thêm thành tích, kỹ năng hoặc số liệu người dùng chưa cung cấp. Chỉ một chi tiết sai cũng làm giảm giá trị bản rà và tăng rủi ro cho ứng viên.",
+    "validation": "Giao 20 cặp CV và tin tuyển dụng đã ẩn danh cho hai người tuyển dụng chấm mù giữa bản miễn phí sẵn có và bản rà theo từng yêu cầu. Build nếu bản mới được ưu tiên ở ít nhất 14 cặp, không thêm thông tin kinh nghiệm sai và có ít nhất 5 ứng viên trả 1,86 USD để dùng bản cuối. Nếu chỉ được đánh giá cao nhưng không bán được, thử lại cách đóng gói. Nếu lặp lại lỗi bịa kinh nghiệm, dừng tự động hóa. Nếu người chấm thích bản mới nhưng ứng viên chưa mua, thử gói rà cho đúng một nhóm vị trí trước khi mở rộng.",
+    "rejectedNumbers": "Tổng nhóm nền chỉ là đầu vào tham chiếu. Không dùng tổng này hoặc giá niêm yết của TopCV làm bằng chứng về số khách sẽ mua đề xuất.",
+    "gap": {
+      "scope": "Việt Nam · người thất nghiệp trong độ tuổi lao động",
+      "method": "0 nếu thiếu bằng chứng, 1 nếu chỉ có tín hiệu gián tiếp hoặc một trường hợp, 2 nếu có bằng chứng trực tiếp lặp lại ở đúng nhóm khách.",
+      "criteria": [
+        {
+          "name": "Tín hiệu nhu cầu",
+          "score": 0,
+          "reason": "Nguồn thống kê mô tả quy mô nhóm nền. Chưa thấy tín hiệu trực tiếp về nhu cầu cho luồng trả phí này."
+        },
+        {
+          "name": "Khoảng trống của giải pháp hiện tại",
+          "score": 0,
+          "reason": "Công cụ tạo CV đã có. Chưa đo chênh lệch chất lượng khi đối chiếu CV cụ thể với tin tuyển dụng."
+        },
+        {
+          "name": "Khả năng tiếp cận khách",
+          "score": 1,
+          "reason": "Có thể tuyển ứng viên có CV và vị trí đang chuẩn bị nộp."
+        },
+        {
+          "name": "Sẵn sàng trả tiền",
+          "score": 0,
+          "reason": "Chưa có kết quả đặt cọc hoặc pilot trả phí cho đề xuất này tại Việt Nam."
+        }
+      ]
+    },
+    "buildDifficulty": {
+      "scope": "Ước tính cho MVP mô tả trong báo cáo, với một người build.",
+      "method": "0 nếu dùng được thành phần sẵn có, 1 nếu cần tích hợp hoặc vận hành, 2 nếu có rủi ro kỹ thuật hoặc dữ liệu cốt lõi.",
+      "criteria": [
+        {
+          "name": "Dữ liệu đầu vào",
+          "score": 1,
+          "reason": "Cần CV, tin tuyển dụng và đồng ý xử lý dữ liệu cá nhân."
+        },
+        {
+          "name": "Chất lượng chức năng lõi",
+          "score": 2,
+          "reason": "Cần liên kết từng đề xuất với bằng chứng trong CV và phát hiện chi tiết bịa."
+        },
+        {
+          "name": "Tích hợp và vận hành",
+          "score": 1,
+          "reason": "Cần kiểm soát lưu trữ hồ sơ và hỗ trợ xóa bản nháp."
+        },
+        {
+          "name": "Triển khai cho người dùng",
+          "score": 0,
+          "reason": "Có thể giao bản đối chiếu và để ứng viên duyệt trước khi xuất."
+        }
+      ]
+    },
+    "sizing": {
+      "population": "Thông cáo lao động, việc làm của Cục Thống kê ghi bình quân khoảng 1,06 triệu người thất nghiệp trong độ tuổi lao động năm 2025. Đây là số tồn tại một thời điểm bình quân của năm, chưa phản ánh tổng số cá nhân tìm việc trong cả năm và bỏ qua nhóm đang có việc muốn chuyển việc.",
+      "tam": "1.060.000 đơn vị nền × 5%–15% giả định có nhu cầu × 1,86 USD mỗi giao dịch. Giá là giả định để thử.",
+      "sam": "TAM × 100% phù hợp nhóm khách × 20% phù hợp sản phẩm và kênh bán. Hai tỷ lệ là giả định.",
+      "som": "Tiếp cận 350 cơ hội đủ điều kiện trong SAM trong 12 tháng × 5%–10% giả định mua × 1,86 USD mỗi giao dịch, trước chi phí.",
+      "estimate": {
+        "scope": "Việt Nam · người thất nghiệp trong độ tuổi lao động",
+        "populationBase": 1060000,
+        "needShare": [
+          0.05,
+          0.15
+        ],
+        "eligibilityShare": 1,
+        "serviceableShare": 0.2,
+        "qualifiedProspects": 350,
+        "conversion": [
+          0.05,
+          0.1
+        ],
+        "price": 1.86,
+        "currency": "USD",
+        "oneTimePurchase": true
+      }
+    },
+    "sources": [
+      {
+        "claim": "Thông cáo Cục Thống kê ghi số người thất nghiệp trong độ tuổi lao động bình quân năm 2025 khoảng 1,06 triệu.",
+        "sourceUrl": "https://www.nso.gov.vn/wp-content/uploads/2026/01/Thong-cao-bao-chi-lao-dong-Q4-2025-1.pdf#page=10",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "TopCV: Tạo CV online miễn phí. Mẫu CV, chỉnh sửa trực tuyến và kết nối luồng ứng tuyển.",
+        "sourceUrl": "https://www.topcv.vn/cach-tao-cv-online-tren-topcv",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "Vieclam24h: Tài liệu công khai chưa ghi phí tính năng AI. Hướng dẫn chính thức mô tả AI hỗ trợ viết kinh nghiệm công việc và gợi ý câu hỏi phỏng vấn.",
+        "sourceUrl": "https://cdn1.vieclam24h.vn/pdf/default/2024/02/05/ai-assistant-tutorial_170711335788.pdf#page=1",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "sourceUrl": "https://www.vietcombank.com.vn/To-chuc/Trang-chu-DCTC/KHTC---Ti-gia---DCTC",
+        "claim": "Quy đổi giá niêm yết và giả định gốc theo tỷ giá bán Vietcombank lúc 23:00 ngày 05/12/2026, 26.280 VND cho 1 USD. Giá quy đổi làm tròn đến hai chữ số thập phân.",
+        "label": "confirmed",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "claim": "TopCV mô tả tính năng CV Scoring trong luồng tuyển dụng, dùng CV và yêu cầu vị trí để đánh giá mức độ liên quan.",
+        "sourceUrl": "https://tuyendung.topcv.vn/bai-viet/cv-scoring-danh-gia-cv/",
+        "label": "vendor-claimed",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "deepDive": {
+      "timing": [
+        {
+          "title": "Công cụ rà CV theo vị trí đã xuất hiện",
+          "detail": "TopCV mô tả CV Scoring dùng CV và mô tả công việc ở luồng tuyển dụng. Điều này cho thấy so khớp theo vị trí đã có trên thị trường, nhưng tài liệu phía nhà tuyển dụng không xác nhận ứng viên đang được rà từng câu trước khi nộp."
+        },
+        {
+          "title": "Số người thất nghiệp chỉ là đầu vào tham chiếu",
+          "detail": "Người có việc cũng có thể tìm vị trí mới, trong khi không phải mọi người thất nghiệp đều ứng tuyển bằng CV. Pilot chọn ứng viên đã có một tin tuyển dụng và một bản CV để có thể so hai bản thực tế."
+        }
+      ],
+      "teardown": [
+        {
+          "title": "TopCV · tạo hồ sơ và nối sang việc làm",
+          "detail": "Ứng viên đã có mẫu và trình sửa CV miễn phí. TopCV còn mô tả chấm điểm đối sánh hồ sơ ở luồng tuyển dụng. MVP cần cho ứng viên nhìn được câu nào trong bản sửa đang dùng thông tin nào do họ đã cung cấp."
+        },
+        {
+          "title": "Vieclam24h · hỗ trợ viết và chuẩn bị phỏng vấn",
+          "detail": "Hướng dẫn Vieclam24h mô tả AI hỗ trợ viết kinh nghiệm và gợi ý câu hỏi phỏng vấn. Tạo thêm câu chữ là tính năng có sẵn. Bước thử đặt trọng tâm vào việc lần ra nguồn cho từng tuyên bố và hỏi lại khi thiếu thông tin."
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "Soát từng yêu cầu với bằng chứng trong CV",
+          "evidence": "Các nền tảng đã có tạo CV, hỗ trợ viết và đối sánh. Chưa có thử nghiệm với ứng viên Việt về việc rà nguồn theo từng câu.",
+          "decision": "Chấm mù các bản CV đã ẩn danh. Loại mọi bản có kinh nghiệm được tự thêm."
+        },
+        {
+          "title": "Tạo mẫu CV hàng loạt",
+          "evidence": "TopCV đã có trình tạo miễn phí.",
+          "decision": "Dùng mẫu sẵn ở giai đoạn kiểm chứng. Dồn thời gian thử vào chất lượng đối chiếu với tin tuyển dụng."
+        },
+        {
+          "title": "Bán một lần theo hồ sơ cụ thể",
+          "evidence": "Chưa thấy mức sẵn sàng trả ở giá thử, nhất là khi giải pháp hiện tại có bản miễn phí.",
+          "decision": "Chào gói ở thời điểm đã có tin thật, đo tỷ lệ mua và việc ứng viên có dùng bản cuối để nộp."
+        }
+      ],
+      "economics": "Giả định 350 cơ hội × 5–10% mua × 1,86 USD/gói, tương đương khoảng 33–65 USD doanh thu gộp năm đầu (mô hình theo kỳ vọng, số đơn thực tế luôn là số nguyên). Với giả định công duyệt 6 USD/giờ, một đơn chỉ đủ trả khoảng 18 phút trước phí. Nên đo thời gian người duyệt phải sửa lỗi, thời gian xác nhận của ứng viên và số lần yêu cầu hoàn tiền trước khi quyết định tự động hóa."
+    }
+  }
+}
