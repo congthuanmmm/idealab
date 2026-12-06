@@ -20,7 +20,7 @@
         "Khái niệm ICP và câu định vị không chỉ áp dụng cho việc bán app ra thị trường. Ngay cả khi làm các công cụ nội bộ, khách hàng trong mơ của bạn chính là cấp trên hoặc đồng nghiệp. Bạn vẫn phải định vị rõ tool này làm gì và ai trong công ty sẽ dùng nó. Nếu bỏ qua, bạn rất dễ rơi vào bẫy tạo ra một phần mềm công nghệ phức tạp, nghe có vẻ hay nhưng cuối cùng không một ai sử dụng."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/cau-dinh-vi-1.webp",
+        "src": "/cam-nang-anh/thuat-ngu/cau-dinh-vi-1.webp",
         "alt": "Hình minh họa lập trình viên bối rối trước bảng trắng có quá nhiều loại người dùng khác nhau.",
         "caption": "Không xác định rõ chân dung khách hàng sẽ khiến bạn lạc lối khi viết định vị.",
         "width": 1376,
@@ -35,7 +35,7 @@
         "Cuối cùng, hãy mang câu định vị đi kiểm chứng thực tế. Đọc nó cho những người thuộc tệp khách hàng mục tiêu và xem họ có hiểu ngay lập tức không. Nếu họ nhăn mặt hoặc đặt câu hỏi ngược lại về chức năng, bạn cần quay lại sửa từ khóa. Một câu định vị thành công là khi người nghe gật đầu và biết ngay app này dùng để giải quyết vấn đề gì."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/cau-dinh-vi-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/cau-dinh-vi-2.webp",
         "alt": "Ảnh chụp màn hình trang chủ Notion thể hiện câu định vị sản phẩm ngắn gọn.",
         "caption": "Trang chủ Notion là một ví dụ điển hình về câu định vị tinh gọn, chỉ ra rõ chức năng cốt lõi.",
         "width": 1440,
@@ -92,7 +92,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/cau-dinh-vi-cover.webp",
+    "src": "/cam-nang-anh/thuat-ngu/cau-dinh-vi-cover.webp",
     "alt": "Mũi tên đỏ cắm trúng hồng tâm",
     "caption": "Thông điệp định vị cần đánh trúng ngay giá trị cốt lõi",
     "width": 1600,

@@ -13,7 +13,7 @@
         "Điều quan trọng nhất là thiết lập môi trường làm việc chuẩn. Khi bạn đã làm quen với Terminal (giao diện dòng lệnh) và biết cách giao tiếp với AI, bạn đã sẵn sàng để bắt đầu chế tạo. Sự thiếu hụt kiến thức lập trình truyền thống không còn là lý do để trì hoãn việc tự xây dựng công cụ cho riêng mình."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-1.webp",
+        "src": "/cam-nang-anh/hoi-dap/tu-build-hay-thue-saas-1.webp",
         "alt": "Trang chủ của công cụ lập trình AI Cursor",
         "caption": "Không cần biết code sâu, bạn vẫn tự làm được công cụ nội bộ nhờ AI.",
         "width": 1376,
@@ -36,7 +36,7 @@
         "Thuê phần mềm (subscription) mang lại sự tiện lợi tức thì nhưng tạo ra gánh nặng chi phí dài hạn. Ngược lại, việc tự xây dựng mang lại tài sản sở hữu thực sự. Những sản phẩm nội bộ này ban đầu giải quyết bài toán cá nhân, nhưng về sau hoàn toàn có thể trở thành sản phẩm chiến lược để thương mại hóa."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-2.webp",
+        "src": "/cam-nang-anh/hoi-dap/tu-build-hay-thue-saas-2.webp",
         "alt": "Biểu đồ tài chính và phân tích chi phí",
         "caption": "Chi phí duy trì và mức độ sử dụng là những yếu tố cốt lõi quyết định việc nên tự xây dựng hay đi thuê.",
         "width": 1376,
@@ -103,7 +103,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/tu-build-hay-thue-saas-cover-v3.webp",
+    "src": "/cam-nang-anh/hoi-dap/tu-build-hay-thue-saas-cover-v3.webp",
     "alt": "Ảnh minh hoạ: Nên tự build hay thuê phần mềm SaaS?",
     "caption": "Cây quyết định: tự build hay thuê SaaS theo chi phí và thời gian",
     "width": 1376,

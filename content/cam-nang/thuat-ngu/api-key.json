@@ -21,7 +21,7 @@
         "Ngược lại, secret key chính là mật khẩu đăng nhập ngân hàng. Bất cứ ai nắm được secret key đều có toàn quyền kiểm soát, thay đổi dữ liệu hoặc tiêu tiền trong tài khoản của bạn. Do đó, secret key bắt buộc phải được giấu kín ở phía backend (máy chủ) và tuyệt đối không được chia sẻ công khai. Lưu ý rằng không phải nền tảng nào cũng có cả hai loại khoá này, một số công cụ chỉ cung cấp duy nhất một secret key."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/api-key-1.webp",
+        "src": "/cam-nang-anh/thuat-ngu/api-key-1.webp",
         "alt": "Minh hoạ sự khác biệt giữa public key và secret key",
         "caption": "Public key có thể công khai, nhưng secret key phải giấu kín.",
         "width": 1376,
@@ -44,7 +44,7 @@
         "Đối với các dự án thực tế (production) có chứa dữ liệu người dùng hoặc liên quan đến tài chính, bạn phải dùng các lớp bảo mật cao hơn. Bạn nên lưu key trên các trình quản lý mật khẩu như 1Password hoặc các dịch vụ cloud như Vercel, GitHub Secrets, AWS. Khi dùng các công cụ này, mỗi lần AI Agent muốn lấy API key, hệ thống sẽ yêu cầu bạn xác thực bằng vân tay hoặc mật khẩu chủ."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/api-key-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/api-key-2.webp",
         "alt": "Giao diện lưu trữ API key an toàn trên Vercel",
         "caption": "Quản lý biến môi trường (Environment Variables) trên Vercel.",
         "width": 1440,
@@ -101,7 +101,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/api-key-cover.webp",
+    "src": "/cam-nang-anh/thuat-ngu/api-key-cover.webp",
     "alt": "Ổ khóa đồng thau cổ điển trên nền gỗ",
     "caption": "Bảo vệ dữ liệu hệ thống bằng các lớp khóa bảo mật",
     "width": 1600,

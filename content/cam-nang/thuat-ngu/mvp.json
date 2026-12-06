@@ -13,7 +13,7 @@
         "Nhà sáng lập mạng xã hội LinkedIn từng có một quan điểm rất nổi tiếng về việc ra mắt sản phẩm. Nếu phiên bản đầu tiên ra mắt mà bạn không cảm thấy xấu hổ về nó, thì bạn vẫn còn ra mắt quá chậm. Nguyên tắc cốt lõi là xây nhanh, ra mắt nhanh để kiểm chứng, thay vì tự code một mình và đoán mò nhu cầu của người dùng."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/mvp-1-v2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/mvp-1-v2.webp",
         "alt": "Minh hoạ sự khác biệt giữa việc xây dựng sản phẩm hoàn hảo và xây dựng MVP",
         "caption": "Đừng chờ hoàn hảo, hãy bắt đầu từ phiên bản cơ bản nhất giúp người dùng đi từ điểm A đến điểm B.",
         "width": 1376,
@@ -44,7 +44,7 @@
         "Từ ngày thứ tư đến ngày thứ bảy, mục tiêu của bạn là có được những đơn hàng đầu tiên. Việc có người lạ sẵn sàng quẹt thẻ trả tiền là minh chứng rõ ràng nhất cho thấy ý tưởng của bạn đã được xác thực (validate) thành công. Nếu sau 7 ngày không ai quan tâm hoặc không ai trả tiền, bạn có thể tự tin bỏ ý tưởng đó để làm cái mới mà không tiếc nuối."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/mvp-2-v2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/mvp-2-v2.webp",
         "alt": "Minh hoạ lịch trình 7 ngày từ lúc ra mắt đến khi có doanh thu đầu tiên",
         "caption": "Xác thực ý tưởng trong 7 ngày giúp bạn tiết kiệm hàng tháng trời code mù quáng.",
         "width": 1376,
@@ -95,7 +95,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/mvp-cover-v3.webp",
+    "src": "/cam-nang-anh/thuat-ngu/mvp-cover-v3.webp",
     "alt": "Ảnh minh hoạ: MVP là gì và vì sao nên ra mắt sớm",
     "caption": "Nhà sáng lập đưa bản mẫu đầu tiên cho người khác xem góp ý",
     "width": 1376,

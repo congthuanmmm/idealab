@@ -30,7 +30,7 @@
         "Cuối cùng, hãy sử dụng sức mạnh của hình ảnh để phản hồi. Nếu bạn phát hiện giao diện bị lệch, nút bấm sai vị trí hoặc màu sắc không đúng ý, đừng chỉ mô tả bằng chữ. Hãy chụp ảnh màn hình, khoanh đỏ vị trí cần sửa và gửi lại cho AI. Phản hồi bằng hình ảnh giúp AI hiểu vấn đề ngay lập tức và sửa lỗi chính xác hơn."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/kiem-tra-ket-qua-ai-1.webp",
+        "src": "/cam-nang-anh/hoi-dap/kiem-tra-ket-qua-ai-1.webp",
         "alt": "Giao diện tài liệu hướng dẫn sử dụng tính năng đọc hình ảnh của Claude AI",
         "caption": "Sử dụng ảnh chụp màn hình là cách hiệu quả nhất để phản hồi lỗi giao diện cho AI.",
         "width": 1440,
@@ -47,7 +47,7 @@
         "Trong trường hợp này, thay vì bắt AI làm lại từ đầu, hãy xác nhận phần đúng và chỉ ra phần sai. Bạn có thể nói: \"Chức năng xóa đã hoạt động tốt. Tuy nhiên, tôi muốn di chuyển nút xóa này sang cạnh tiêu đề bài viết và đổi thành màu đỏ\". Việc truy xuất ngược để tìm đúng điểm sai giúp AI sửa lỗi nhanh chóng mà không làm hỏng những phần đã hoạt động tốt."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/kiem-tra-ket-qua-ai-2-v2.webp",
+        "src": "/cam-nang-anh/hoi-dap/kiem-tra-ket-qua-ai-2-v2.webp",
         "alt": "Hình minh họa người dùng đang cầm kính lúp kiểm tra bản vẽ trong khi robot đang xây tường",
         "caption": "Bạn cần bóc tách rõ ràng giữa việc AI làm sai chức năng hay chỉ hiển thị sai thiết kế.",
         "width": 1376,
@@ -102,7 +102,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/kiem-tra-ket-qua-ai-cover-v3.webp",
+    "src": "/cam-nang-anh/hoi-dap/kiem-tra-ket-qua-ai-cover-v3.webp",
     "alt": "Ảnh minh hoạ: Không biết code thì kiểm tra kết quả AI làm thế nào?",
     "caption": "Danh sách test case đạt và lỗi cạnh bản xem trước của app",
     "width": 1376,

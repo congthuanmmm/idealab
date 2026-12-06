@@ -22,7 +22,7 @@ export default async function GroupPage({ params }: { params: Promise<{ group: s
     <>
       <Header />
       <main className="mx-auto max-w-5xl px-4 pb-16">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson([{ "@context": "https://schema.org", "@type": group === "thuat-ngu" ? "DefinedTermSet" : "CollectionPage", name: `${g.label} · ${MENU}`, description: g.intro }, crumbs([["IdeaLab", "/"], [MENU, "/cam-nang"], [g.label, `/cam-nang/${group}`]])]) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson([{ "@context": "https://schema.org", "@type": group === "thuat-ngu" ? "DefinedTermSet" : "CollectionPage", name: `${g.label} · ${MENU}`, description: g.intro }, crumbs([["Ngach.app", "/"], [MENU, "/cam-nang"], [g.label, `/cam-nang/${group}`]])]) }} />
         <h1 className="text-gradient mt-6 text-3xl font-bold">{g.label}</h1>
         <p className="mt-3 max-w-2xl text-muted">{g.intro}</p>
         <EntryList items={entries(group)} />

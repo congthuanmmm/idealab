@@ -15,7 +15,7 @@ export default function CamNangIndex() {
     <>
       <Header />
       <main className="mx-auto max-w-5xl px-4 pb-16">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson([{ "@context": "https://schema.org", "@type": "CollectionPage", name: MENU, description: metadata.description }, crumbs([["IdeaLab", "/"], [MENU, "/cam-nang"]])]) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson([{ "@context": "https://schema.org", "@type": "CollectionPage", name: MENU, description: metadata.description }, crumbs([["Ngach.app", "/"], [MENU, "/cam-nang"]])]) }} />
         <h1 className="text-gradient mt-6 text-3xl font-bold sm:text-4xl">{MENU}</h1>
         <p className="mt-3 max-w-2xl text-muted">{metadata.description}</p>
         {GROUP_KEYS.map((g) => entries(g).length ? (

@@ -19,7 +19,7 @@
         "Trong mô hình này, Đội A có nhiệm vụ phân tích sâu vào sản phẩm gốc. Họ sẽ đăng ký dùng thử, quét toàn bộ giao diện người dùng, bóc tách các API và viết ra một bản đặc tả sản phẩm (Spec) cực kỳ chi tiết. Sau đó, bản Spec này sẽ được chuyển giao cho Đội B. Đội B là những kỹ sư lập trình sẽ nhận bản Spec này để bắt đầu viết code. Điều kiện bắt buộc mang tính pháp lý là Đội B chưa từng dùng thử, thậm chí chưa từng nhìn thấy sản phẩm gốc trước đó. Nhờ sự cô lập hoàn toàn này, sản phẩm mới được tạo ra đảm bảo tính hợp pháp vì không hề có sự sao chép mã nguồn trực tiếp."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/teardown-1-v2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/teardown-1-v2.webp",
         "alt": "Hai đội lập trình viên bị ngăn cách bởi bức tường trong phương pháp Clean room",
         "caption": "Mô hình hai đội tách biệt trong phương pháp Clean Room đảm bảo tính hợp pháp.",
         "width": 1376,
@@ -33,7 +33,7 @@
         "Tiếp theo, hệ thống AI sẽ tiến hành quét sâu vào kiến trúc phần mềm để tìm ra các API endpoint và tech stack mà đối thủ đang sử dụng. Từ những dữ liệu thô thu thập được, AI Agent đóng vai Đội A sẽ tổng hợp và chuẩn hóa thành một bản Spec kỹ thuật chuyên nghiệp. Ở bước cuối cùng, một AI Agent hoàn toàn mới đóng vai Đội B sẽ được khởi tạo. AI này chỉ đọc bản Spec vừa được tạo ra để lập trình, lên khung kiến trúc và hoàn thiện sản phẩm mà không hề có bất kỳ ngữ cảnh nào về sản phẩm gốc ban đầu."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/teardown-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/teardown-2.webp",
         "alt": "Giao diện Chrome DevTools dùng để phân tích network và API",
         "caption": "Sử dụng DevTools để bóc tách API endpoint của sản phẩm đối thủ.",
         "width": 1440,
@@ -92,7 +92,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/teardown-cover.webp",
+    "src": "/cam-nang-anh/thuat-ngu/teardown-cover.webp",
     "alt": "Các linh kiện của một chiếc đồng hồ cơ bị tháo rời",
     "caption": "Phân rã cấu trúc để thấu hiểu kỹ thuật cốt lõi bên trong",
     "width": 1600,

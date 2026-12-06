@@ -21,7 +21,7 @@
         "Khi một AI Agent đi cào dữ liệu (crawl) để tìm câu trả lời cho người dùng, nó sẽ ưu tiên tìm đến file llms.txt đầu tiên. Nếu file này được trình bày rõ ràng, AI sẽ hiểu chính xác sản phẩm của bạn đang giải quyết vấn đề gì, từ đó tự tin đề xuất nó cho người dùng cuối."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/geo-llms-txt-1.webp",
+        "src": "/cam-nang-anh/thuat-ngu/geo-llms-txt-1.webp",
         "alt": "Minh họa robot AI đang đọc file text",
         "caption": "AI ưu tiên đọc văn bản thuần túy thay vì giao diện đồ họa phức tạp.",
         "width": 1376,
@@ -36,7 +36,7 @@
         "Hệ thống tự sinh này sẽ trích xuất các thay đổi mới nhất và đồng thời tạo ra ba đầu ra: tài liệu kỹ thuật định dạng Markdown, file robots.txt và file llms.txt. Cách làm này đảm bảo AI luôn nhận được dữ liệu mới nhất, phản ánh đúng 100% sự thật từ code base mà không tốn thêm công sức bảo trì."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/geo-llms-txt-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/geo-llms-txt-2.webp",
         "alt": "Minh họa dây chuyền tự động tạo file tài liệu cho AI",
         "caption": "Hệ thống tự sinh giúp cập nhật dữ liệu cho AI hoàn toàn tự động từ mã nguồn.",
         "width": 1376,
@@ -98,7 +98,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/geo-llms-txt-cover.webp",
+    "src": "/cam-nang-anh/thuat-ngu/geo-llms-txt-cover.webp",
     "alt": "Tủ gỗ đựng thẻ chỉ mục trong thư viện",
     "caption": "Sắp xếp dữ liệu gọn gàng để hệ thống máy học dễ dàng đọc hiểu",
     "width": 1600,

@@ -13,7 +13,7 @@
         "Đặc biệt, mô hình này ngăn cản khả năng mở rộng mạng lưới tiếp thị liên kết (affiliate). Bạn không thể xây dựng chương trình affiliate nếu không có hệ thống ghi nhận tự động. Chừng nào đơn hàng còn phải chốt bằng tay, khách hàng không tự động mua và hàng không tự động giao, thì việc hợp tác phân phối sẽ không thể tồn tại."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/tu-dong-hoa-thanh-toan-1-v2.webp",
+        "src": "/cam-nang-anh/huong-dan/tu-dong-hoa-thanh-toan-1-v2.webp",
         "alt": "Minh họa hệ thống tự động xử lý đơn hàng",
         "caption": "Hệ thống tự động xử lý đơn hàng giúp loại bỏ nút thắt vận hành thủ công.",
         "width": 1376,
@@ -36,7 +36,7 @@
         "Hướng thứ hai là mở pháp nhân doanh nghiệp tại Mỹ để sử dụng trực tiếp Stripe. Cách này giúp kiểm soát dòng tiền linh hoạt hơn và phí giao dịch tối ưu hơn, nhưng thủ tục pháp lý và duy trì khá phức tạp. Tùy vào quy mô và thị trường mục tiêu, bạn có thể chọn mở một hoặc nhiều cổng thanh toán để không bỏ lỡ khách hàng."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/tu-dong-hoa-thanh-toan-2.webp",
+        "src": "/cam-nang-anh/huong-dan/tu-dong-hoa-thanh-toan-2.webp",
         "alt": "Giao diện trang chủ cổng thanh toán SePay",
         "caption": "SePay là một trong những giải pháp cung cấp API tự động đối soát chuyển khoản ngân hàng tại Việt Nam.",
         "width": 1440,
@@ -101,7 +101,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/tu-dong-hoa-thanh-toan-cover.webp",
+    "src": "/cam-nang-anh/huong-dan/tu-dong-hoa-thanh-toan-cover.webp",
     "alt": "Máy bán hàng tự động phong cách Nhật Bản hoài cổ",
     "caption": "Thiết lập luồng giao dịch tự động để bán hàng không cần túc trực",
     "width": 1600,

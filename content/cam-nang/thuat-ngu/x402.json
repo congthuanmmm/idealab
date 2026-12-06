@@ -21,7 +21,7 @@
         "Điều này giống như việc bạn có thể bán lẻ một đơn vị dữ liệu cực nhỏ thay vì bắt khách hàng mua cả gói lớn. Nếu AI Agent chỉ cần trích xuất một dòng dữ liệu hoặc gọi một API duy nhất, hệ thống vẫn có thể trừ tiền chính xác cho lượng tài nguyên đó mà không lo ngại về chi phí xử lý giao dịch."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/x402-1-v2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/x402-1-v2.webp",
         "alt": "Robot AI đưa đồng xu kỹ thuật số vào máy chủ API tự động",
         "caption": "AI Agent tự động thanh toán các khoản phí siêu nhỏ qua API.",
         "width": 1376,
@@ -52,7 +52,7 @@
         "Ngay cả khi sản phẩm của bạn chưa phải là giải pháp đứng đầu thị trường, sự tiện lợi trong khâu thanh toán bằng máy móc sẽ giúp bạn giành được đơn hàng. Hàng loạt tập đoàn công nghệ và tài chính lớn đều đang hậu thuẫn mạnh mẽ cho xu hướng này."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/x402-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/x402-2.webp",
         "alt": "Trang tài liệu kỹ thuật của giao thức thanh toán x402",
         "caption": "Tài liệu kỹ thuật về chuẩn thanh toán x402 dành cho máy móc và AI Agent.",
         "width": 1440,
@@ -101,7 +101,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/x402-cover-v2.webp",
+    "src": "/cam-nang-anh/thuat-ngu/x402-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Giao thức x402: Thanh toán tự động cho AI Agent",
     "caption": "Giao thức thanh toán vi mô dành riêng cho các giao dịch máy móc",
     "width": 1376,

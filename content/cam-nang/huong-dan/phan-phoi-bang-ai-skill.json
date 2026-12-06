@@ -19,7 +19,7 @@
         "Cấu trúc của một plugin phân phối chuẩn thường gồm hai phần cốt lõi: cổng kết nối MCP (Model Context Protocol) để giao tiếp dữ liệu và hệ thống AI Skill để hướng dẫn quy trình. Skill không chỉ giúp AI vận hành công cụ hiệu quả hơn mà còn đóng vai trò lan truyền thương hiệu. Khi AI thực thi đúng quy trình đã đóng gói, nó tạo ra một luồng traffic chất lượng đổ thẳng về trang web chính của bạn một cách hoàn toàn tự động."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/phan-phoi-bang-ai-skill-1.webp",
+        "src": "/cam-nang-anh/huong-dan/phan-phoi-bang-ai-skill-1.webp",
         "alt": "Giao diện trang khám phá mã nguồn mở của GitHub.",
         "caption": "GitHub là một trong những nền tảng lý tưởng để lưu trữ và phân phối AI Skill công khai.",
         "width": 1440,
@@ -42,7 +42,7 @@
         "Mô hình sản phẩm lý tưởng dành cho người làm app sẽ gồm ba lớp đồng tâm. Lớp lõi trong cùng là sản phẩm phần mềm chính. Lớp thứ hai là cổng kết nối MCP và các AI Skill. Lớp vỏ ngoài cùng, cũng là giao diện tiếp xúc trực tiếp với người dùng, chính là một AI Agent hoàn chỉnh. Đưa Agent này lên các chợ ứng dụng (marketplace) là cách nhanh nhất để phân phối sản phẩm lõi đến hàng triệu người dùng trên toàn cầu."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/phan-phoi-bang-ai-skill-2-v2.webp",
+        "src": "/cam-nang-anh/huong-dan/phan-phoi-bang-ai-skill-2-v2.webp",
         "alt": "Minh họa AI Agent đóng vai trò như lớp vỏ bọc phân phối sản phẩm phần mềm lõi.",
         "caption": "Mô hình 3 lớp biến sản phẩm lõi thành một AI Agent hoàn chỉnh để tiếp cận người dùng.",
         "width": 1376,
@@ -96,7 +96,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/phan-phoi-bang-ai-skill-cover-v2.webp",
+    "src": "/cam-nang-anh/huong-dan/phan-phoi-bang-ai-skill-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Dùng AI Skill làm kênh phân phối",
     "caption": "Phân phối giá trị sản phẩm thông qua các quy trình đóng gói sẵn",
     "width": 1376,

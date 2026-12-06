@@ -21,7 +21,7 @@
         "Lúc này, việc chuyển đổi các thông tin kỹ thuật phức tạp thành hình ảnh là giải pháp tối ưu nhất. Bằng cách yêu cầu AI vẽ mọi thứ ra thành sơ đồ kiến trúc, bạn ép nó phải tư duy theo một luồng liền mạch. Nhờ đó, bạn đóng vai trò là người tổng công trình sư kiểm duyệt kiến trúc, nhìn vào sơ đồ để phát hiện điểm bất hợp lý và chỉ đạo AI đi đúng hướng."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/architecture-diagram-1.webp",
+        "src": "/cam-nang-anh/thuat-ngu/architecture-diagram-1.webp",
         "alt": "Minh hoạ lập trình viên và AI đang gỡ rối logic bằng cách vẽ sơ đồ",
         "caption": "AI có thể viết code rất nhanh nhưng dễ bị rối logic, việc vẽ sơ đồ giúp gỡ rối hệ thống hiệu quả.",
         "width": 1376,
@@ -44,7 +44,7 @@
         "Hầu hết các AI hiện nay đều hỗ trợ tạo sơ đồ trực tiếp trong khung chat thông qua các ngôn ngữ như Mermaid.js. Bạn hãy dành thời gian để nghiên cứu, đọc hiểu và đối chiếu sơ đồ này với ý tưởng ban đầu. Đây chính là quá trình tự học hiệu quả nhất, giúp bạn thực sự làm chủ hệ thống do AI tạo ra thay vì chỉ biết copy và paste code một cách máy móc."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/architecture-diagram-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/architecture-diagram-2.webp",
         "alt": "Ảnh chụp màn hình tài liệu hướng dẫn vẽ sơ đồ flowchart bằng Mermaid JS",
         "caption": "Các công cụ AI hiện nay thường sử dụng cú pháp Mermaid để hiển thị sơ đồ kiến trúc trực tiếp trong khung chat.",
         "width": 1440,
@@ -100,7 +100,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/architecture-diagram-cover.webp",
+    "src": "/cam-nang-anh/thuat-ngu/architecture-diagram-cover.webp",
     "alt": "Sơ đồ tư duy nhiều màu sắc trên bảng trắng",
     "caption": "Hình ảnh hóa luồng hoạt động giúp dễ dàng phát hiện lỗ hổng",
     "width": 1280,

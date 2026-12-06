@@ -21,7 +21,7 @@
         "Chính những trải nghiệm thực tế này là nguyên liệu quý giá nhất để định hướng sản phẩm. Bạn không cần cạnh tranh với các tập đoàn công nghệ lớn. Chỉ cần tập trung giải quyết những điểm vô lý trong quy trình làm việc của chính ngành nghề mình, bạn đã có một ngách sản phẩm tiềm năng."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/khong-biet-code-lam-app-duoc-khong-1-v2.webp",
+        "src": "/cam-nang-anh/hoi-dap/khong-biet-code-lam-app-duoc-khong-1-v2.webp",
         "alt": "Minh hoạ người làm kinh doanh chỉ đạo robot viết code tạo ứng dụng",
         "caption": "Chuyên môn ngành giúp bạn định hướng, còn AI sẽ lo phần thực thi kỹ thuật.",
         "width": 1376,
@@ -52,7 +52,7 @@
         "Đừng hoàn toàn tin tưởng vào dữ liệu AI tự sinh ra. Nếu AI tính toán chi phí máy chủ, hãy đối chiếu trực tiếp với tài liệu hoặc bảng giá chính thức của nhà cung cấp. Khi phát hiện giao diện bị lệch hoặc lỗi logic, bạn chỉ cần chụp ảnh màn hình, khoanh đỏ chỗ sai và gửi lại để AI tự động sửa."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/khong-biet-code-lam-app-duoc-khong-2.webp",
+        "src": "/cam-nang-anh/hoi-dap/khong-biet-code-lam-app-duoc-khong-2.webp",
         "alt": "Ảnh chụp màn hình trang bảng giá của nền tảng Supabase",
         "caption": "Luôn đối chiếu cách AI tính toán với bảng giá và tài liệu chính thức từ nhà cung cấp.",
         "width": 1440,
@@ -102,7 +102,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/khong-biet-code-lam-app-duoc-khong-cover-v3.webp",
+    "src": "/cam-nang-anh/hoi-dap/khong-biet-code-lam-app-duoc-khong-cover-v3.webp",
     "alt": "Ảnh minh hoạ: Không biết code có tự làm app được không?",
     "caption": "Chủ cửa hàng tự làm app trên laptop cùng AI",
     "width": 1376,

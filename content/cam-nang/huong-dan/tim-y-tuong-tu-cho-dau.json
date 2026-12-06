@@ -21,7 +21,7 @@
         "Khi vấn đề được gọi tên cụ thể, bạn mới có thể viết ra một bản mô tả sản phẩm (spec) rõ ràng. Bản spec này chính là cầu nối để AI hiểu đúng bài toán và bắt đầu thiết kế hệ thống, viết code tạo ra sản phẩm khả thi tối thiểu (MVP)."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/tim-y-tuong-tu-cho-dau-1-v2.webp",
+        "src": "/cam-nang-anh/huong-dan/tim-y-tuong-tu-cho-dau-1-v2.webp",
         "alt": "Minh hoạ người dùng làm chủ AI",
         "caption": "Bạn phải là người định nghĩa rõ vấn đề để điều khiển AI, thay vì bị AI dẫn dắt.",
         "width": 1376,
@@ -44,7 +44,7 @@
         "Việc tự tạo một công cụ để thay thế các gói cước đắt đỏ này sẽ giúp bạn tiết kiệm hàng nghìn USD mỗi năm. Hơn thế nữa, khi bạn giải quyết được điểm bất hợp lý về giá cho chính mình, bạn hoàn toàn có thể đóng gói công cụ đó để bán cho những người có cùng nỗi đau."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/tim-y-tuong-tu-cho-dau-2.webp",
+        "src": "/cam-nang-anh/huong-dan/tim-y-tuong-tu-cho-dau-2.webp",
         "alt": "Giao diện trang Product Hunt chuyên tổng hợp sản phẩm phần mềm",
         "caption": "Nghiên cứu các sản phẩm hiện có trên thị trường để tìm ra điểm yếu hoặc mức giá vô lý.",
         "width": 1440,
@@ -101,7 +101,7 @@
     "cong-cu-tang-truong-mang-xa-hoi"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/tim-y-tuong-tu-cho-dau-cover-v2.webp",
+    "src": "/cam-nang-anh/huong-dan/tim-y-tuong-tu-cho-dau-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Tìm ý tưởng app từ chỗ đau hằng ngày: khung 4 bước",
     "caption": "Ý tưởng tuyệt vời thường bắt nguồn từ những rắc rối đời thường",
     "width": 1376,

@@ -22,7 +22,7 @@
         "Nguyên tắc cuối cùng: Khi đã nghi ngờ lộ key, phải xử lý ngay lập tức. Nếu bạn lỡ tay dán key vào khung chat hoặc đẩy nhầm lên GitHub, việc xóa dòng chat hay xóa file là vô nghĩa. Bạn phải truy cập ngay vào trang quản trị của dịch vụ cung cấp, tiến hành thu hồi (revoke), xóa bỏ key cũ và xoay vòng (rotate) để tạo key mới."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/bao-mat-api-key-voi-ai-agent-1.webp",
+        "src": "/cam-nang-anh/huong-dan/bao-mat-api-key-voi-ai-agent-1.webp",
         "alt": "Minh họa robot AI làm rơi chìa khóa vào khung chat công khai",
         "caption": "Tuyệt đối không dán API key trực tiếp vào khung chat của AI.",
         "width": 1376,
@@ -38,7 +38,7 @@
         "Ở cấp độ cao nhất, khi đưa sản phẩm ra thị trường (production) hoặc làm việc nhóm, API key phải được quản lý dưới dạng biến môi trường (Environment Variables) trên cloud. Các nền tảng như Vercel, GitHub Actions hay AWS cung cấp các kho lưu trữ mã hóa chuẩn doanh nghiệp. Lúc này, cả AI agent và các thành viên trong team đều có thể gọi key để ứng dụng hoạt động, nhưng không ai có thể nhìn thấy chuỗi ký tự thật sự, giúp loại bỏ hoàn toàn rủi ro lộ key từ nội bộ."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/bao-mat-api-key-voi-ai-agent-2.webp",
+        "src": "/cam-nang-anh/huong-dan/bao-mat-api-key-voi-ai-agent-2.webp",
         "alt": "Giao diện quản lý biến môi trường trên tài liệu của Vercel",
         "caption": "Sử dụng biến môi trường trên Vercel để bảo mật API key khi đưa sản phẩm lên production.",
         "width": 1440,
@@ -94,7 +94,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/bao-mat-api-key-voi-ai-agent-cover.webp",
+    "src": "/cam-nang-anh/huong-dan/bao-mat-api-key-voi-ai-agent-cover.webp",
     "alt": "Cánh cửa hầm cầu chì bằng thép kiên cố",
     "caption": "Lưu trữ mã khóa an toàn tuyệt đối như trong két sắt ngân hàng",
     "width": 1600,

@@ -21,8 +21,8 @@ describe("cẩm nang content", () => {
   it("ideas point at real IdeaLab niches", () => {
     for (const e of all) for (const s of e.ideas) expect(getIdea(s), `${entryHref(e)} -> ${s}`).toBeDefined();
   });
-  it("images live under /cam-nang/", () => {
-    for (const e of all) for (const i of [e.cover, ...e.sections.map((s) => s.image)]) if (i) expect(i.src.startsWith("/cam-nang/")).toBe(true);
+  it("images live under /cam-nang-anh/", () => {
+    for (const e of all) for (const i of [e.cover, ...e.sections.map((s) => s.image)]) if (i) expect(i.src.startsWith("/cam-nang-anh/")).toBe(true);
   });
   it("isGroup rejects unknown groups", () => {
     expect(isGroup("thuat-ngu")).toBe(true);

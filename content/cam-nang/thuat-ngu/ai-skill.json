@@ -20,7 +20,7 @@
         "Sự kết hợp này tạo ra một AI Agent hoàn chỉnh có nhân dạng (identity), vai trò (role) và bộ nhớ (memory) riêng. Ví dụ, một Agent phòng Sales sẽ được trang bị các Skill đàm phán, chốt sale cùng MCP kết nối thẳng vào hệ thống CRM để lấy thông tin khách hàng."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/ai-skill-1.webp",
+        "src": "/cam-nang-anh/thuat-ngu/ai-skill-1.webp",
         "alt": "Minh hoạ robot đầu bếp cầm sách công thức và cắm cáp kết nối",
         "caption": "AI Skill đóng vai trò như cuốn sách công thức, còn MCP là cổng kết nối lấy nguyên liệu.",
         "width": 1376,
@@ -43,7 +43,7 @@
         "Bạn có thể lập ra một bản đồ phân phối Skill (Skill Distribution Map) bao gồm các nền tảng lớn như OpenClaw, Poe, hoặc các cộng đồng AI để đăng ký đưa Skill của mình vào hệ sinh thái. Càng xuất hiện trên nhiều nền tảng, cơ hội Skill của bạn được AI lấy làm ngữ cảnh để trả lời người dùng càng cao."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/ai-skill-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/ai-skill-2.webp",
         "alt": "Giao diện GitHub tìm kiếm chủ đề AI Agents",
         "caption": "Chia sẻ AI Skill mã nguồn mở trên GitHub là một cách phân phối hiệu quả.",
         "width": 1440,
@@ -100,7 +100,7 @@
     "cong-cu-tang-truong-mang-xa-hoi"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/ai-skill-cover-v2.webp",
+    "src": "/cam-nang-anh/thuat-ngu/ai-skill-cover-v2.webp",
     "alt": "Ảnh minh hoạ: AI Skill là gì? Cách biến quy trình thành kênh phân phối sản phẩm",
     "caption": "Đóng gói quy trình tự động hóa như một dây chuyền sản xuất",
     "width": 1376,

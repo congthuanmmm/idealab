@@ -21,7 +21,7 @@
         "Sự khó chịu chính là động lực lớn nhất để tạo ra sản phẩm. Nếu hệ thống hiện tại đã quá tốt, bạn không cần cố làm lại. Nhưng nếu nó có những điểm bất hợp lý, hãy dùng AI để tự tạo ra một phiên bản tinh gọn, tập trung đúng vào nhu cầu cốt lõi của bạn."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/build-cho-minh-hay-cho-nguoi-khac-1.webp",
+        "src": "/cam-nang-anh/hoi-dap/build-cho-minh-hay-cho-nguoi-khac-1.webp",
         "alt": "Minh họa người dùng quyết định tự làm app khi chán nản với phần mềm đắt đỏ",
         "caption": "Sự không hài lòng với các phần mềm đắt đỏ hiện tại là động lực tuyệt vời để tự build app.",
         "width": 1376,
@@ -52,7 +52,7 @@
         "Một sai lầm khác là tư duy chọn việc dễ. Những ứng dụng quá đơn giản thường dễ bị sao chép và có mức độ cạnh tranh khốc liệt. Hãy chọn giải quyết những bài toán khó, mang tính đặc thù cao trong ngành của bạn. Vượt qua được giai đoạn gian khổ ban đầu, bạn sẽ tạo ra một rào cản lớn khiến đối thủ khó lòng bắt kịp."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/build-cho-minh-hay-cho-nguoi-khac-2.webp",
+        "src": "/cam-nang-anh/hoi-dap/build-cho-minh-hay-cho-nguoi-khac-2.webp",
         "alt": "Giao diện trang chủ kho lưu trữ mã nguồn GitHub",
         "caption": "Tuyệt đối không đẩy trực tiếp các API Key lên các kho lưu trữ mã nguồn mở như GitHub.",
         "width": 1440,
@@ -101,7 +101,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/build-cho-minh-hay-cho-nguoi-khac-cover-v3.webp",
+    "src": "/cam-nang-anh/hoi-dap/build-cho-minh-hay-cho-nguoi-khac-cover-v3.webp",
     "alt": "Ảnh minh hoạ: Nên tự build app cho mình hay làm SaaS cho người khác trước?",
     "caption": "So sánh build cho mình và build cho người khác",
     "width": 1376,

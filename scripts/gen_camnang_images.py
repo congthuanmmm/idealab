@@ -1,4 +1,4 @@
-"""Ảnh cho bài Cẩm nang: ảnh chụp màn hình thật trang công khai (Chrome headless) hoặc ảnh Pexels/Pixabay có credit. Lưu webp vào public/cam-nang.
+"""Ảnh cho bài Cẩm nang: ảnh chụp màn hình thật trang công khai (Chrome headless) hoặc ảnh Pexels/Pixabay có credit. Lưu webp vào public/cam-nang-anh.
 Phụ thuộc Python: Pillow. Chế độ --replan cần thêm google-auth và requests.
 Dùng: PEXELS_API_KEY=... PIXABAY_API_KEY=... python3 scripts/gen_camnang_images.py [slug ...] [--force] [--replan]
 --replan: hỏi lại Vertex kế hoạch ảnh từ nội dung bài (cần GOOGLE_VERTEX_SA_JSON).
@@ -140,7 +140,7 @@ def run(job, force, re_plan):
         json.dump(job, open(JOBS / f"{job['slug']}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     for s in e["sections"]:
         s.pop("image", None)
-    base = f"/cam-nang/{job['group']}/{job['slug']}"
+    base = f"/cam-nang-anh/{job['group']}/{job['slug']}"
     used = set()
     e["cover"] = make(job["cover"], f"{base}-cover.webp", used)
     taken = set()
@@ -178,7 +178,7 @@ if __name__ == "__main__":
             providers = (pixabay, pexels) if n % 3 == 2 else (pexels, pixabay)
             raw, credit, url = stock_photo(q, used, providers)
             used.add(url)
-            rel = f"/cam-nang/{j['group']}/{j['slug']}-cover.webp"
+            rel = f"/cam-nang-anh/{j['group']}/{j['slug']}-cover.webp"
             w, h = save(raw, rel)
             e["cover"] = {"src": rel, "alt": j["cover"]["alt"], "caption": j["cover"]["caption"], "width": w, "height": h, "credit": credit, "creditUrl": url}
             json.dump(e, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

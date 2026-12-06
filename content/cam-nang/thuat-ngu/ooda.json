@@ -21,7 +21,7 @@
         "Để quá trình định nghĩa vấn đề hiệu quả, bạn cần trả lời rõ ba câu hỏi: Sản phẩm này giải quyết nỗi đau gì? Đối tượng sử dụng cuối cùng là ai? Luồng người dùng (user flow) sẽ đi qua những bước nào? Hãy dùng AI để lên kế hoạch trước, yêu cầu AI viết tài liệu đặc tả (spec) dựa trên bối cảnh bạn cung cấp trước khi bắt tay vào triển khai."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/ooda-1-v2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/ooda-1-v2.webp",
         "alt": "Minh hoạ người cầm vô lăng điều khiển hướng đi trong khi robot ngồi ghế phụ",
         "caption": "Người dùng phải nắm quyền điều khiển hướng đi, AI chỉ đóng vai trò hỗ trợ triển khai.",
         "width": 1376,
@@ -36,7 +36,7 @@
         "Ví dụ, bạn cần một công cụ theo dõi thứ hạng thương hiệu trên các mô hình AI. Các dịch vụ bên ngoài thu phí gần 100 USD mỗi tháng cho việc cập nhật dữ liệu hàng ngày. Tuy nhiên, nếu chiến dịch của bạn chỉ cần báo cáo theo quý, việc trả phí thuê bao hàng tháng là một sự lãng phí. Việc tự tạo một công cụ chạy một lần tốn chưa tới 2 USD tiền API sẽ hợp lý hơn nhiều."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/ooda-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/ooda-2.webp",
         "alt": "Ảnh chụp màn hình trang bảng giá API của OpenAI để so sánh chi phí",
         "caption": "Đánh giá chi phí API thực tế giúp bạn nhận ra nhiều công cụ SaaS đang thu phí quá cao so với giá trị thật.",
         "width": 1600,
@@ -88,7 +88,7 @@
     "cong-cu-tang-truong-mang-xa-hoi"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/ooda-cover-v2.webp",
+    "src": "/cam-nang-anh/thuat-ngu/ooda-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Vòng lặp OODA cho người làm sản phẩm",
     "caption": "Liên tục quan sát và định hướng lại để đưa ra quyết định chuẩn xác",
     "width": 1376,

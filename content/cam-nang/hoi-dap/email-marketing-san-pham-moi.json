@@ -13,7 +13,7 @@
         "Nhóm thứ ba là những khách hàng từng trả tiền nhưng đã ngừng sử dụng. Đây vẫn là tệp khách hàng tốt, chỉ cần gửi email cập nhật tính năng mới để kéo họ quay lại. Cuối cùng là những người dùng miễn phí nhưng có tương tác thật, ví dụ như tạo trên 100 yêu cầu hoặc hoạt động liên tục hơn hai tuần. Mỗi nhóm này sẽ nhận một luồng email riêng biệt để tối đa hóa hiệu quả tiếp cận."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/email-marketing-san-pham-moi-1-v2.webp",
+        "src": "/cam-nang-anh/hoi-dap/email-marketing-san-pham-moi-1-v2.webp",
         "alt": "Minh họa robot phân loại thư điện tử vào các hộp khác nhau",
         "caption": "Phân loại tệp khách hàng trong CRM là bước đầu tiên để cá nhân hóa kịch bản email.",
         "width": 1376,
@@ -28,7 +28,7 @@
         "Việc tích hợp hệ thống email tự động không đòi hỏi nhiều thao tác thủ công phức tạp. Bạn chỉ cần tạo khóa giao tiếp lập trình (API Key) từ nền tảng gửi email. Sau đó, bạn cung cấp khóa này cho AI Agent và yêu cầu nó viết mã kết nối vào mã nguồn sản phẩm. Mọi luồng gửi email vận hành sẽ được AI xử lý gọn gàng và chính xác."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/email-marketing-san-pham-moi-2.webp",
+        "src": "/cam-nang-anh/hoi-dap/email-marketing-san-pham-moi-2.webp",
         "alt": "Giao diện trang chủ của nền tảng gửi email Resend",
         "caption": "Nền tảng Resend cung cấp API dễ dàng tích hợp để gửi email tự động cho các sản phẩm SaaS mới ra mắt.",
         "width": 1440,
@@ -93,7 +93,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/email-marketing-san-pham-moi-cover-v3.webp",
+    "src": "/cam-nang-anh/hoi-dap/email-marketing-san-pham-moi-cover-v3.webp",
     "alt": "Ảnh minh hoạ: Sản phẩm mới nên làm email marketing thế nào?",
     "caption": "Chuỗi email chào mừng và danh sách người đăng ký",
     "width": 1376,

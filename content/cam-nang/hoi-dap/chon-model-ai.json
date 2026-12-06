@@ -19,7 +19,7 @@
         "Lấy ví dụ với một ứng dụng ghi âm và tóm tắt cuộc họp. Bạn sẽ cần model thứ nhất chuyên bóc băng âm thanh theo thời gian thực (real-time transcript) để đảm bảo không lỡ nhịp người nói. Model thứ hai sẽ nhận dữ liệu văn bản đó để phân tích và viết tóm tắt nội dung. Cùng lúc, hệ thống có thể tích hợp thêm 4-5 model xử lý ngôn ngữ khác để đóng vai trò hỏi đáp. Việc chia nhỏ này giúp ứng dụng hoạt động trơn tru, phản hồi người dùng cực nhanh mà không bị nghẽn cổ chai ở một model duy nhất."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/chon-model-ai-1.webp",
+        "src": "/cam-nang-anh/hoi-dap/chon-model-ai-1.webp",
         "alt": "Trang tài liệu chính thức giới thiệu các model AI của Anthropic",
         "caption": "Bảng danh sách các model của Anthropic với từng thế mạnh riêng biệt.",
         "width": 1440,
@@ -35,7 +35,7 @@
         "Dựa trên yêu cầu nhận được, AI điều phối sẽ tự động sinh ra các AI phụ (sub-agent) và giao việc cho chúng. Ví dụ, nó có thể gọi một sub-agent chuyên xử lý kết nối Bluetooth, một sub-agent khác lo cấu hình API, và một sub-agent kiểm tra lỗi giao diện. Việc để AI tự động tạo và cấp quyền cho các sub-agent giúp bạn giải phóng hoàn toàn khỏi các chi tiết kỹ thuật vụn vặt. Bạn chỉ cần ngồi kiểm tra tiến độ và nghiệm thu kết quả cuối cùng thay vì phải tự tay gõ từng dòng lệnh."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/chon-model-ai-2-v2.webp",
+        "src": "/cam-nang-anh/hoi-dap/chon-model-ai-2-v2.webp",
         "alt": "Ảnh minh họa AI quản lý phân bổ công việc cho các AI phụ",
         "caption": "Mô hình AI điều phối tự động giao việc cho các sub-agent chuyên trách.",
         "width": 1376,
@@ -96,7 +96,7 @@
     "app-hoc-ngoai-ngu"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/chon-model-ai-cover-v3.webp",
+    "src": "/cam-nang-anh/hoi-dap/chon-model-ai-cover-v3.webp",
     "alt": "Ảnh minh hoạ: Nên chọn model AI nào cho từng việc?",
     "caption": "So sánh câu trả lời của các trợ lý AI trên hai màn hình",
     "width": 1376,

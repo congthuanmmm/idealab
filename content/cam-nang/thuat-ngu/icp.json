@@ -21,7 +21,7 @@
         "Câu hỏi cuối cùng là tìm họ bằng cách nào. Từ việc biết họ là ai và ở đâu, bạn thiết kế các điểm chạm phân phối phù hợp. Mục tiêu của cả ba câu hỏi này là tạo ra một luồng trải nghiệm liền mạch, đưa người dùng từ lúc mới biết đến sản phẩm cho đến khi quyết định thanh toán hoặc sử dụng thường xuyên."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/icp-1.webp",
+        "src": "/cam-nang-anh/thuat-ngu/icp-1.webp",
         "alt": "Hình minh họa thám tử đang dùng kính lúp soi vào thẻ thông tin người dùng.",
         "caption": "Bộ ba câu hỏi cốt lõi giúp bạn phác họa chính xác chân dung người dùng.",
         "width": 1376,
@@ -36,7 +36,7 @@
         "Bỏ qua thói quen làm việc thực tế của ICP cũng là nguyên nhân khiến sản phẩm không được đón nhận. Nếu khách hàng của bạn có thói quen làm việc trực tiếp trên các khung chat AI, việc ép họ phải truy cập vào một website riêng lẻ sẽ tạo ra rào cản lớn. Bạn phải đưa sản phẩm đến đúng môi trường mà ICP đang thao tác hàng ngày."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/icp-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/icp-2.webp",
         "alt": "Hình minh họa lập trình viên bối rối vì có quá nhiều tệp người dùng khác nhau.",
         "caption": "Phục vụ quá nhiều nhóm đối tượng cùng lúc là sai lầm phổ biến khi mới làm sản phẩm.",
         "width": 1376,
@@ -86,7 +86,7 @@
     "cong-cu-tang-truong-mang-xa-hoi"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/icp-cover-v2.webp",
+    "src": "/cam-nang-anh/thuat-ngu/icp-cover-v2.webp",
     "alt": "Ảnh minh hoạ: ICP là gì? Chân dung khách hàng trong mơ",
     "caption": "Phác họa rõ nét chân dung tập khách hàng lý tưởng nhất",
     "width": 1376,

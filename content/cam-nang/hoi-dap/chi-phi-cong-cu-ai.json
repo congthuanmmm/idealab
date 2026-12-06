@@ -21,7 +21,7 @@
         "Ngược lại, AI sẵn sàng làm việc 24/7, phản hồi tức thì và không có ngày nghỉ. Bạn giao việc cho AI thông qua các câu lệnh, họp xong là AI tự chia nhỏ công việc ra để hoàn thành. Bạn bỏ ra một phần nhỏ chi phí nhưng thu về hiệu suất tương đương, thậm chí vượt trội hơn một đội ngũ đông người."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/chi-phi-cong-cu-ai-1-v2.webp",
+        "src": "/cam-nang-anh/hoi-dap/chi-phi-cong-cu-ai-1-v2.webp",
         "alt": "Minh hoạ robot AI thay thế đội ngũ nhân sự truyền thống làm việc trên máy tính",
         "caption": "AI hoạt động như một đội ngũ nhân sự 24/7 với chi phí thấp hơn nhiều lần.",
         "width": 1376,
@@ -44,7 +44,7 @@
         "Khi AI đưa ra bảng tính toán chi phí, bạn luôn phải xác thực (verify) lại dữ liệu. Bạn đối chiếu cách AI tính toán với bảng giá công khai trên trang chủ của dịch vụ. Điều này giúp đảm bảo AI không bịa số liệu dựa trên dữ liệu cũ và bạn có quyết định cắt giảm chính xác nhất."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/chi-phi-cong-cu-ai-2.webp",
+        "src": "/cam-nang-anh/hoi-dap/chi-phi-cong-cu-ai-2.webp",
         "alt": "Ảnh chụp màn hình trang bảng giá của nền tảng Supabase",
         "caption": "Xác thực lại dữ liệu chi phí AI tính toán bằng bảng giá công khai của các dịch vụ đám mây.",
         "width": 1440,
@@ -101,7 +101,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/chi-phi-cong-cu-ai-cover.webp",
+    "src": "/cam-nang-anh/hoi-dap/chi-phi-cong-cu-ai-cover.webp",
     "alt": "Những đồng tiền vàng bên cạnh chiếc ví da",
     "caption": "Tối ưu ngân sách đầu tư cho các công cụ thông minh",
     "width": 1600,

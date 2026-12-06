@@ -21,7 +21,7 @@
         "Ngoài ra, AI cũng có xu hướng tự điền vào chỗ trống nếu Project memory của bạn quá sơ sài. Nếu dự án không có tài liệu cơ bản mô tả sản phẩm dành cho ai và hoạt động thế nào, AI sẽ tự động lấy dữ liệu tổng hợp từ quá trình huấn luyện của nó để đắp vào, dẫn đến kết quả đi lệch hoàn toàn so với ý tưởng gốc."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/memory-cua-ai-agent-1-v2.webp",
+        "src": "/cam-nang-anh/hoi-dap/memory-cua-ai-agent-1-v2.webp",
         "alt": "Hình minh họa robot bối rối vì thông tin lỗi thời",
         "caption": "AI thường bị ảo giác khi trí nhớ của nó cũ hơn so với mã nguồn thực tế.",
         "width": 1376,
@@ -52,7 +52,7 @@
         "Để tối ưu hóa, hãy luôn để sẵn một file tài liệu cốt lõi (ví dụ: cloud.md hoặc readme.md) ngay thư mục gốc của mỗi dự án. File này đóng vai trò như một bản lề memory, tóm tắt nhanh dự án này làm gì, kiến trúc ra sao. Mỗi khi khởi động, AI chỉ cần quét qua file này là lập tức bắt nhịp được với công việc."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/memory-cua-ai-agent-2.webp",
+        "src": "/cam-nang-anh/hoi-dap/memory-cua-ai-agent-2.webp",
         "alt": "Giao diện quản lý thư mục dự án trên công cụ lập trình",
         "caption": "Tổ chức thư mục dự án gọn gàng giúp AI agent tự động nạp đúng memory.",
         "width": 1440,
@@ -100,7 +100,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/memory-cua-ai-agent-cover-v3.webp",
+    "src": "/cam-nang-anh/hoi-dap/memory-cua-ai-agent-cover-v3.webp",
     "alt": "Ảnh minh hoạ: Memory của AI agent là gì và quản lý ra sao?",
     "caption": "Ba lớp nhớ của AI agent: ngắn hạn, dài hạn và tài liệu dự án",
     "width": 1376,

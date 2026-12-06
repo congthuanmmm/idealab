@@ -15,9 +15,9 @@ export default async function OG({ params }: { params: Promise<{ slug: string }>
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "linear-gradient(200deg,#33315e 0%,#1b1626 45%,#161322 70%,#231b41 100%)", color: "#fafafa", fontFamily: "monospace" }}>
-        <div style={{ fontSize: 32, fontWeight: 700 }}>IdeaLab</div>
+        <div style={{ fontSize: 32, fontWeight: 700 }}>Ngach.app</div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 84 }}>{idea?.emoji}</div>
+          <div style={{ fontSize: 84 }}>{idea?.title.charAt(0).toLocaleUpperCase("vi")}</div>
           <div style={{ fontSize: 64, fontWeight: 700 }}>{idea?.title}</div>
         </div>
         <div style={{ display: "flex", gap: 48, fontSize: 32 }}>

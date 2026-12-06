@@ -21,7 +21,7 @@
         "Thành phần thứ tư là ranh giới tính năng (những điều không làm). Việc vạch ra giới hạn giúp dự án không bị phình to mất kiểm soát. Cuối cùng, thành phần thứ năm là định nghĩa hoàn thành (Definition of Done). Đây là bộ tiêu chuẩn rõ ràng để bạn và AI biết được khi nào thì phiên bản này được coi là hoàn tất và sẵn sàng đưa vào sử dụng thực tế."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/spec-1-v2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/spec-1-v2.webp",
         "alt": "Minh họa tập trung vào vấn đề cốt lõi trong spec",
         "caption": "Tập trung giải quyết đúng một vấn đề lõi thay vì ôm đồm.",
         "width": 1376,
@@ -52,7 +52,7 @@
         "Khi AI trả về kết quả, công việc của bạn là đóng vai trò tổng biên tập. Hãy duyệt lại nội dung, điều chỉnh luồng hoạt động hoặc bổ sung các yêu cầu về bảo mật (như giấu kín API Key trên biến môi trường của server thay vì để lộ dưới trình duyệt). Chỉ khi bạn hoàn toàn đồng ý với bản Spec này, bạn mới chuyển sang bước yêu cầu AI bắt đầu viết code."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/spec-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/spec-2.webp",
         "alt": "Giao diện chat AI dùng để tạo bản đặc tả sản phẩm",
         "caption": "Bạn có thể dùng AI để tự động hóa việc viết Spec từ ý tưởng thô.",
         "width": 1600,
@@ -104,7 +104,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/spec-cover.webp",
+    "src": "/cam-nang-anh/thuat-ngu/spec-cover.webp",
     "alt": "Bản vẽ thiết kế kiến trúc cùng thước và bút chì",
     "caption": "Bản vẽ thiết kế chi tiết là nền tảng vững chắc trước khi thi công",
     "width": 1600,

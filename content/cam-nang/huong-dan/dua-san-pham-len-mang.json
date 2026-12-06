@@ -28,7 +28,7 @@
         "Cách tích hợp email vào ứng dụng rất đơn giản khi bạn làm việc cùng AI agent. Bạn chỉ cần lấy API key của dịch vụ email, cung cấp cho AI và yêu cầu nó viết các hàm gửi email tự động dựa trên từng hành động cụ thể của người dùng. AI sẽ tự động xử lý phần code kết nối phức tạp, việc của bạn chỉ là kiểm tra lại nội dung văn bản email và kịch bản gửi sao cho phù hợp nhất với luồng trải nghiệm khách hàng."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/dua-san-pham-len-mang-1.webp",
+        "src": "/cam-nang-anh/huong-dan/dua-san-pham-len-mang-1.webp",
         "alt": "Hình minh họa robot đưa thư đang bay để gửi email tự động",
         "caption": "Tự động hóa email giúp duy trì tương tác chuyên nghiệp với người dùng.",
         "width": 1376,
@@ -43,7 +43,7 @@
         "Bạn cần thiết lập các biến môi trường này ở chế độ bí mật (secret) trên bảng điều khiển của server. Khi bật chế độ này, ngay cả các thành viên trong đội ngũ phát triển hoặc chính bản thân bạn cũng không thể xem lại chuỗi mã khóa gốc trên giao diện quản lý. Điều này ngăn chặn triệt để nguy cơ rò rỉ thông tin nhạy cảm liên quan đến tài chính, cổng thanh toán hoặc dữ liệu cá nhân của người dùng."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/dua-san-pham-len-mang-2.webp",
+        "src": "/cam-nang-anh/huong-dan/dua-san-pham-len-mang-2.webp",
         "alt": "Giao diện tài liệu hướng dẫn cấu hình Environment Variables của Vercel",
         "caption": "Tài liệu hướng dẫn thiết lập biến môi trường trên Vercel để bảo mật API key.",
         "width": 1440,
@@ -96,7 +96,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/dua-san-pham-len-mang-cover-v2.webp",
+    "src": "/cam-nang-anh/huong-dan/dua-san-pham-len-mang-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Đưa sản phẩm lên mạng: deploy, tên miền, email",
     "caption": "Thiết lập địa chỉ tên miền để người dùng dễ dàng tìm đến",
     "width": 1376,

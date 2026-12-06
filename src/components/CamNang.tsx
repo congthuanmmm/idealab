@@ -47,8 +47,8 @@ export function EntryPage({ group, slug }: { group: Group; slug: string }) {
   const ld: object[] = [
     group === "thuat-ngu"
       ? { "@context": "https://schema.org", "@type": "DefinedTerm", name: e.title, description: e.answer, url: abs(url), inDefinedTermSet: abs(`/cam-nang/${group}`) }
-      : { "@context": "https://schema.org", "@type": "Article", headline: e.title, description: e.description, url: abs(url), mainEntityOfPage: abs(url), dateModified: e.updated, inLanguage: "vi", image: e.cover ? abs(e.cover.src) : undefined, publisher: { "@type": "Organization", name: "IdeaLab", url: SITE_URL } },
-    crumbs([["IdeaLab", "/"], [MENU, "/cam-nang"], [g.label, `/cam-nang/${group}`], [e.title, url]]),
+      : { "@context": "https://schema.org", "@type": "Article", headline: e.title, description: e.description, url: abs(url), mainEntityOfPage: abs(url), dateModified: e.updated, inLanguage: "vi", image: e.cover ? abs(e.cover.src) : undefined, publisher: { "@type": "Organization", name: "Ngach.app", url: SITE_URL } },
+    crumbs([["Ngach.app", "/"], [MENU, "/cam-nang"], [g.label, `/cam-nang/${group}`], [e.title, url]]),
   ];
   if (e.faq.length) ld.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: e.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
   const related = relatedEntries(e);
@@ -117,7 +117,7 @@ export function EntryPage({ group, slug }: { group: Group; slug: string }) {
         </article>
         {ideas.length ? (
           <div className="mt-14 rounded-xl border border-border bg-card p-6">
-            <p className="text-xs uppercase tracking-widest text-muted">Ý tưởng liên quan trên IdeaLab</p>
+            <p className="text-xs uppercase tracking-widest text-muted">Ý tưởng liên quan trên Ngach.app</p>
             <ul className="mt-3 space-y-2">{ideas.map((i) => <li key={i.slug}><Link href={`/y-tuong/${i.slug}`} className="font-bold hover:underline">{i.title} →</Link></li>)}</ul>
           </div>
         ) : null}

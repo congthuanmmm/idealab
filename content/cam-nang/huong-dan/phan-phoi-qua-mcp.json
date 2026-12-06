@@ -21,7 +21,7 @@
         "Hình thức này đặc biệt hiệu quả trong giai đoạn thử nghiệm sản phẩm (MVP) hoặc khi xây dựng công cụ vận hành nội bộ cho doanh nghiệp. Ví dụ, bạn có thể đóng gói toàn bộ tài liệu, quy trình, lịch sử cuộc họp thành một MCP URL. Nhân sự chỉ cần gắn link này vào AI là có ngay một trợ lý nắm rõ mọi nghiệp vụ công ty."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/phan-phoi-qua-mcp-1-v2.webp",
+        "src": "/cam-nang-anh/huong-dan/phan-phoi-qua-mcp-1-v2.webp",
         "alt": "Minh hoạ robot cắm cáp kết nối dữ liệu",
         "caption": "Kết nối MCP thủ công giống như việc cắm trực tiếp một sợi cáp dữ liệu vào não của AI.",
         "width": 1376,
@@ -36,7 +36,7 @@
         "Đây là một thị trường \"đại dương xanh\" thực sự. Hiện tại, số lượng nhà cung cấp MCP trên các chợ ứng dụng chỉ đếm ở mức vài nghìn, trong khi quy mô người dùng AI toàn cầu đã vượt mốc 1 tỷ. Việc xuất hiện sớm trên các nền tảng này giúp sản phẩm dễ dàng chiếm lĩnh thị phần mà không tốn quá nhiều chi phí marketing."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/phan-phoi-qua-mcp-2.webp",
+        "src": "/cam-nang-anh/huong-dan/phan-phoi-qua-mcp-2.webp",
         "alt": "Giao diện trang web chính thức của Model Context Protocol",
         "caption": "Trang chủ của Model Context Protocol, nơi định nghĩa các tiêu chuẩn kết nối.",
         "width": 1440,
@@ -101,7 +101,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/phan-phoi-qua-mcp-cover-v2.webp",
+    "src": "/cam-nang-anh/huong-dan/phan-phoi-qua-mcp-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Phân phối sản phẩm qua MCP và marketplace",
     "caption": "Đưa ứng dụng lên các kho tiện ích để tiếp cận người dùng toàn cầu",
     "width": 1376,

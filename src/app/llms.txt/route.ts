@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 
 export function GET() {
   const lines = [
-    "# IdeaLab",
+    "# Ngach.app",
     "",
     "> Kho ý tưởng app và SaaS miễn phí bằng tiếng Việt. Mỗi ngách có sản phẩm thật kèm nguồn traffic và doanh thu khi có dữ liệu.",
     "",

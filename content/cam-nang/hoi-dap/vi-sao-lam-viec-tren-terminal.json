@@ -29,7 +29,7 @@
         "Sự kết hợp giữa API (cửa ngõ giao tiếp) và MCP (chuẩn kết nối cho AI) tạo ra một hệ sinh thái tự động hóa mạnh mẽ. Mặc dù tốc độ truy xuất qua nhiều nền tảng có thể mất một chút thời gian do phải đợi phản hồi từ máy chủ, nhưng nó tiết kiệm hàng giờ thao tác thủ công. Khi làm quen với luồng công việc này, hầu hết người dùng đều không muốn quay lại giao diện web."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/vi-sao-lam-viec-tren-terminal-1.webp",
+        "src": "/cam-nang-anh/hoi-dap/vi-sao-lam-viec-tren-terminal-1.webp",
         "alt": "Trang chủ tài liệu Model Context Protocol",
         "caption": "Giao thức MCP cho phép AI agent truy xuất dữ liệu xuyên nền tảng mượt mà.",
         "width": 1440,
@@ -46,7 +46,7 @@
         "Trong giai đoạn đầu, bạn nên chấp nhận việc xác nhận từng bước thủ công để kiểm soát rủi ro. Việc theo dõi AI gõ từng dòng lệnh giúp bạn rèn luyện tư duy lập trình và hiểu rõ luồng hoạt động của ứng dụng. Khi đã xây dựng đủ độ tin cậy, việc thả cửa cho AI tự chạy ngầm sẽ biến nó thành một nhân sự mẫn cán hoạt động không ngừng nghỉ."
       ],
       "image": {
-        "src": "/cam-nang/hoi-dap/vi-sao-lam-viec-tren-terminal-2-v2.webp",
+        "src": "/cam-nang-anh/hoi-dap/vi-sao-lam-viec-tren-terminal-2-v2.webp",
         "alt": "Minh họa lập trình viên ngủ trong khi robot làm việc trên máy tính",
         "caption": "AI agent có thể tự động chạy ngầm và hoàn thành công việc ngay cả khi bạn không trực tiếp giám sát.",
         "width": 1376,
@@ -108,7 +108,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/hoi-dap/vi-sao-lam-viec-tren-terminal-cover.webp",
+    "src": "/cam-nang-anh/hoi-dap/vi-sao-lam-viec-tren-terminal-cover.webp",
     "alt": "Màn hình dòng lệnh phát ánh sáng xanh lá",
     "caption": "Giao tiếp trực tiếp với hệ thống để tối ưu hóa hiệu suất xử lý",
     "width": 1600,

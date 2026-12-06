@@ -13,7 +13,7 @@
         "SAM (Serviceable Available Market) là phần bánh nằm trong năng lực phân phối và mô hình kinh doanh của bạn. Nếu bạn chỉ nhắm tới thị trường Bắc Mỹ hoặc một ngách cụ thể, SAM sẽ nhỏ hơn TAM rất nhiều. Cuối cùng, SOM (Serviceable Obtainable Market) là phần bánh thực tế bạn tự tin chiếm được trong 12 tháng tới dựa trên nguồn lực hiện tại của team."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/tam-sam-som-1-v2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/tam-sam-som-1-v2.webp",
         "alt": "Minh hoạ chiếc bánh thị trường chia thành 3 phần TAM, SAM, SOM.",
         "caption": "Mô hình TAM, SAM, SOM giống như việc xác định phần bánh bạn có thể ăn được.",
         "width": 1376,
@@ -44,7 +44,7 @@
         "Ví dụ, nếu 15 đối thủ trên thị trường đều thu phí thuê bao hàng tháng bất kể khách hàng có dùng hiệu quả hay không, bạn có thể định vị mình ở góc phần tư chỉ thu phí dựa trên kết quả thực tế. Sự khác biệt về mô hình định giá này kết hợp với một TAM đủ lớn sẽ tạo ra lợi thế cạnh tranh tuyệt đối."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/tam-sam-som-2-v2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/tam-sam-som-2-v2.webp",
         "alt": "Minh họa ma trận định vị sản phẩm với khoảng trống thị trường.",
         "caption": "Sử dụng ma trận định vị giúp bạn tìm ra khoảng trống thị trường chưa có đối thủ.",
         "width": 1376,
@@ -98,7 +98,7 @@
     "cong-cu-tang-truong-mang-xa-hoi"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/tam-sam-som-cover-v2.webp",
+    "src": "/cam-nang-anh/thuat-ngu/tam-sam-som-cover-v2.webp",
     "alt": "Ảnh minh hoạ: TAM, SAM, SOM: Đo quy mô thị trường trước khi code",
     "caption": "Bóc tách từng lớp quy mô để đo lường tiềm năng sinh lời",
     "width": 1376,

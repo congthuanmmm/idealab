@@ -21,7 +21,7 @@
         "Ngược lại, nếu bạn xây dựng một nền tảng thương mại (SaaS) cho hàng trăm người dùng, định nghĩa hoàn thành sẽ khắt khe hơn gấp trăm lần. Sản phẩm lúc này yêu cầu hệ thống phân quyền, bảo mật dữ liệu, giao diện mượt mà trên nhiều thiết bị và khả năng chịu tải tốt. Việc xác định sai đối tượng phục vụ sẽ khiến bạn lãng phí công sức vào những thứ không cần thiết."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/dinh-nghia-hoan-thanh-1.webp",
+        "src": "/cam-nang-anh/thuat-ngu/dinh-nghia-hoan-thanh-1.webp",
         "alt": "Minh hoạ sự khác biệt giữa công cụ cá nhân và hệ thống lớn",
         "caption": "Làm tool cho cá nhân sử dụng sẽ có tiêu chuẩn hoàn thành khác hẳn với làm sản phẩm thương mại.",
         "width": 1376,
@@ -44,7 +44,7 @@
         "Trong quá trình kiểm thử, nếu phát hiện lỗi hoặc giao diện chưa hợp lý, hãy phản hồi lại cho AI bằng hình ảnh. Việc chụp ảnh màn hình vị trí bị lỗi và kéo thả vào khung chat là cách cung cấp ngữ cảnh trực quan và hiệu quả nhất. AI sẽ nhìn vào ảnh, hiểu ngay vấn đề bạn đang gặp phải và đưa ra đoạn code khắc phục chính xác."
       ],
       "image": {
-        "src": "/cam-nang/thuat-ngu/dinh-nghia-hoan-thanh-2.webp",
+        "src": "/cam-nang-anh/thuat-ngu/dinh-nghia-hoan-thanh-2.webp",
         "alt": "Minh hoạ người dùng kiểm tra ứng dụng với danh sách từ robot AI",
         "caption": "Nhờ AI đóng vai QA để tạo danh sách kiểm thử, sau đó tự tay bạn nghiệm thu sản phẩm.",
         "width": 1376,
@@ -98,7 +98,7 @@
     "boilerplate-lam-saas-nhanh"
   ],
   "cover": {
-    "src": "/cam-nang/thuat-ngu/dinh-nghia-hoan-thanh-cover-v2.webp",
+    "src": "/cam-nang-anh/thuat-ngu/dinh-nghia-hoan-thanh-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Định nghĩa hoàn thành (Definition of Done) khi làm app bằng AI",
     "caption": "Xác định rõ tiêu chí nghiệm thu để tránh lan man tính năng",
     "width": 1376,

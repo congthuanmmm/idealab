@@ -21,7 +21,7 @@
         "Mô hình phân tầng này cho phép bạn chạy đồng thời hàng chục terminal cùng lúc mà chất lượng code vẫn tăng lên. Mỗi phòng ban (như Kỹ thuật, Marketing, Sản phẩm) sẽ có các Manager riêng biệt. Các AI tổng quản của từng dự án cũng có thể giao tiếp trực tiếp với nhau để đồng bộ dữ liệu, tránh tình trạng giẫm chân lên nhau."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/doi-ai-agent-24-7-1.webp",
+        "src": "/cam-nang-anh/huong-dan/doi-ai-agent-24-7-1.webp",
         "alt": "Mô hình quản lý AI agent 3 tầng",
         "caption": "Mô hình phân tầng giúp bạn quản lý hàng chục AI agent qua một đầu mối duy nhất.",
         "width": 1376,
@@ -50,7 +50,7 @@
         "Để tối ưu năng suất ban ngày, hãy gom nhóm các công việc cùng chủ đề vào một ngày cố định trong tuần. Việc này giúp não bộ của bạn tránh tình trạng khởi động lạnh (cold start) do phải chuyển đổi liên tục giữa các bối cảnh khác nhau, từ đó duy trì sự tập trung cao độ và đưa ra quyết định chính xác hơn."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/doi-ai-agent-24-7-2.webp",
+        "src": "/cam-nang-anh/huong-dan/doi-ai-agent-24-7-2.webp",
         "alt": "AI agent làm việc xuyên đêm trong khi con người ngủ",
         "caption": "Đội AI agent cày cuốc xuyên đêm xử lý các luồng công việc đã được lên lịch sẵn.",
         "width": 1376,
@@ -106,7 +106,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/doi-ai-agent-24-7-cover-v2.webp",
+    "src": "/cam-nang-anh/huong-dan/doi-ai-agent-24-7-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Dựng đội AI agent chạy 24/7",
     "caption": "Hệ thống tự động vận hành không ngừng nghỉ suốt ngày đêm",
     "width": 1376,

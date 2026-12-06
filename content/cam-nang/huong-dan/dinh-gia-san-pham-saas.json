@@ -21,7 +21,7 @@
         "Mô hình thứ ba là thu phí theo giao dịch (Transaction-based). Bạn cung cấp nền tảng miễn phí, nhưng sẽ trích một phần trăm nhỏ (ví dụ 3.5% đến 5%) trên mỗi giao dịch thành công phát sinh qua hệ thống. Các cổng thanh toán hoặc nền tảng tiếp thị liên kết (affiliate) thường áp dụng triệt để cách định giá này để giảm rào cản tham gia ban đầu cho người dùng mới."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/dinh-gia-san-pham-saas-1.webp",
+        "src": "/cam-nang-anh/huong-dan/dinh-gia-san-pham-saas-1.webp",
         "alt": "Ảnh chụp màn hình trang định giá của phần mềm Resend.",
         "caption": "Bảng giá của Resend minh hoạ cho mô hình Freemium kết hợp thu phí theo mức độ sử dụng cho doanh nghiệp.",
         "width": 1440,
@@ -46,7 +46,7 @@
         "Với cách tối ưu này, chi phí vận hành cho một người dùng giảm xuống mức cực kỳ thấp. Bạn hoàn toàn có thể bán sản phẩm với giá chỉ bằng một phần nhỏ của đối thủ mà vẫn giữ được tỷ suất lợi nhuận tuyệt vời. Bạn vừa cung cấp một mức giá rẻ không tưởng cho khách hàng, vừa giải quyết triệt để bài toán lãng phí tài nguyên."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/dinh-gia-san-pham-saas-2.webp",
+        "src": "/cam-nang-anh/huong-dan/dinh-gia-san-pham-saas-2.webp",
         "alt": "Minh họa lập trình viên điều khiển van chi phí máy chủ trong khi người khác đốt tiền vào server.",
         "caption": "Tối ưu chi phí bằng cách chạy tác vụ theo yêu cầu giúp bạn định giá thấp hơn đối thủ rất nhiều.",
         "width": 1376,
@@ -101,7 +101,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/dinh-gia-san-pham-saas-cover-v2.webp",
+    "src": "/cam-nang-anh/huong-dan/dinh-gia-san-pham-saas-cover-v2.webp",
     "alt": "Ảnh minh hoạ: Định giá sản phẩm SaaS lúc mới ra mắt",
     "caption": "Thiết kế các gói giá linh hoạt theo nhu cầu sử dụng thực tế",
     "width": 1376,

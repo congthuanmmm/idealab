@@ -29,7 +29,7 @@
         "Đây là lúc con người tham gia vào chu trình duyệt. Bạn đóng vai trò là người kiểm duyệt, đọc kỹ bản Spec do AI viết. Nếu thấy thiếu ý, bạn chỉ cần chat lại để bổ sung. Ví dụ, bạn có thể yêu cầu thêm quy tắc AI chỉ được trả lời dựa trên tài liệu có sẵn, không tự bịa thông tin. Chỉ khi nào bản Spec thực sự hoàn hảo trên mặt chữ, bạn mới ra lệnh bắt đầu viết code."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/viet-spec-voi-ai-1.webp",
+        "src": "/cam-nang-anh/huong-dan/viet-spec-voi-ai-1.webp",
         "alt": "Trang chủ giới thiệu công cụ AI ChatGPT của OpenAI.",
         "caption": "Sử dụng các công cụ AI như ChatGPT để tổng hợp dữ liệu thô và tự động sinh tài liệu Spec.",
         "width": 1376,
@@ -52,7 +52,7 @@
         "Xây dựng thói quen làm việc qua từng tác vụ nhỏ sẽ giúp dự án của bạn không bị vỡ nát. Khi AI hoàn thành một ticket, bạn kiểm tra thực tế trên trình duyệt. Nếu chạy tốt, bạn duyệt và cho AI chuyển sang ticket tiếp theo. Quy trình nhịp nhàng giữa việc chốt Spec, chia tác vụ và nghiệm thu từng phần chính là bí quyết để một người không biết code vẫn có thể tạo ra phần mềm lớn."
       ],
       "image": {
-        "src": "/cam-nang/huong-dan/viet-spec-voi-ai-2.webp",
+        "src": "/cam-nang-anh/huong-dan/viet-spec-voi-ai-2.webp",
         "alt": "Trang GitHub Issues dùng để chia spec thành ticket",
         "caption": "Mỗi phần của spec nên trở thành một issue/ticket riêng để AI làm từng việc nhỏ.",
         "width": 1440,
@@ -97,7 +97,7 @@
     "chatbot-ai-cho-website"
   ],
   "cover": {
-    "src": "/cam-nang/huong-dan/viet-spec-voi-ai-cover-v3.webp",
+    "src": "/cam-nang-anh/huong-dan/viet-spec-voi-ai-cover-v3.webp",
     "alt": "Ảnh minh hoạ: Cách viết spec cùng AI trước khi code",
     "caption": "Ghi tay 5 phần của một bản spec trước khi giao cho AI",
     "width": 1376,
