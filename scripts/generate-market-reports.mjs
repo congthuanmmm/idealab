@@ -1,4 +1,4 @@
-﻿import { execFileSync, execSync } from "node:child_process";
+import { execFileSync, execSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import { z } from "zod";
 
@@ -106,4 +106,3 @@ for (let start = 0; start < entries.length; start += 2) {
 // Editorial drafts are printed for review. Only reviewed material belongs in the published catalog.
 console.log(JSON.stringify(drafts, null, 2));
 if (failed) process.exitCode = 1;
-
