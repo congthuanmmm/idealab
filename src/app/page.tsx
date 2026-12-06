@@ -12,14 +12,14 @@ export default function Home() {
   const ideas = listIdeas();
   const products = listProducts();
   const cards = ideas.map((i) => ({
-    slug: i.slug, title: i.title, tagline: i.tagline, emoji: i.emoji, color: i.color, platform: i.platform, keywords: i.keywords,
+    slug: i.slug, title: i.title, tagline: i.tagline, platform: i.platform, keywords: i.keywords,
     topRevenue: ideaStats(i).topRevenue, count: i.products.length,
   }));
   const total = products.reduce((sum, product) => sum + monthlyRevenue(product), 0);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "IdeaLab",
+    name: "Ngach.app",
     url: SITE_URL,
     inLanguage: "vi",
   };
@@ -32,7 +32,7 @@ export default function Home() {
             Tìm ngách app &amp; SaaS từ sản phẩm đã có doanh thu
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-sm text-muted">
-            Khám phá {ideas.length} ngách, so sánh tính năng và lượt truy cập của {products.length} sản phẩm.
+            Khám phá {ideas.length} ngách, xem báo cáo thị trường và so sánh lượt truy cập của {products.length} sản phẩm.
             Tổng doanh thu tháng được công bố là {usd(total)}, có nguồn để đối chiếu.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-2.5">

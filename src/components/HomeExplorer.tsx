@@ -3,24 +3,29 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Idea } from "@/lib/schema";
 import type { ProductWithIdea } from "@/lib/content";
-import { COLOR_BG, COLOR_CARD, PLATFORM_VI, monthlyRevenue, monthlyVisits, usd } from "@/lib/format";
+import { PLATFORM_VI, monthlyRevenue, monthlyVisits, usd } from "@/lib/format";
 import { ProductTable } from "./ProductTable";
 
-type IdeaCard = Pick<Idea, "slug" | "title" | "tagline" | "emoji" | "color" | "platform" | "keywords"> & { topRevenue: number; count: number };
+type IdeaCard = Pick<Idea, "slug" | "title" | "tagline" | "platform" | "keywords"> & { topRevenue: number; count: number };
 type Sort = "revenue" | "traffic";
+const featuredNicheCount = 5;
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
 
 export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products: ProductWithIdea[] }) {
   const [q, setQ] = useState("");
   const [kind, setKind] = useState<"all" | "app" | "saas">("all");
   const [sort, setSort] = useState<Sort>("revenue");
+  const [showAllIdeas, setShowAllIdeas] = useState(false);
   const nq = norm(q.trim());
   const resetSearch = () => { setQ(""); setKind("all"); };
 
   const shownIdeas = useMemo(
-    () => ideas.filter((i) => !nq || norm([i.title, i.tagline, ...i.keywords.store, ...i.keywords.google].join(" ")).includes(nq)),
+    () => ideas
+      .filter((i) => !nq || norm([i.title, i.tagline, ...i.keywords.store, ...i.keywords.google].join(" ")).includes(nq))
+      .sort((a, b) => b.topRevenue - a.topRevenue || a.title.localeCompare(b.title, "vi")),
     [ideas, nq],
   );
+  const visibleIdeas = showAllIdeas ? shownIdeas : shownIdeas.slice(0, featuredNicheCount);
   const shownProducts = useMemo(() => {
     const list = products.filter(
       (p) => (kind === "all" || p.kind === kind) && (!nq || norm([p.name, p.tagline, p.idea.title].join(" ")).includes(nq)),
@@ -50,30 +55,49 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
           <h2 className="text-xl font-bold">Khám phá ngách</h2>
           <Link href="/cam-nang/huong-dan/xac-thuc-y-tuong-7-ngay#bo-chon-ngach" className="inline-flex min-h-11 items-center text-sm font-semibold text-indigo-700 underline underline-offset-4 dark:text-indigo-200">Mở bộ chọn ngách</Link>
         </div>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {shownIdeas.map((i, n) => (
-            <Link
-              key={i.slug}
-              href={`/y-tuong/${i.slug}`}
-              style={{ "--streak-delay": `${n * 0.6}s` } as React.CSSProperties}
-              className={`streak group animate-fade-in rounded-xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:border-foreground/40 hover:shadow-md ${COLOR_CARD[i.color]}`}
-            >
-              <div className="flex items-start gap-3">
-                <span className={`grid size-11 shrink-0 place-items-center rounded-lg text-2xl ${COLOR_BG[i.color]}`}>{i.emoji}</span>
-                <div className="min-w-0">
-                  <div className="font-bold group-hover:underline">{i.title}</div>
-                  <p className="mt-1 line-clamp-2 text-sm text-muted">{i.tagline}</p>
-                </div>
-              </div>
-              <div className="mt-4 flex flex-wrap gap-2 text-xs">
-                <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">{PLATFORM_VI[i.platform]}</span>
-                <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">{i.count} sản phẩm</span>
-                {i.topRevenue > 0 && <span className="rounded border border-border px-2 py-0.5 dark:border-white/15">Top 1: {usd(i.topRevenue)}/tháng</span>}
-              </div>
-            </Link>
-          ))}
-          {shownIdeas.length === 0 && <p className="text-sm text-muted">Không có ý tưởng khớp.</p>}
-        </div>
+        {shownIdeas.length ? (
+          <ol id="danh-sach-ngach" className="mt-4 divide-y divide-border border-y border-border">
+            {visibleIdeas.map((i, n) => (
+              <li key={i.slug}>
+                <Link
+                  href={`/y-tuong/${i.slug}`}
+                  className="group grid grid-cols-[1.5rem_minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2 px-1 py-3.5 transition-colors hover:bg-hover focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-indigo-400 sm:grid-cols-[1.5rem_minmax(0,1fr)_8rem_9rem_1.25rem] sm:gap-x-5 sm:px-3"
+                >
+                  <span aria-hidden="true" className="text-center text-sm tabular-nums text-muted">{n + 1}</span>
+                  <div className="flex min-w-0 items-center gap-3">
+                    <span aria-hidden="true" className="grid size-9 shrink-0 place-items-center rounded-lg bg-hover text-base font-bold text-foreground">{i.title.charAt(0).toLocaleUpperCase("vi")}</span>
+                    <div className="min-w-0">
+                      <div className="font-bold group-hover:underline group-hover:underline-offset-4">{i.title}</div>
+                      <p className="line-clamp-2 text-sm text-muted">{i.tagline}</p>
+                    </div>
+                  </div>
+                  <div className="col-start-2 row-start-2 flex flex-wrap gap-x-2 text-xs text-muted sm:col-start-auto sm:row-start-auto sm:flex-col">
+                    <span>{PLATFORM_VI[i.platform]}</span>
+                    <span><strong className="text-sm font-bold tabular-nums text-slate-950 dark:text-white">{i.count}</strong> sản phẩm</span>
+                  </div>
+                  {i.topRevenue > 0 && (
+                    <div className="col-start-2 row-start-3 text-xs sm:col-start-4 sm:row-start-1 sm:text-right">
+                      <span className="text-muted sm:block">Top 1 </span>
+                      <span className="font-bold tabular-nums">{usd(i.topRevenue)}/tháng</span>
+                    </div>
+                  )}
+                  <span aria-hidden="true" className="col-start-3 row-start-1 text-right text-muted group-hover:text-foreground sm:col-start-5">→</span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        ) : <p role="status" className="mt-4 border-y border-border py-4 text-sm text-muted">Không có ý tưởng khớp.</p>}
+        {shownIdeas.length > featuredNicheCount && (
+          <button
+            type="button"
+            aria-expanded={showAllIdeas}
+            aria-controls="danh-sach-ngach"
+            onClick={() => setShowAllIdeas((current) => !current)}
+            className="mx-auto mt-4 flex min-h-11 cursor-pointer items-center rounded-lg border border-input bg-card px-4 text-sm font-semibold text-foreground hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2"
+          >
+            {showAllIdeas ? "Thu gọn" : `Xem thêm ${shownIdeas.length - featuredNicheCount} ngách`}
+          </button>
+        )}
       </section>
 
       <section id="top-san-pham" className="mt-14 scroll-mt-6">

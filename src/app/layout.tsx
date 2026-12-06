@@ -14,10 +14,10 @@ const THEME_SCRIPT = `try{if(localStorage.getItem("theme")==="light")document.do
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "IdeaLab - Ý tưởng app & SaaS có doanh thu thật", template: "%s | IdeaLab" },
+  title: { default: "Ngach.app - Ý tưởng app & SaaS có doanh thu thật", template: "%s | Ngach.app" },
   description:
     "Kho ý tưởng app và SaaS miễn phí: mỗi ngách kèm các sản phẩm thật, traffic hằng tháng và doanh thu đã công bố có nguồn.",
-  openGraph: { siteName: "IdeaLab", locale: "vi_VN", type: "website" },
+  openGraph: { siteName: "Ngach.app", locale: "vi_VN", type: "website" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -31,7 +31,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <footer className="mt-24 border-t border-border bg-card">
           <div className="mx-auto grid max-w-5xl gap-8 px-4 py-10 text-sm sm:grid-cols-3">
             <div>
-              <div className="font-bold">IdeaLab</div>
+              <div className="font-bold">Ngach.app</div>
               <p className="mt-2 text-muted">Ý tưởng app &amp; SaaS kèm số liệu thật, miễn phí.</p>
             </div>
             <div className="flex flex-col gap-1">
@@ -42,7 +42,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <Link href="/dieu-khoan" className="text-muted hover:text-foreground">Điều khoản sử dụng</Link>
             </div>
             <p className="text-xs text-muted">
-              IdeaLab có thể nhận hoa hồng từ liên kết được đánh dấu Tiếp thị.
+              Ngach.app có thể nhận hoa hồng từ liên kết được đánh dấu Tiếp thị.
               Số liệu doanh thu lấy từ nguồn công khai, xem trang Phương pháp.
             </p>
           </div>
