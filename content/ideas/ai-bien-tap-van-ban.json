@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 1,
+    "max": 3
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "high",
+  "updatedAt": "2026-12-08",
+  "slug": "ai-bien-tap-van-ban",
+  "title": "AI biên tập văn bản",
+  "tagline": "Chỉnh giọng văn và đối chiếu với bản gốc trước khi dùng.",
+  "emoji": "✍️",
+  "color": "blue",
+  "sections": {
+    "idea": "Người dùng dán đoạn nháp, chọn giọng hoặc độ dài mong muốn, rồi so sánh bản gốc và bản chỉnh sửa.",
+    "audience": "Người viết nội dung, chủ shop và freelancer cần chỉnh email, mô tả sản phẩm hoặc đoạn giới thiệu.",
+    "retention": "Mẫu giọng văn lưu sẵn giúp người dùng sửa nhanh những đoạn nháp tiếp theo."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "AI biên tập văn bản",
+      "chỉnh giọng văn bằng AI",
+      "AI text editor"
+    ]
+  },
+  "products": [
+    {
+      "slug": "humanize-ai-text",
+      "name": "Humanize AI Text",
+      "tagline": "Viết lại đoạn văn để giọng điệu tự nhiên và dễ đọc hơn",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://humanizeaitext.ai/",
+      "traffic": {
+        "value": 388580,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/humanizeaitext-ai",
+        "fetchedAt": "2026-12-07"
+      },
+      "research": {
+        "launch": "06/2024",
+        "launchUrl": "https://www.producthunt.com/products/humanize-ai-text-3",
+        "programUrl": "https://humanizeaitext.ai/affiliate",
+        "mvp": "Dùng API văn bản cho luồng dán nội dung, chọn giọng, so sánh trước và sau. Giữ nguyên tên riêng, số liệu và ý gốc là điểm cần kiểm thử."
+      }
+    }
+  ]
+}

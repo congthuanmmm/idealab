@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 4
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "high",
+  "updatedAt": "2026-12-08",
+  "slug": "ai-chinh-sua-anh-san-pham",
+  "title": "AI chỉnh sửa ảnh sản phẩm",
+  "tagline": "Khoanh vùng để đổi phông nền mà không phải dựng lại cả ảnh.",
+  "emoji": "🎨",
+  "color": "pink",
+  "sections": {
+    "idea": "Làm một trình sửa ảnh đơn giản: người dùng tải ảnh, khoanh vùng phông nền, xem kết quả và tải ảnh xuống.",
+    "audience": "Chủ shop nhỏ và người làm nội dung cần ảnh sản phẩm cho nhiều kênh mà không có đội thiết kế riêng.",
+    "retention": "Người dùng quay lại khi cần làm hình cho lô sản phẩm mới hoặc đổi phông nền theo chiến dịch."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "AI chỉnh sửa ảnh sản phẩm",
+      "thay nền ảnh sản phẩm",
+      "AI product photo editor"
+    ]
+  },
+  "products": [
+    {
+      "slug": "dzine",
+      "name": "Dzine",
+      "tagline": "Trình chỉnh ảnh AI cho phép khoanh vùng và sửa chi tiết",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://www.dzine.ai/",
+      "traffic": {
+        "value": 837960,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/dzine.ai/overview/",
+        "fetchedAt": "2026-12-07"
+      },
+      "research": {
+        "launch": "01/2024 (Stylar)",
+        "launchUrl": "https://www.producthunt.com/products/stylar?launch=stylar",
+        "programUrl": "https://www.dzine.ai/affiliate-program/",
+        "mvp": "Bắt đầu bằng tính năng thay nền ảnh sản phẩm qua API ảnh có sẵn. Kiểm tra chữ và hình dáng sản phẩm có còn nguyên, đồng thời đo chi phí cho mỗi ảnh xuất."
+      }
+    }
+  ]
+}
