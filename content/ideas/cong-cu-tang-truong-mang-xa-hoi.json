@@ -112,18 +112,24 @@
         "fetchedAt": "2026-11-30"
       },
       "revenue": {
-        "amountUsd": 49801.0,
+        "amountUsd": 53266,
         "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/post-bridge",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+        "publishedAt": "2026-12-05",
+        "sourceUrl": "https://trustmrr.com/startup/post-bridge?offer=1",
+        "sourceLabel": "TrustMRR · 30 ngày gần nhất, đối chiếu qua Stripe"
       },
       "revenueAllTime": {
-        "amountUsd": 611901.0,
+        "amountUsd": 621897,
         "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/post-bridge",
-        "sourceLabel": "TrustMRR"
+        "publishedAt": "2026-12-05",
+        "sourceUrl": "https://trustmrr.com/startup/post-bridge?offer=1",
+        "sourceLabel": "TrustMRR · đối chiếu qua Stripe"
+      },
+      "research": {
+        "launch": "10/2024",
+        "launchUrl": "https://www.jackfriks.com/wiki",
+        "programUrl": "https://support.post-bridge.com/external-integrations/post-bridge-affiliate-program",
+        "mvp": "Tải video lên, chọn giờ và đăng lên một mạng xã hội. Phần khó nhất là xin quyền đăng qua API và xử lý lỗi khi bài không lên đúng giờ."
       }
     },
     {
@@ -267,5 +273,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-08"
 }

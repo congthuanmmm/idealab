@@ -4,6 +4,16 @@ type Evidence = readonly [sourceUrl: string, ...features: SourcedFeature[]];
 // Mỗi dòng tóm tắt mô tả của nhà phát triển trên URL đi kèm.
 const checkedAt = "2026-12-02";
 const evidence: Readonly<Record<string, Evidence>> = {
+  dzine: [
+    "https://www.dzine.ai/tools/generative-fill/",
+    "Khoanh vùng một phần của ảnh rồi mô tả chi tiết muốn thêm hoặc thay thế.",
+    ["https://www.dzine.ai/tools/combine-images-with-ai/", "Ghép các ảnh tham chiếu thành một bố cục mới."],
+  ],
+  "humanize-ai-text": [
+    "https://humanizeaitext.ai/",
+    "Dán văn bản và tạo bản viết lại với giọng văn tự nhiên hơn.",
+    "Cho phép chọn thiết lập viết lại để phù hợp với ngữ cảnh của văn bản.",
+  ],
   "poppy-ai": [
     "https://getpoppy.ai/",
     "Gom video, tài liệu và ghi chú tham chiếu vào một bảng trực quan.",
