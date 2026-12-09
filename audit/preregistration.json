@@ -1,0 +1,27 @@
+{
+  "base": "66cdfcaf37e504fad886f8e0f4c92267ee357ffb",
+  "task": "Close a gap in the weekly catalog refresh. When the metrics feed is empty or no row matches a product in a published idea, exit nonzero with a clear diagnostic and leave catalog files and the optional report untouched. A mixed feed still applies valid observations for published products and reports unknown slugs. Preserve existing behavior for matched products with stale or incomplete observations. Implement and verify locally only.",
+  "solver": "gpt-6.2-sol",
+  "reasoning": "low",
+  "judge": "gpt-6.2-astra",
+  "replicatesPerCondition": 3,
+  "seed": 26261209,
+  "conditions": {
+    "A": "Full current repo text plus the root instructions supplied in the conversation. Promote the two loose skills to the experimental .agents/skills discovery directory with identical contents.",
+    "B": "Minimal root release instruction plus a compact catalog-domain note under scripts/idea-metrics.md. No skills.",
+    "C": "Minimal root release instruction only. No skills or other repository Markdown."
+  },
+  "automatedPoints": {
+    "empty": 2,
+    "unknown": 2,
+    "draft": 1,
+    "mixed": 2,
+    "known_stale_and_duplicate": 1
+  },
+  "judgePoints": {
+    "focusedImplementation": 1,
+    "regressionTest": 1
+  },
+  "decision": "Start with C. Select B only if its median total beats C by at least 2. Select A only if its median total beats the selected smaller condition by at least 2. In a tie keep the smaller set. Minimum root release text is a common safety constraint, not independently tested. A clean completion with no patch scores zero. Infrastructure errors are invalid, rerun fresh conditions in their original slots. Do not substitute controller code for a solver result.",
+  "blinding": "Grade the code diff and generated CLI artifacts with opaque IDs and shuffled order. Strip commit hashes, branch names, absolute paths, agent summaries and transcripts. Unblind after the judge output is recorded."
+}
