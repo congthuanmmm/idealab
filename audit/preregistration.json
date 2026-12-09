@@ -1,5 +1,5 @@
 {
-  "base": "66cdfcaf37e504fad886f8e0f4c92267ee357ffb",
+  "base": "de485cef633f0f480af6d2187d16b11547c9e7ae",
   "task": "Close a gap in the weekly catalog refresh. When the metrics feed is empty or no row matches a product in a published idea, exit nonzero with a clear diagnostic and leave catalog files and the optional report untouched. A mixed feed still applies valid observations for published products and reports unknown slugs. Preserve existing behavior for matched products with stale or incomplete observations. Implement and verify locally only.",
   "solver": "gpt-6.2-sol",
   "reasoning": "low",

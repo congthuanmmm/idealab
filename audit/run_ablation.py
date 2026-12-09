@@ -11,6 +11,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 import uuid
 import zipfile
 
@@ -41,7 +42,15 @@ GIT_ENV = {
     "GIT_AUTHOR_DATE": "2026-12-09T00:00:00Z",
     "GIT_COMMITTER_DATE": "2026-12-09T00:00:00Z",
 }
-CLI = shutil.which("codex.cmd") or shutil.which("codex")
+CLI = shutil.which("codex.exe") or shutil.which("codex.cmd") or shutil.which("codex")
+
+
+def disabled_host_skills():
+    home = Path.home()
+    paths = sorted({path for directory in (home / ".codex/skills", home / ".agents/skills")
+                    for path in directory.rglob("SKILL.md")})
+    entries = ["{path=" + json.dumps(path.as_posix()) + ",enabled=false}" for path in paths]
+    return "skills.config=[" + ",".join(entries) + "]"
 
 
 def command(args, cwd, **options):
@@ -65,7 +74,7 @@ def agent(model, prompt, cwd, transcript, sandbox):
     completed = subprocess.run(
         [CLI, "exec", "--ephemeral", "--ignore-user-config", "--ignore-rules", "--disable", "plugins",
          "--enable", "skip_host_skill_discovery", "--sandbox", sandbox, "-m", model,
-         "-c", 'model_reasoning_effort="low"', "--json", "-"],
+         "-c", disabled_host_skills(), "-c", 'model_reasoning_effort="low"', "--json", "-"],
         input=prompt, cwd=cwd, capture_output=True, encoding="utf-8", errors="replace", timeout=300,
     )
     write(transcript, completed.stdout)
@@ -222,31 +231,59 @@ def main():
     if args.judge:
         judge(overall)
         return
-    archive = subprocess.check_output(["git", "archive", "--format=zip", SPEC["base"]], cwd=ROOT)
+    archive = subprocess.check_output(["git", "archive", "--format=zip", SPEC["base"], "--", ".", ":(exclude)audit"], cwd=ROOT)
     overall.mkdir()
     (overall / "repos").mkdir()
+    (overall / "templates").mkdir()
     prereg = SPEC_PATH.read_bytes()
     (overall / "preregistration.json").write_bytes(prereg)
     print("Preregistration SHA-256 " + hashlib.sha256(prereg).hexdigest(), flush=True)
     conditions = [condition for condition in SPEC["conditions"] for _ in range(SPEC["replicatesPerCondition"])]
     random.Random(SPEC["seed"]).shuffle(conditions)
-    entries = []
-    for condition in conditions:
-        id = uuid.uuid4().hex[:10]
-        cwd = overall / "repos" / id
-        commit = prepare(cwd, condition, archive, args.baseline)
-        if os.name == "nt":
-            command(["cmd.exe", "/d", "/c", "mklink", "/J", "node_modules", str(args.baseline / "node_modules")], cwd, check=True)
-        else:
-            (cwd / "node_modules").symlink_to(args.baseline / "node_modules", target_is_directory=True)
-        if git(cwd, "status", "--porcelain"):
-            raise RuntimeError("Solver received a dirty checkout")
-        entries.append({"id": id, "condition": condition, "commit": commit})
-    json_file(overall / "assignments.json", entries)
+    templates = {condition: overall / "templates" / condition for condition in SPEC["conditions"]}
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
-        futures = [executor.submit(solve, overall, entry) for entry in entries]
-        for future in concurrent.futures.as_completed(futures):
-            future.result()
+        commits = dict(zip(templates, executor.map(
+            lambda pair: prepare(pair[1], pair[0], archive, args.baseline), templates.items(),
+        )))
+
+    def source_tree(template):
+        return [line for line in git(template, "ls-tree", "-r", "HEAD").splitlines()
+                if not re.search(r"\t(?:AGENTS\.md$|README\.md$|scripts/idea-metrics\.md$|\.agents/skills/|graphify-out/)", line)]
+
+    trees = [source_tree(template) for template in templates.values()]
+    if not all(tree == trees[0] for tree in trees):
+        raise RuntimeError("Conditions differ outside the preregistered text")
+    write(overall / "source-tree.sha256", hashlib.sha256("\n".join(trees[0]).encode()).hexdigest() + "\n")
+
+    def run_slot(slot, condition):
+        for attempt in range(1, 3):
+            id = uuid.uuid4().hex[:10]
+            cwd = overall / "repos" / id
+            command(["git", "clone", "--quiet", "--local", "-c", "core.autocrlf=false",
+                     str(templates[condition]), str(cwd)], overall, check=True)
+            git(cwd, "remote", "remove", "origin")
+            if os.name == "nt":
+                command(["cmd.exe", "/d", "/c", "mklink", "/J", "node_modules", str(args.baseline / "node_modules")], cwd, check=True)
+            else:
+                (cwd / "node_modules").symlink_to(args.baseline / "node_modules", target_is_directory=True)
+            if git(cwd, "status", "--porcelain"):
+                raise RuntimeError("Solver received a dirty checkout")
+            entry = {"id": id, "condition": condition, "commit": commits[condition], "slot": slot, "attempt": attempt}
+            try:
+                solve(overall, entry)
+            except (RuntimeError, subprocess.TimeoutExpired) as error:
+                if (overall / "blind" / (id + ".json")).exists():
+                    raise
+                json_file(overall / "invalid" / (id + ".json"), {**entry, "error": str(error)})
+                if attempt == 2:
+                    raise
+                time.sleep(2)
+            else:
+                return entry
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
+        entries = list(executor.map(run_slot, range(1, len(conditions) + 1), conditions))
+    json_file(overall / "assignments.json", entries)
 
 
 if __name__ == "__main__":
