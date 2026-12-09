@@ -24,12 +24,23 @@ const llmsLinks = new Set([...llms.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map((m
 if (urls.length === 0 || !robots.split(/\r?\n/).includes(`Sitemap: ${canonicalOrigin}/sitemap.xml`)) {
   throw new Error("Expected a nonempty sitemap referenced by robots.txt");
 }
+if (new Set(urls).size !== urls.length) throw new Error("Sitemap contains duplicate URLs");
+
+for (const url of new Set([...urls, ...llmsLinks])) {
+  const page = new URL(url);
+  if (page.origin !== canonicalOrigin || /^\/(?:admin|api|auth|go)(?:\/|$)/.test(page.pathname)) {
+    throw new Error(`Public index contains a noncanonical or private URL: ${url}`);
+  }
+}
 
 async function checkPage(url) {
   const page = new URL(url);
   if (page.origin !== canonicalOrigin) throw new Error(`${url} uses a different canonical origin`);
   if (!llmsLinks.has(page.href)) throw new Error(`${url} is missing from llms.txt`);
   const html = await (await get(new URL(page.pathname + page.search, origin))).text();
+  if (/<meta\b(?=[^>]*\bname="(?:robots|googlebot)")(?=[^>]*\bcontent="[^"<>]*\bnoindex\b)[^>]*>/i.test(html)) {
+    throw new Error(`${url} is in the sitemap with a noindex directive`);
+  }
   const canonical = html.match(/<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]+)"[^>]*>/i)?.[1];
   if (!canonical || new URL(canonical).href !== page.href) {
     throw new Error(`${url} has an unexpected canonical: ${canonical ?? "missing"}`);
