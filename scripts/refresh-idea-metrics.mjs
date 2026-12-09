@@ -52,6 +52,7 @@ async function readFeed() {
 }
 
 const rows = z.array(z.object({ slug: z.string().regex(/^[a-z0-9-]+$/) }).passthrough()).parse(await readFeed());
+if (rows.length === 0) throw new Error("Metrics feed is empty");
 const feed = new Map();
 for (const row of rows) {
   if (feed.has(row.slug)) throw new Error(`Duplicate feed product: ${row.slug}`);
@@ -65,6 +66,7 @@ const productSlugs = new Set();
 const updates = [];
 const warnings = [];
 const writes = [];
+let hasPublishedMatch = false;
 
 for (const name of files) {
   const path = join(directory, name);
@@ -79,6 +81,7 @@ for (const name of files) {
     productSlugs.add(product.slug);
     if (idea.status !== "published") continue;
     const row = feed.get(product.slug);
+    if (row) hasPublishedMatch = true;
     for (const [metric, schema] of Object.entries(metricSchemas)) {
       const parsed = schema.safeParse(row?.[metric]);
       if (!parsed.success) {
@@ -111,6 +114,8 @@ for (const name of files) {
     writes.push([path, (JSON.stringify(idea, null, 2) + "\n").replaceAll("\n", eol)]);
   }
 }
+
+if (!hasPublishedMatch) throw new Error("No metrics feed rows match a product in a published idea");
 
 for (const slug of feed.keys()) {
   if (!productSlugs.has(slug)) warnings.push(`${slug}: unknown catalog product`);

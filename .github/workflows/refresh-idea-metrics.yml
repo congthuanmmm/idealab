@@ -66,7 +66,7 @@ jobs:
           git add -- content/ideas
           git commit -m 'Refresh weekly IdeaLab metrics'
           git push --force-with-lease="refs/heads/$branch:$remote_sha" origin "HEAD:refs/heads/$branch"
-          printf '\n- [ ] Đã kiểm nguồn và chênh lệch trước khi xuất bản.\n' >> "$report"
+          printf '\n- [ ] Đã xác nhận quyền công bố lại số liệu, kiểm nguồn và chênh lệch.\n' >> "$report"
           pr="$(gh pr list --head "$branch" --base "$BASE" --state open --json number --jq '.[0].number // empty')"
           if [ -n "$pr" ]; then
             gh pr edit "$pr" --body-file "$report"

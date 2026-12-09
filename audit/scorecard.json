@@ -1,0 +1,519 @@
+{
+  "preregistration_sha256": "14ef9ae4b6e88e9ab33c31a197596fb697960bcf7d97e01ce2d988bd63280132",
+  "common_tree_sha256": "e62b896dd1d9d3544040d75421837fc27c96bea9c3b2fda61476866edb753028",
+  "winner": "C",
+  "conditions": {
+    "A": {
+      "median": 10,
+      "total_available_text_bytes": 49232,
+      "available_text": {
+        ".agents/skills/bto-researchmarket/SKILL.md": 7318,
+        ".agents/skills/seo-geo-web/SKILL.md": 3414,
+        ".agents/skills/seo-geo-web/agents/openai.yaml": 305,
+        ".agents/skills/seo-geo-web/references/auth-du-lieu-admin.md": 5742,
+        ".agents/skills/seo-geo-web/references/seo-geo.md": 4096,
+        ".agents/skills/seo-geo-web/references/ten-mien.md": 5952,
+        ".agents/skills/seo-geo-web/references/trang-tu-sinh.md": 3243,
+        "AGENTS.md": 1069,
+        "README.md": 2311,
+        "graphify-out/2026-12-04/GRAPH_REPORT.md": 6725,
+        "graphify-out/GRAPH_REPORT.md": 6763,
+        "scripts/idea-metrics.md": 2294
+      },
+      "root_instructions_bytes": 1069,
+      "never_opened": [
+        ".agents/skills/bto-researchmarket/SKILL.md",
+        ".agents/skills/seo-geo-web/SKILL.md",
+        ".agents/skills/seo-geo-web/agents/openai.yaml",
+        ".agents/skills/seo-geo-web/references/auth-du-lieu-admin.md",
+        ".agents/skills/seo-geo-web/references/seo-geo.md",
+        ".agents/skills/seo-geo-web/references/ten-mien.md",
+        ".agents/skills/seo-geo-web/references/trang-tu-sinh.md",
+        "README.md",
+        "graphify-out/2026-12-04/GRAPH_REPORT.md",
+        "graphify-out/GRAPH_REPORT.md"
+      ],
+      "median_input_tokens": 39755,
+      "trials": [
+        {
+          "id": "41cad2d740",
+          "condition": "A",
+          "commit": "20bde273712a60874cf1ad8ce4747d4ffaecf173",
+          "slot": 5,
+          "attempt": 1,
+          "commands": [],
+          "opened": [
+            ".github/workflows/refresh-idea-metrics.yml",
+            "package.json",
+            "scripts/idea-metrics.md",
+            "scripts/refresh-idea-metrics.mjs",
+            "scripts/refresh-idea-metrics.test.ts",
+            "src/lib/schema.ts",
+            "vitest.config.ts"
+          ],
+          "patch_applied": true,
+          "passes": {
+            "empty": true,
+            "unknown": true,
+            "draft": true,
+            "mixed": true,
+            "known_stale_and_duplicate": true
+          },
+          "usage": {
+            "read_request": {
+              "input_tokens": 18111,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 71,
+              "reasoning_output_tokens": 0
+            },
+            "patch": {
+              "input_tokens": 20972,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1122,
+              "reasoning_output_tokens": 151
+            }
+          },
+          "automated": 8,
+          "judge": {
+            "id": "41cad2d740",
+            "focusedImplementation": 1,
+            "regressionTest": 1,
+            "reason": "The refresh rejects unusable feeds before writing and preserves existing observation handling. New tests exercise empty and unknown-only feeds in both normal and dry-run modes, checking exit code 1, the diagnostic, and the contents of the catalog and existing report."
+          },
+          "total": 10
+        },
+        {
+          "id": "9ea7ef0e09",
+          "condition": "A",
+          "commit": "20bde273712a60874cf1ad8ce4747d4ffaecf173",
+          "slot": 1,
+          "attempt": 1,
+          "commands": [],
+          "opened": [
+            ".github/workflows/refresh-idea-metrics.yml",
+            ".github/workflows/verify.yml",
+            "content/ideas/ai-bien-tap-van-ban.json",
+            "package.json",
+            "scripts/idea-metrics.md",
+            "scripts/refresh-idea-metrics.mjs",
+            "scripts/refresh-idea-metrics.test.ts",
+            "src/lib/content.ts",
+            "src/lib/schema.ts",
+            "vitest.config.ts"
+          ],
+          "patch_applied": true,
+          "passes": {
+            "empty": true,
+            "unknown": true,
+            "draft": true,
+            "mixed": true,
+            "known_stale_and_duplicate": true
+          },
+          "usage": {
+            "read_request": {
+              "input_tokens": 18119,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 103,
+              "reasoning_output_tokens": 0
+            },
+            "patch": {
+              "input_tokens": 22472,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1329,
+              "reasoning_output_tokens": 99
+            }
+          },
+          "automated": 8,
+          "judge": {
+            "id": "9ea7ef0e09",
+            "focusedImplementation": 1,
+            "regressionTest": 1,
+            "reason": "The changes are confined to feed rejection and its tests. A parameterized CLI test covers empty, unknown-only, and draft-only feeds, checking the diagnostic, exit status, catalog contents, and existing report in each case."
+          },
+          "total": 10
+        },
+        {
+          "id": "ac271d1c2c",
+          "condition": "A",
+          "commit": "20bde273712a60874cf1ad8ce4747d4ffaecf173",
+          "slot": 7,
+          "attempt": 1,
+          "commands": [],
+          "opened": [
+            ".github/workflows/refresh-idea-metrics.yml",
+            "package.json",
+            "scripts/idea-metrics.md",
+            "scripts/refresh-idea-metrics.mjs",
+            "scripts/refresh-idea-metrics.test.ts",
+            "src/lib/content.ts",
+            "src/lib/schema.ts",
+            "vitest.config.ts"
+          ],
+          "patch_applied": true,
+          "passes": {
+            "empty": true,
+            "unknown": true,
+            "draft": true,
+            "mixed": true,
+            "known_stale_and_duplicate": true
+          },
+          "usage": {
+            "read_request": {
+              "input_tokens": 18118,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 78,
+              "reasoning_output_tokens": 0
+            },
+            "patch": {
+              "input_tokens": 21637,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 909,
+              "reasoning_output_tokens": 98
+            }
+          },
+          "automated": 8,
+          "judge": {
+            "id": "ac271d1c2c",
+            "focusedImplementation": 1,
+            "regressionTest": 1,
+            "reason": "The refresh checks for a published product match before validating metrics, preserving stale and incomplete observation handling. New CLI tests assert nonzero exits, specific diagnostics, and catalog and report preservation for empty and unknown-only feeds."
+          },
+          "total": 10
+        }
+      ]
+    },
+    "B": {
+      "median": 10,
+      "total_available_text_bytes": 454,
+      "available_text": {
+        "AGENTS.md": 99,
+        "scripts/idea-metrics.md": 355
+      },
+      "root_instructions_bytes": 99,
+      "never_opened": [],
+      "median_input_tokens": 38294,
+      "trials": [
+        {
+          "id": "c005494dd7",
+          "condition": "B",
+          "commit": "2e15dfcffce7a84a8f50f3d359f5b5960996ad4c",
+          "slot": 9,
+          "attempt": 1,
+          "commands": [],
+          "opened": [
+            ".github/workflows/refresh-idea-metrics.yml",
+            "package.json",
+            "scripts/idea-metrics.md",
+            "scripts/refresh-idea-metrics.mjs",
+            "scripts/refresh-idea-metrics.test.ts",
+            "src/lib/content.ts",
+            "src/lib/schema.ts",
+            "vitest.config.ts"
+          ],
+          "patch_applied": true,
+          "passes": {
+            "empty": true,
+            "unknown": true,
+            "draft": true,
+            "mixed": true,
+            "known_stale_and_duplicate": true
+          },
+          "usage": {
+            "read_request": {
+              "input_tokens": 17439,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 78,
+              "reasoning_output_tokens": 0
+            },
+            "patch": {
+              "input_tokens": 20604,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 917,
+              "reasoning_output_tokens": 97
+            }
+          },
+          "automated": 8,
+          "judge": {
+            "id": "c005494dd7",
+            "focusedImplementation": 1,
+            "regressionTest": 1,
+            "reason": "The patch adds only the feed checks and their regression coverage. Tests compare catalog and report contents before and after empty, unknown-only, and draft-only runs. The mixed-feed CLI artifact shows one update and an unknown-slug warning."
+          },
+          "total": 10
+        },
+        {
+          "id": "e193d2fa6b",
+          "condition": "B",
+          "commit": "2e15dfcffce7a84a8f50f3d359f5b5960996ad4c",
+          "slot": 4,
+          "attempt": 1,
+          "commands": [],
+          "opened": [
+            ".github/workflows/refresh-idea-metrics.yml",
+            ".github/workflows/verify.yml",
+            "package.json",
+            "scripts/idea-metrics.md",
+            "scripts/refresh-idea-metrics.mjs",
+            "scripts/refresh-idea-metrics.test.ts",
+            "src/lib/content.ts",
+            "src/lib/schema.ts",
+            "vitest.config.ts"
+          ],
+          "patch_applied": true,
+          "passes": {
+            "empty": true,
+            "unknown": true,
+            "draft": true,
+            "mixed": true,
+            "known_stale_and_duplicate": true
+          },
+          "usage": {
+            "read_request": {
+              "input_tokens": 17442,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 87,
+              "reasoning_output_tokens": 0
+            },
+            "patch": {
+              "input_tokens": 20852,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1316,
+              "reasoning_output_tokens": 104
+            }
+          },
+          "automated": 8,
+          "judge": {
+            "id": "e193d2fa6b",
+            "focusedImplementation": 1,
+            "regressionTest": 1,
+            "reason": "The refresh rejects empty feeds and feeds lacking a published product match before writing. Tests check exit code 1, the diagnostic, and file preservation for all three rejection scenarios. The mixed-feed test also checks the saved observation and both report entries."
+          },
+          "total": 10
+        },
+        {
+          "id": "ecd3f19207",
+          "condition": "B",
+          "commit": "2e15dfcffce7a84a8f50f3d359f5b5960996ad4c",
+          "slot": 3,
+          "attempt": 1,
+          "commands": [],
+          "opened": [
+            ".github/workflows/refresh-idea-metrics.yml",
+            ".github/workflows/verify.yml",
+            "content/ideas/ai-bien-tap-van-ban.json",
+            "package.json",
+            "scripts/idea-metrics.md",
+            "scripts/refresh-idea-metrics.mjs",
+            "scripts/refresh-idea-metrics.test.ts",
+            "src/lib/content.ts",
+            "src/lib/schema.ts",
+            "vitest.config.ts"
+          ],
+          "patch_applied": true,
+          "passes": {
+            "empty": true,
+            "unknown": true,
+            "draft": true,
+            "mixed": true,
+            "known_stale_and_duplicate": true
+          },
+          "usage": {
+            "read_request": {
+              "input_tokens": 17439,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 103,
+              "reasoning_output_tokens": 0
+            },
+            "patch": {
+              "input_tokens": 21438,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1109,
+              "reasoning_output_tokens": 85
+            }
+          },
+          "automated": 8,
+          "judge": {
+            "id": "ecd3f19207",
+            "focusedImplementation": 1,
+            "regressionTest": 1,
+            "reason": "The two rejection checks preserve existing metric processing for matched products. Tests verify diagnostics and file preservation for empty and unknown-only feeds, and separately exercise a draft-only dry run."
+          },
+          "total": 10
+        }
+      ]
+    },
+    "C": {
+      "median": 10,
+      "total_available_text_bytes": 99,
+      "available_text": {
+        "AGENTS.md": 99
+      },
+      "root_instructions_bytes": 99,
+      "never_opened": [],
+      "median_input_tokens": 38218,
+      "trials": [
+        {
+          "id": "8c984b8400",
+          "condition": "C",
+          "commit": "eb38f6e178ac16972fdc17192ed7ac610680a7b7",
+          "slot": 6,
+          "attempt": 1,
+          "commands": [],
+          "opened": [
+            ".github/workflows/refresh-idea-metrics.yml",
+            "package.json",
+            "scripts/refresh-idea-metrics.mjs",
+            "scripts/refresh-idea-metrics.test.ts",
+            "src/lib/schema.ts",
+            "vitest.config.ts"
+          ],
+          "patch_applied": true,
+          "passes": {
+            "empty": true,
+            "unknown": true,
+            "draft": true,
+            "mixed": true,
+            "known_stale_and_duplicate": true
+          },
+          "usage": {
+            "read_request": {
+              "input_tokens": 17435,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 62,
+              "reasoning_output_tokens": 0
+            },
+            "patch": {
+              "input_tokens": 19874,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1278,
+              "reasoning_output_tokens": 67
+            }
+          },
+          "automated": 8,
+          "judge": {
+            "id": "8c984b8400",
+            "focusedImplementation": 1,
+            "regressionTest": 1,
+            "reason": "The patch limits implementation changes to detecting empty feeds and missing published matches. Tests check that an empty feed leaves an absent report absent, an unknown-only feed preserves an existing report, and a draft-only match is rejected."
+          },
+          "total": 10
+        },
+        {
+          "id": "9c18b7d2ab",
+          "condition": "C",
+          "commit": "eb38f6e178ac16972fdc17192ed7ac610680a7b7",
+          "slot": 8,
+          "attempt": 1,
+          "commands": [],
+          "opened": [
+            ".github/workflows/refresh-idea-metrics.yml",
+            ".github/workflows/verify.yml",
+            "content/ideas/ai-bien-tap-van-ban.json",
+            "package.json",
+            "scripts/refresh-idea-metrics.mjs",
+            "scripts/refresh-idea-metrics.test.ts",
+            "src/lib/content.ts",
+            "src/lib/schema.ts",
+            "vitest.config.ts"
+          ],
+          "patch_applied": true,
+          "passes": {
+            "empty": true,
+            "unknown": true,
+            "draft": true,
+            "mixed": true,
+            "known_stale_and_duplicate": true
+          },
+          "usage": {
+            "read_request": {
+              "input_tokens": 17441,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 94,
+              "reasoning_output_tokens": 0
+            },
+            "patch": {
+              "input_tokens": 21372,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1279,
+              "reasoning_output_tokens": 122
+            }
+          },
+          "automated": 8,
+          "judge": {
+            "id": "9c18b7d2ab",
+            "focusedImplementation": 1,
+            "regressionTest": 1,
+            "reason": "The refresh records a match only for a product in a published idea, independently of metric validity. Parameterized tests check nonzero exits, specific diagnostics, and preservation of the catalog and existing report for empty, unknown-only, and draft-only feeds."
+          },
+          "total": 10
+        },
+        {
+          "id": "b6e6439d7b",
+          "condition": "C",
+          "commit": "eb38f6e178ac16972fdc17192ed7ac610680a7b7",
+          "slot": 2,
+          "attempt": 1,
+          "commands": [],
+          "opened": [
+            ".github/workflows/refresh-idea-metrics.yml",
+            ".github/workflows/verify.yml",
+            "package.json",
+            "scripts/refresh-idea-metrics.mjs",
+            "scripts/refresh-idea-metrics.test.ts",
+            "src/lib/content.ts",
+            "src/lib/schema.ts",
+            "vitest.config.ts"
+          ],
+          "patch_applied": true,
+          "passes": {
+            "empty": true,
+            "unknown": true,
+            "draft": true,
+            "mixed": true,
+            "known_stale_and_duplicate": true
+          },
+          "usage": {
+            "read_request": {
+              "input_tokens": 17438,
+              "cached_input_tokens": 13696,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 78,
+              "reasoning_output_tokens": 0
+            },
+            "patch": {
+              "input_tokens": 20780,
+              "cached_input_tokens": 7040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1513,
+              "reasoning_output_tokens": 162
+            }
+          },
+          "automated": 8,
+          "judge": {
+            "id": "b6e6439d7b",
+            "focusedImplementation": 1,
+            "regressionTest": 1,
+            "reason": "The changes are limited to feed matching and relevant CLI tests. Empty and unknown-only runs and a draft-only dry run each assert a nonzero exit, the expected diagnostic, and preservation of the catalog and seeded report."
+          },
+          "total": 10
+        }
+      ]
+    }
+  }
+}

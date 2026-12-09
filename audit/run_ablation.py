@@ -9,6 +9,7 @@ from pathlib import Path
 import random
 import re
 import shutil
+import statistics
 import subprocess
 import tempfile
 import time
@@ -266,15 +267,60 @@ def judge(overall):
     json_file(overall / "judgments.json", grades)
 
 
+def score(overall):
+    grades = {grade["id"]: grade for grade in json.loads((overall / "judgments.json").read_text(encoding="utf-8"))}
+    runs = [json.loads(path.read_text(encoding="utf-8")) for path in sorted((overall / "results").glob("*.json"))]
+    conditions = {}
+    for condition in SPEC["conditions"]:
+        trials = []
+        for run in runs:
+            if run["condition"] != condition:
+                continue
+            grade = grades[run["id"]]
+            points = sum(grade[key] for key in SPEC["judgePoints"]) if run["patch_applied"] else 0
+            trials.append({**run, "judge": grade, "total": run["automated"] + points})
+        if len(trials) != SPEC["replicatesPerCondition"]:
+            raise RuntimeError(f"Missing replicate for {condition}")
+        template = overall / "templates" / condition
+        docs = {path: (template / path).stat().st_size for path in git(template, "ls-files").splitlines()
+                if path.endswith(".md") or path.startswith(".agents/skills/")}
+        conditions[condition] = {
+            "median": statistics.median(trial["total"] for trial in trials),
+            "total_available_text_bytes": sum(docs.values()),
+            "available_text": docs,
+            "root_instructions_bytes": docs.get("AGENTS.md", 0),
+            "never_opened": sorted(path for path in docs if path != "AGENTS.md" and
+                                   not any(path in trial["opened"] for trial in trials)),
+            "median_input_tokens": statistics.median(sum(phase["input_tokens"] for phase in trial["usage"].values())
+                                                     for trial in trials),
+            "trials": trials,
+        }
+    winner = "C"
+    for condition in ("B", "A"):
+        if conditions[condition]["median"] >= conditions[winner]["median"] + 2:
+            winner = condition
+    json_file(overall / "scorecard.json", {
+        "preregistration_sha256": hashlib.sha256((overall / "preregistration.json").read_bytes()).hexdigest(),
+        "common_tree_sha256": (overall / "source-tree.sha256").read_text(encoding="utf-8").strip(),
+        "winner": winner,
+        "conditions": conditions,
+    })
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("baseline", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--text-source", type=Path, help="Directory containing the original untracked skill and Graphify text")
     parser.add_argument("--judge", action="store_true")
+    parser.add_argument("--score", action="store_true")
     args = parser.parse_args()
     overall = args.output.resolve()
     if args.judge:
         judge(overall)
+        return
+    if args.score:
+        score(overall)
         return
     archive = subprocess.check_output(["git", "archive", "--format=zip", SPEC["base"], "--", ".", ":(exclude)audit"], cwd=ROOT)
     overall.mkdir()
@@ -286,9 +332,10 @@ def main():
     conditions = [condition for condition in SPEC["conditions"] for _ in range(SPEC["replicatesPerCondition"])]
     random.Random(SPEC["seed"]).shuffle(conditions)
     templates = {condition: overall / "templates" / condition for condition in SPEC["conditions"]}
+    text_source = args.text_source or args.baseline
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
         commits = dict(zip(templates, executor.map(
-            lambda pair: prepare(pair[1], pair[0], archive, args.baseline), templates.items(),
+            lambda pair: prepare(pair[1], pair[0], archive, text_source), templates.items(),
         )))
 
     def source_tree(template):
