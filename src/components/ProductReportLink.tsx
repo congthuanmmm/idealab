@@ -29,9 +29,9 @@ export function ProductReportLink({ slug, nicheSlug, name }: { slug: string; nic
           window.location.assign(href + window.location.search);
         }
       }}
-      className="inline-flex min-h-11 items-center rounded-lg bg-[#8ac0f2] px-3 text-xs font-bold text-slate-950 transition-colors hover:bg-[#acdfff] focus-visible:outline-2 focus-visible:outline-offset-2"
+      className="inline-flex min-h-11 items-center rounded-lg bg-accent px-4 text-sm font-semibold text-accent-foreground transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
     >
-      Báo cáo
+      Đọc báo cáo thị trường
     </Link>
   );
 }

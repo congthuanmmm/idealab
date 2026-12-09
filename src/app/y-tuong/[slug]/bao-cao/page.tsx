@@ -24,50 +24,81 @@ export default async function ReportPage({ params }: ReportPageProps) {
 
   const report = getMarketReport(idea.slug);
   const scores = [
-    { title: "GAP thị trường", assessment: report?.gap, note: "Độ mạnh của bằng chứng về khoảng trống." },
-    { title: "Độ khó build", assessment: report?.buildDifficulty, note: "Ước tính kỹ thuật cho phạm vi MVP." },
+    { title: "GAP thị trường", assessment: report?.gap, note: "Độ mạnh của bằng chứng về khoảng trống tại Việt Nam." },
+    { title: "Độ khó build", assessment: report?.buildDifficulty, note: "Ước tính kỹ thuật cho phạm vi MVP ban đầu." },
   ];
 
   return (
     <>
       <Header />
-      <main className="mx-auto max-w-5xl px-4 pb-12 sm:px-6">
-        <Link href={`/y-tuong/${idea.slug}`} className="inline-flex min-h-11 items-center text-sm text-muted underline underline-offset-4 hover:text-foreground">
-          ← Quay lại trang ngách
-        </Link>
-        <article className="mx-auto max-w-4xl">
-          <header className="mb-7 mt-5 sm:mb-9">
-            <p className="text-sm font-semibold text-indigo-700 dark:text-indigo-200">Báo cáo thị trường Việt Nam</p>
-            <h1 className="mt-3 text-3xl font-bold leading-tight sm:text-5xl">{idea.title}</h1>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">{report?.teaser ?? idea.tagline}</p>
-          </header>
+      <main className="mx-auto max-w-5xl px-4 pt-6 pb-12">
+        <nav aria-label="Breadcrumb" className="text-sm text-muted">
+          <Link href="/" className="transition-colors duration-200 hover:text-foreground">
+            Ngach.app
+          </Link>{" "}
+          <span aria-hidden="true">/</span>{" "}
+          <Link href={`/y-tuong/${idea.slug}`} className="transition-colors duration-200 hover:text-foreground">
+            {idea.title}
+          </Link>{" "}
+          <span aria-hidden="true">/</span> <span className="text-foreground">Báo cáo thị trường Việt Nam</span>
+        </nav>
+
+        <header className="mt-6 text-center">
+          <h1 id="report-title" className="text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-5xl">
+            {idea.title}
+          </h1>
+          <p className="mx-auto mt-4 max-w-[65ch] text-base leading-[1.7] text-muted">
+            {report?.teaser ?? idea.tagline}
+          </p>
+        </header>
+
+        <article aria-labelledby="report-title" className="mt-8 max-w-4xl">
           {scores.some(({ assessment }) => assessment) && (
-            <section aria-label="Tổng quan điểm" className="mb-8 grid gap-3 sm:grid-cols-2">
+            <section
+              aria-label="Tổng quan điểm"
+              className="mb-10 grid gap-6 border-y border-border py-6 sm:grid-cols-2 sm:gap-8"
+            >
               {scores.map(({ title, assessment, note }) => {
                 if (!assessment) return null;
                 const score = scoreOutOfTen(assessment.criteria);
                 return (
-                  <div key={title} className="rounded-xl border border-border bg-card p-4 sm:p-5">
-                    <h2 className="text-sm font-bold">{title}</h2>
-                    <p className="my-1.5 text-3xl font-bold tabular-nums">{displayMarketScore(score)}<span className="text-lg text-muted">/10</span></p>
-                    <div aria-hidden="true" className="h-2 overflow-hidden rounded-full bg-input">
-                      <div className="h-full rounded-full bg-indigo-600 dark:bg-indigo-300" style={{ width: `${score * 10}%` }} />
+                  <div key={title}>
+                    <h2 className="text-base font-bold text-foreground">{title}</h2>
+                    <p className="my-2 text-xl font-extrabold tabular-nums tracking-[-0.02em] text-foreground">
+                      {displayMarketScore(score)}
+                      <span className="text-base font-medium text-muted">/10</span>
+                    </p>
+                    <div aria-hidden="true" className="h-2 overflow-hidden rounded-full bg-surface-subtle">
+                      <div className="h-full rounded-full bg-accent" style={{ width: `${score * 10}%` }} />
                     </div>
-                    <p className="mt-2 text-sm text-muted">{note}</p>
+                    <p className="mt-2.5 text-sm text-muted">{note}</p>
                   </div>
                 );
               })}
             </section>
           )}
+
           {report && idea.products[0] ? (
             <MarketReportArticle slug={idea.products[0].slug} nicheSlug={idea.slug} />
           ) : (
-            <p className="rounded-xl border border-border bg-card p-5 text-muted">Ngách này chưa có báo cáo đã kiểm tra.</p>
+            <p className="border-y border-border py-5 text-base text-muted">
+              Ngách này chưa có báo cáo đã kiểm tra.
+            </p>
           )}
-          <aside className="mt-10 rounded-xl border border-border bg-card p-5">
-            <p className="text-xs uppercase tracking-widest text-muted">Bước tiếp theo</p>
-            <p className="mt-1 font-bold">Chọn một sản phẩm trong ngách để học: họ làm gì, thu tiền thế nào, còn thiếu gì.</p>
-            <Link href={stepAnchor(3)} className="mt-2 inline-block text-sm font-semibold underline underline-offset-4 hover:text-muted">Xem hướng dẫn bước 3 →</Link>
+
+          <aside className="mt-12 border-t border-border pt-6">
+            <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">
+              Bước tiếp theo: chọn một sản phẩm để phân tích
+            </h2>
+            <p className="mt-2 max-w-[65ch] text-base leading-relaxed text-muted">
+              Xem đối thủ trong ngách làm gì, thu tiền thế nào và người dùng còn thiếu gì trước khi viết spec.
+            </p>
+            <Link
+              href={stepAnchor(3)}
+              className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 transition-colors duration-200 hover:text-accent-hover"
+            >
+              Xem hướng dẫn bước 3 →
+            </Link>
           </aside>
         </article>
       </main>
