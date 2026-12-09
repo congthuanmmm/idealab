@@ -39,34 +39,55 @@ export default async function ClicksPage({ searchParams }: { searchParams: Promi
     .map((p) => ({ p, c: counts.get(p.slug) ?? { total: 0, affiliate: 0 } }))
     .sort((a, b) => b.c.total - a.c.total);
   const total = rows.reduce((s, r) => s + r.c.total, 0);
+
   return (
     <main className="mx-auto max-w-4xl px-4 py-10">
-      <h1 className="text-2xl font-bold">Click Visit Site</h1>
-      <div className="mt-4 flex gap-2 text-sm">
-        {Object.keys(RANGES).map((k) => (
-          <a key={k} href={`?range=${k}`} className={`rounded-md border px-3 py-1 ${k === rangeKey ? "btn-primary border-foreground bg-foreground text-background dark:border-transparent" : "border-border bg-card"}`}>
-            {k === "all" ? "Tất cả" : `${k} ngày`}
-          </a>
-        ))}
-        <span className="ml-auto self-center text-muted">Tổng: {total}</span>
-      </div>
-      {error && <p className="mt-4 rounded-md bg-amber-100 p-3 text-amber-800 dark:bg-amber-900/30 dark:text-amber-400 text-sm">{error}</p>}
-      <table className="mt-6 w-full rounded-xl border border-border bg-card text-sm">
-        <thead className="text-left text-xs uppercase text-muted">
-          <tr><th className="p-3">Sản phẩm</th><th className="p-3">Ý tưởng</th><th className="p-3">Link hiện tại</th><th className="p-3 text-right">Tổng click</th><th className="p-3 text-right">Click affiliate</th></tr>
-        </thead>
-        <tbody>
-          {rows.map(({ p, c }) => (
-            <tr key={p.slug} className="border-t border-border">
-              <td className="p-3 font-bold">{p.name}</td>
-              <td className="p-3 text-xs">{p.idea.title}</td>
-              <td className="p-3 text-xs">{p.affiliateUrl ? "Affiliate" : "Trang chủ"}</td>
-              <td className="p-3 text-right">{c.total}</td>
-              <td className="p-3 text-right">{c.affiliate}</td>
-            </tr>
+      <h1 className="text-center text-3xl font-extrabold tracking-[-0.03em] text-foreground">Lượt bấm Xem trang</h1>
+      <div className="mt-5 flex flex-wrap items-center gap-3 text-sm">
+        <div className="inline-flex rounded-lg bg-surface-subtle p-1">
+          {Object.keys(RANGES).map((k) => (
+            <a
+              key={k}
+              href={`?range=${k}`}
+              className={`inline-flex min-h-9 items-center rounded-md px-3.5 font-medium transition-colors duration-200 ${
+                k === rangeKey ? "bg-card font-semibold text-foreground shadow-xs" : "text-muted hover:text-foreground"
+              }`}
+            >
+              {k === "all" ? "Tất cả" : `${k} ngày`}
+            </a>
           ))}
-        </tbody>
-      </table>
+        </div>
+        <span className="ml-auto tabular-nums text-muted">
+          Tổng: <strong className="text-foreground">{total}</strong>
+        </span>
+      </div>
+      {error && (
+        <p className="mt-4 rounded-lg border border-border bg-surface-subtle p-4 text-sm text-foreground">{error}</p>
+      )}
+      <div className="mt-6 overflow-x-auto rounded-xl border border-border bg-card">
+        <table className="w-full text-left text-sm">
+          <thead className="border-b border-border bg-surface-subtle/60 text-muted">
+            <tr>
+              <th className="p-3 font-medium">Sản phẩm</th>
+              <th className="p-3 font-medium">Ý tưởng</th>
+              <th className="p-3 font-medium">Link hiện tại</th>
+              <th className="p-3 text-right font-medium">Tổng click</th>
+              <th className="p-3 text-right font-medium">Click tiếp thị</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(({ p, c }) => (
+              <tr key={p.slug} className="border-t border-border">
+                <td className="p-3 text-base font-semibold text-foreground">{p.name}</td>
+                <td className="p-3 text-sm text-muted">{p.idea.title}</td>
+                <td className="p-3 text-sm text-muted">{p.affiliateUrl ? "Tiếp thị" : "Trang chủ"}</td>
+                <td className="p-3 text-right tabular-nums">{c.total}</td>
+                <td className="p-3 text-right tabular-nums">{c.affiliate}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </main>
   );
 }

@@ -1,0 +1,61 @@
+{
+  "title": "Bắt đầu: từ chọn ngách đến build app bằng AI",
+  "description": "Quy trình 5 bước cho người mới: chọn ngách, xem báo cáo thị trường, chọn sản phẩm để học, build bằng Cẩm nang Vibe Code, ra mắt và thu tiền. Mỗi bước có bài nên đọc.",
+  "intro": "Ngach.app có ba phần: số liệu ngách, báo cáo thị trường và Cẩm nang Vibe Code. Trang này xếp chúng thành một thứ tự đọc. Mỗi bước có một bài nên đọc ngay và vài bài đọc thêm khi cần. Bạn không cần đọc hết, chỉ cần đi đúng bước mình đang ở.",
+  "steps": [
+    {
+      "id": "chon-ngach",
+      "title": "Chọn ngách",
+      "summary": "Lọc ngách theo nền tảng, thời gian build và cách kiếm tiền. Mục tiêu là ra một ngách đủ nhỏ để thử, chưa phải chốt ý tưởng cuối cùng.",
+      "actions": [
+        { "label": "Mở Bộ chọn ngách", "href": "/cam-nang/huong-dan/xac-thuc-y-tuong-7-ngay#bo-chon-ngach", "note": "Cần đăng nhập Google" },
+        { "label": "Xem tất cả ngách", "href": "/#y-tuong" }
+      ],
+      "must": "huong-dan/xac-thuc-y-tuong-7-ngay",
+      "more": ["huong-dan/tim-y-tuong-tu-cho-dau", "thuat-ngu/icp", "hoi-dap/khong-biet-code-lam-app-duoc-khong"]
+    },
+    {
+      "id": "xem-bao-cao",
+      "title": "Xem báo cáo thị trường",
+      "summary": "Trong trang ngách, mở Báo cáo để xem đối thủ, giá, khoảng trống, rủi ro và kết luận nên thử MVP, cần xác thực thêm hay chưa nên build. Chú ý mục số bị từ chối in: đó là những con số lan truyền nhưng không truy được nguồn.",
+      "actions": [
+        { "label": "Chọn một ngách để xem báo cáo", "href": "/#y-tuong", "note": "Báo cáo cần đăng nhập Google" }
+      ],
+      "must": "thuat-ngu/tam-sam-som",
+      "more": ["huong-dan/nghien-cuu-thi-truong-voi-ai"]
+    },
+    {
+      "id": "chon-san-pham",
+      "title": "Chọn sản phẩm để học",
+      "summary": "Chọn một hai sản phẩm đang có doanh thu trong ngách để xem họ làm gì, thu tiền thế nào và người dùng còn thiếu gì. Mục đích là tìm chỗ bạn làm khác đi, không phải sao chép. Đừng dùng tên, logo, giao diện hay nội dung của họ.",
+      "actions": [
+        { "label": "Xem sản phẩm trong ngách", "href": "/#top-san-pham" }
+      ],
+      "must": "thuat-ngu/teardown",
+      "more": ["thuat-ngu/cau-dinh-vi", "hoi-dap/tu-build-hay-thue-saas", "hoi-dap/build-cho-minh-hay-cho-nguoi-khac"],
+      "carry": [
+        "Ngách bạn chọn và một câu mô tả người dùng chính.",
+        "Một điểm sản phẩm kia làm chưa tốt mà bạn sẽ làm tốt hơn.",
+        "Câu định vị một dòng cho sản phẩm của bạn."
+      ]
+    },
+    {
+      "id": "build",
+      "title": "Build bằng Cẩm nang Vibe Code",
+      "summary": "Viết spec cùng AI trước, chia thành ticket nhỏ, xây phần lõi rồi mới làm giao diện, và tự kiểm tra kết quả. Mang ba ý ghi ở bước 3 vào spec để AI không build chung chung.",
+      "actions": [
+        { "label": "Mở Cẩm nang Vibe Code", "href": "/cam-nang" }
+      ],
+      "must": "huong-dan/viet-spec-voi-ai",
+      "more": ["huong-dan/quy-trinh-spec-ticket-build", "huong-dan/thu-tu-xay-mvp", "hoi-dap/kiem-tra-ket-qua-ai", "huong-dan/bao-mat-api-key-voi-ai-agent"]
+    },
+    {
+      "id": "ra-mat",
+      "title": "Ra mắt và thu tiền",
+      "summary": "Đưa bản đầu tiên lên mạng, đặt giá, nhận thanh toán và đo xem người dùng thật làm gì. Bước này ngắn gọn vì Cẩm nang có sẵn bài chi tiết cho từng việc.",
+      "actions": [],
+      "must": "huong-dan/dua-san-pham-len-mang",
+      "more": ["huong-dan/dinh-gia-san-pham-saas", "huong-dan/tu-dong-hoa-thanh-toan", "huong-dan/do-luong-voi-posthog"]
+    }
+  ]
+}

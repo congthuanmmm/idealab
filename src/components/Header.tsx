@@ -1,23 +1,36 @@
-import Image from "next/image";
 import Link from "next/link";
 import { HeaderAccount, LoginLink } from "./HeaderAccount";
+import { HeaderNav } from "./HeaderNav";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
   return (
-    <header className="mx-auto grid max-w-5xl grid-cols-[1fr_auto] items-center gap-x-4 gap-y-1 px-4 py-4 lg:grid-cols-[auto_1fr_auto] lg:gap-y-3 lg:py-5">
-      <Link href="/" className="relative col-start-1 row-start-1 block h-12 w-[174px] overflow-hidden rounded-lg max-[374px]:h-9 max-[374px]:w-[131px]" aria-label="Ngach.app">
-        <Image src="/brand/ngach-app.png" width={217} height={73} loading="eager" alt="" className="absolute -left-[24px] -top-[13px] max-w-none max-[374px]:-left-[18px] max-[374px]:-top-[10px] max-[374px]:h-auto max-[374px]:w-[163px]" />
-      </Link>
-      <nav aria-label="Điều hướng chính" className="col-span-2 row-start-2 flex flex-wrap items-center gap-x-4 gap-y-0.5 text-xs font-medium sm:text-sm lg:col-span-1 lg:col-start-2 lg:row-start-1 lg:justify-end [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">
-        <Link href="/#y-tuong" className="text-muted hover:text-foreground">Ý tưởng</Link>
-        <Link href="/#top-san-pham" className="text-muted hover:text-foreground">Top sản phẩm</Link>
-        <Link href="/cam-nang" className="text-muted hover:text-foreground">Cẩm nang Vibe Code</Link>
-        <Link href="/phuong-phap" className="text-muted hover:text-foreground">Phương pháp</Link>
-      </nav>
-      <div className="col-start-2 row-start-1 flex items-center gap-2 lg:col-start-3">
-        <ThemeToggle />
-        {process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ? <HeaderAccount /> : <LoginLink />}
+    <header className="sticky top-0 z-30 border-b border-border/80 bg-background/90 backdrop-blur-md">
+      <div className="mx-auto grid max-w-5xl grid-cols-[1fr_auto] items-center gap-x-4 gap-y-1 px-4 py-2.5 lg:grid-cols-[auto_1fr_auto] lg:py-3">
+        <Link
+          href="/"
+          className="col-start-1 row-start-1 inline-flex min-h-11 items-center gap-2.5 text-xl font-extrabold tracking-[-0.03em] text-foreground transition-opacity duration-200 hover:opacity-85"
+          aria-label="Ngach.app"
+        >
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 28 28"
+            className="size-7 shrink-0"
+            fill="none"
+          >
+            <rect x="2" y="16" width="6" height="10" rx="1.75" className="fill-accent/45" />
+            <rect x="11" y="10" width="6" height="16" rx="1.75" className="fill-accent/75" />
+            <rect x="20" y="3" width="6" height="23" rx="1.75" className="fill-accent" />
+          </svg>
+          <span>
+            Ngach<span className="text-accent">.app</span>
+          </span>
+        </Link>
+        <HeaderNav />
+        <div className="col-start-2 row-start-1 flex items-center gap-2 lg:col-start-3">
+          <ThemeToggle />
+          {process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ? <HeaderAccount /> : <LoginLink />}
+        </div>
       </div>
     </header>
   );
