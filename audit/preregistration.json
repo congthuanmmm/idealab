@@ -6,6 +6,7 @@
   "judge": "gpt-6.2-astra",
   "replicatesPerCondition": 3,
   "seed": 26261209,
+  "transport": "All scored runs use the same allowlisted read-request and patch-submission protocol because the Windows Codex shell rejected read-only tools with no approval channel. First pass chooses up to 12 tracked text files from its own checkout. Second pass receives only the chosen contents and submits a diff. The controller applies it and runs the preregistered probes. Both passes use the same clean checkout and model. The failed shell pilot is excluded.",
   "conditions": {
     "A": "Full current repo text plus the root instructions supplied in the conversation. Promote the two loose skills to the experimental .agents/skills discovery directory with identical contents.",
     "B": "Minimal root release instruction plus a compact catalog-domain note under scripts/idea-metrics.md. No skills.",
