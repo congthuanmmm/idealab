@@ -16,8 +16,6 @@ export function parseIdeas(raw: unknown[]): Idea[] {
   for (const idea of ideas) {
     if (ideaSlugs.has(idea.slug)) throw new Error(`Duplicate idea slug ${idea.slug}`);
     ideaSlugs.add(idea.slug);
-    if (idea.status === "published" && idea.products.length === 0)
-      throw new Error(`${idea.slug} must have at least one product`);
     for (const p of idea.products) {
       if (productSlugs.has(p.slug)) throw new Error(`Duplicate product slug ${p.slug}`);
       productSlugs.add(p.slug);

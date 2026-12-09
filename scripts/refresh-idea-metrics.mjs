@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { isDeepStrictEqual } from "node:util";
 import { z } from "zod";
-import { productSchema, ideaSchema, PRODUCTS_PER_IDEA } from "../src/lib/schema.ts";
+import { productSchema, ideaSchema } from "../src/lib/schema.ts";
 
 const { values } = parseArgs({
   options: {
@@ -73,9 +73,6 @@ for (const name of files) {
   ideaSchema.parse(idea);
   if (ideaSlugs.has(idea.slug)) throw new Error(`Duplicate idea: ${idea.slug}`);
   ideaSlugs.add(idea.slug);
-  if (idea.status === "published" && idea.products.length !== PRODUCTS_PER_IDEA) {
-    throw new Error(`Published idea must have ${PRODUCTS_PER_IDEA} products: ${idea.slug}`);
-  }
   let changed = false;
   for (const product of idea.products) {
     if (productSlugs.has(product.slug)) throw new Error(`Duplicate catalog product: ${product.slug}`);

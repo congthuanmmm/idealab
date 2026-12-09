@@ -62,6 +62,9 @@ export const ideaSchema = z.object({
   keywords: z.object({ store: z.array(z.string()), google: z.array(z.string()) }),
   products: z.array(productSchema),
   updatedAt: z.iso.date(),
+}).refine(({ status, products }) => status !== "published" || products.length > 0, {
+  path: ["products"],
+  message: "A published idea must have at least one product",
 });
 
 export type Product = z.infer<typeof productSchema>;
