@@ -36,7 +36,7 @@ function Paragraphs({ text }: { text: string }) {
         .split(/\n+/)
         .filter(Boolean)
         .map((t, i) => (
-          <p key={i} className="mt-2.5 max-w-[65ch] text-base leading-[1.7] text-muted">
+          <p key={i} className="mt-2.5 text-base leading-[1.7] text-muted">
             {t}
           </p>
         ))}
@@ -104,7 +104,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
             <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-4xl">
               {idea.title}
             </h1>
-            <p className="mx-auto mt-2 max-w-[60ch] text-base leading-relaxed text-muted">{idea.tagline}</p>
+            <p className="mx-auto mt-2 max-w-2xl text-base leading-relaxed text-muted">{idea.tagline}</p>
             <p className="mt-2.5 text-sm font-medium text-muted">{metaSummary}</p>
           </div>
           {report && (
@@ -164,7 +164,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
                   research && (
                     <article key={slug} className="border-l-2 border-border pl-4">
                       <h3 className="text-base font-bold text-foreground">{name}</h3>
-                      <p className="mt-2 max-w-[65ch] text-base leading-[1.65] text-muted">{research.mvp}</p>
+                      <p className="mt-2 text-base leading-[1.65] text-muted">{research.mvp}</p>
                       {revenueAllTime && (
                         <p className="mt-2.5 text-sm text-foreground">
                           Doanh thu lũy kế <strong className="tabular-nums">{usd(revenueAllTime.amountUsd)}</strong> ·{" "}
@@ -197,7 +197,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">
             Bước tiếp theo sau khi xem ngách
           </h2>
-          <p className="mt-2 max-w-[65ch] text-base leading-relaxed text-muted">
+          <p className="mt-2 text-base leading-relaxed text-muted">
             Mở báo cáo thị trường để kiểm tra khoảng trống và độ khó, sau đó chọn một sản phẩm thật trong bảng trên để phân tích cách kiếm tiền.
           </p>
           <div className="mt-4">

@@ -59,7 +59,7 @@ export default function BatDau() {
         <h1 className="text-center text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-4xl">
           {guide.title}
         </h1>
-        <p className="mx-auto mt-4 max-w-[65ch] text-center text-base leading-[1.7] text-muted">{guide.intro}</p>
+        <p className="mt-4 text-center text-base leading-[1.7] text-muted">{guide.intro}</p>
 
         <nav aria-label="Các bước" className="mt-8 border-y border-border py-5 text-base">
           <p className="font-bold text-foreground">Lộ trình {guide.steps.length} bước</p>
@@ -86,7 +86,7 @@ export default function BatDau() {
                   <span className="mr-2 tabular-nums text-accent">{i + 1}.</span>
                   {s.title}
                 </h2>
-                <p className="mt-3 max-w-[65ch] text-base leading-[1.7] text-muted">{s.summary}</p>
+                <p className="mt-3 text-base leading-[1.7] text-muted">{s.summary}</p>
 
                 {primaryAction ? (
                   <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
@@ -133,7 +133,7 @@ export default function BatDau() {
                 {s.carry ? (
                   <div className="mt-6 border-l-2 border-accent bg-surface-subtle/60 py-3.5 pl-4 pr-4">
                     <h3 className="text-base font-bold text-foreground">Ghi lại trước khi sang bước {i + 2}</h3>
-                    <ul className="mt-2 max-w-[62ch] list-disc space-y-1.5 pl-5 text-base leading-[1.65] text-muted">
+                    <ul className="mt-2 list-disc space-y-1.5 pl-5 text-base leading-[1.65] text-muted">
                       {s.carry.map((c) => (
                         <li key={c}>{c}</li>
                       ))}

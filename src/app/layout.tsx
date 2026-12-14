@@ -19,6 +19,9 @@ export const metadata: Metadata = {
   description:
     "Kho ý tưởng app và SaaS miễn phí: mỗi ngách kèm các sản phẩm thật, traffic hằng tháng và doanh thu đã công bố có nguồn.",
   openGraph: { siteName: "Ngach.app", locale: "vi_VN", type: "website" },
+  icons: {
+    icon: { url: "/favicon.ico?v=ngach", type: "image/x-icon", sizes: "16x16 32x32 48x48" },
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

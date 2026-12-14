@@ -65,7 +65,7 @@ export function NicheSelector({ articlePath, intro }: { articlePath: string; int
       <h2 id="bo-chon-ngach-title" className="text-xl font-bold tracking-[-0.02em] text-foreground">
         Bộ chọn ngách app
       </h2>
-      <p className="mt-2 max-w-[65ch] text-base leading-relaxed text-muted">{intro}</p>
+      <p className="mt-2 text-base leading-relaxed text-muted">{intro}</p>
       <form onSubmit={submit} className="mt-5 grid gap-4 sm:grid-cols-3">
         <label className="text-sm font-semibold text-foreground">
           Nền tảng

@@ -50,7 +50,7 @@ export default async function GroupPage({ params }: { params: Promise<{ group: s
         <h1 className="mt-5 text-center text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-4xl">
           {g.label}
         </h1>
-        <p className="mx-auto mt-3 max-w-[65ch] text-center text-base leading-[1.7] text-muted">{g.intro}</p>
+        <p className="mx-auto mt-3 max-w-2xl text-center text-base leading-[1.7] text-muted">{g.intro}</p>
         <EntryList items={entries(group)} />
       </main>
     </>

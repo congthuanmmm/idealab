@@ -7,7 +7,7 @@ const NAV_ITEMS = [
   { href: "/bat-dau", label: "Bắt đầu", match: (p: string) => p === "/bat-dau" },
   { href: "/#y-tuong", label: "Ý tưởng", match: (p: string) => p.startsWith("/y-tuong") },
   { href: "/#top-san-pham", label: "Sản phẩm", match: () => false },
-  { href: "/cam-nang", label: "Cẩm nang", match: (p: string) => p.startsWith("/cam-nang") },
+  { href: "/cam-nang", label: "Cẩm nang Vibe Code", match: (p: string) => p.startsWith("/cam-nang") },
   { href: "/phuong-phap", label: "Phương pháp", match: (p: string) => p === "/phuong-phap" },
 ];
 

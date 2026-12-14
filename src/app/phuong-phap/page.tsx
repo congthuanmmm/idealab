@@ -30,7 +30,7 @@ const ITEMS: [string, string][] = [
   ],
   [
     "Tần suất cập nhật",
-    "Số liệu được làm mới mỗi tháng. Ngày cập nhật hiển thị ở đầu trang và cuối bảng sản phẩm của từng ngách.",
+    "Số liệu được làm mới mỗi tuần. Ngày cập nhật hiển thị ở đầu trang và cuối bảng sản phẩm của từng ngách.",
   ],
 ];
 
@@ -42,14 +42,14 @@ export default function Methodology() {
         <h1 className="text-center text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-4xl">
           Phương pháp
         </h1>
-        <p className="mx-auto mt-4 max-w-[65ch] text-center text-base leading-[1.7] text-muted">
+        <p className="mt-4 text-center text-base leading-[1.7] text-muted">
           Ngach.app giúp bạn chọn ý tưởng dựa trên số liệu thật. Dưới đây là cách chúng tôi thu thập, kiểm chứng và trình bày từng chỉ số.
         </p>
         <div className="mt-10 divide-y divide-border border-t border-border">
           {ITEMS.map(([h, t]) => (
             <section key={h} className="py-6">
               <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">{h}</h2>
-              <p className="mt-2.5 max-w-[65ch] text-base leading-[1.7] text-muted">{t}</p>
+              <p className="mt-2.5 text-base leading-[1.7] text-muted">{t}</p>
             </section>
           ))}
         </div>

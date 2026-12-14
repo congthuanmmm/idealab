@@ -47,12 +47,12 @@ export default async function ReportPage({ params }: ReportPageProps) {
           <h1 id="report-title" className="text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-5xl">
             {idea.title}
           </h1>
-          <p className="mx-auto mt-4 max-w-[65ch] text-base leading-[1.7] text-muted">
+          <p className="mx-auto mt-4 max-w-2xl text-base leading-[1.7] text-muted">
             {report?.teaser ?? idea.tagline}
           </p>
         </header>
 
-        <article aria-labelledby="report-title" className="mt-8 max-w-4xl">
+        <article aria-labelledby="report-title" className="mx-auto mt-8 max-w-4xl">
           {scores.some(({ assessment }) => assessment) && (
             <section
               aria-label="Tổng quan điểm"
@@ -90,7 +90,7 @@ export default async function ReportPage({ params }: ReportPageProps) {
             <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">
               Bước tiếp theo: chọn một sản phẩm để phân tích
             </h2>
-            <p className="mt-2 max-w-[65ch] text-base leading-relaxed text-muted">
+            <p className="mt-2 text-base leading-relaxed text-muted">
               Xem đối thủ trong ngách làm gì, thu tiền thế nào và người dùng còn thiếu gì trước khi viết spec.
             </p>
             <Link

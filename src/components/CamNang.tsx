@@ -138,7 +138,7 @@ export function EntryPage({ group, slug }: { group: Group; slug: string }) {
           ) : null}
         </p>
 
-        <p className="mx-auto mt-6 max-w-[65ch] text-center text-base font-medium leading-[1.7] text-foreground">{e.answer}</p>
+        <p className="mt-6 text-center text-base font-medium leading-[1.7] text-foreground">{e.answer}</p>
         {e.cover ? <Figure img={e.cover} priority /> : null}
 
         {e.sections.length > 2 ? (
@@ -167,12 +167,12 @@ export function EntryPage({ group, slug }: { group: Group; slug: string }) {
               ) : null}
               <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">{s.heading}</h2>
               {s.paragraphs?.map((p) => (
-                <p key={p} className="mt-3 max-w-[65ch] text-base leading-[1.7] text-muted">
+                <p key={p} className="mt-3 text-base leading-[1.7] text-muted">
                   {p}
                 </p>
               ))}
               {s.bullets?.length ? (
-                <ul className="mt-3 max-w-[65ch] list-disc space-y-2 pl-5 text-base leading-[1.7] text-muted">
+                <ul className="mt-3 list-disc space-y-2 pl-5 text-base leading-[1.7] text-muted">
                   {s.bullets.map((b) => (
                     <li key={b}>{b}</li>
                   ))}
@@ -225,7 +225,7 @@ export function EntryPage({ group, slug }: { group: Group; slug: string }) {
                     <summary className="cursor-pointer list-none text-base font-semibold text-foreground transition-colors duration-200 hover:text-accent">
                       {f.q}
                     </summary>
-                    <p className="mt-2.5 max-w-[65ch] text-base leading-[1.7] text-muted">{f.a}</p>
+                    <p className="mt-2.5 text-base leading-[1.7] text-muted">{f.a}</p>
                   </details>
                 ))}
               </div>
@@ -312,7 +312,7 @@ function IdeaCta({ slug, title, count }: { slug: string; title: string; count: n
   return (
     <aside className="mb-10 rounded-xl border border-accent/25 bg-accent-soft p-6">
       <h3 className="text-xl font-bold tracking-[-0.02em] text-foreground">{title}</h3>
-      <p className="mt-1.5 max-w-[60ch] text-base leading-relaxed text-muted">
+      <p className="mt-1.5 text-base leading-relaxed text-muted">
         Xem {count} sản phẩm đang có doanh thu trong ngách này, kèm lượt truy cập và nguồn đối chiếu.
       </p>
       <Link
@@ -327,7 +327,7 @@ function IdeaCta({ slug, title, count }: { slug: string; title: string; count: n
 
 export function EntryList({ items }: { items: ReturnType<typeof entries> }) {
   return (
-    <div className="mt-6 grid gap-5 sm:grid-cols-2">
+    <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {items.map((e) => (
         <Link
           key={entryHref(e)}
@@ -341,7 +341,7 @@ export function EntryList({ items }: { items: ReturnType<typeof entries> }) {
                 alt={e.cover.alt}
                 width={e.cover.width}
                 height={e.cover.height}
-                sizes="(max-width: 640px) 100vw, 480px"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 340px"
                 className="aspect-[16/9] w-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.02] dark:brightness-95"
               />
             </div>

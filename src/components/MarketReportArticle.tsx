@@ -123,7 +123,7 @@ export function MarketReportArticle({ slug, nicheSlug }: { slug: string; nicheSl
     return (
       <section className="rounded-xl border border-border bg-card p-6 sm:p-8">
         <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">Đọc báo cáo đầy đủ</h2>
-        <p className="mt-2 max-w-[60ch] text-base leading-relaxed text-muted">
+        <p className="mt-2 text-base leading-relaxed text-muted">
           Đăng nhập để xem toàn bộ phân tích đối thủ, quy mô TAM/SAM/SOM, bằng chứng khoảng trống và khuyến nghị có nên build.
         </p>
         <Link
@@ -169,7 +169,7 @@ export function MarketReportArticle({ slug, nicheSlug }: { slug: string; nicheSl
         ))}
       </nav>
 
-      <section id="phan-tich" className="max-w-[65ch] space-y-6">
+      <section id="phan-tich" className="space-y-6">
         <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">Phân tích thị trường</h2>
         {sections.map(([title, body]) => (
           <div key={title}>
@@ -204,12 +204,12 @@ export function MarketReportArticle({ slug, nicheSlug }: { slug: string; nicheSl
                 {name}
               </a>
               <span className="text-base font-semibold tabular-nums text-accent sm:text-right">{price}</span>
-              <p className="mt-1 max-w-[65ch] text-sm leading-relaxed text-muted sm:col-span-2">{angle}</p>
+              <p className="mt-1 text-sm leading-relaxed text-muted sm:col-span-2">{angle}</p>
             </li>
           ))}
         </ul>
         {report.deepDive && (
-          <div className="mt-6 max-w-[65ch] space-y-4">
+          <div className="mt-6 space-y-4">
             <h3 className="text-base font-bold text-foreground">Đối thủ giải quyết vấn đề gì?</h3>
             {report.deepDive.teardown.map(({ title, detail }) => (
               <div key={title} className="border-l-2 border-accent pl-4">
@@ -223,10 +223,10 @@ export function MarketReportArticle({ slug, nicheSlug }: { slug: string; nicheSl
 
       <section id="quy-mo">
         <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">Quy mô thị trường</h2>
-        <p className="mt-2 max-w-[65ch] text-muted">{report.sizing.population}</p>
+        <p className="mt-2 text-muted">{report.sizing.population}</p>
         <MarketSizingDiagram sizing={report.sizing} />
         {report.deepDive && (
-          <div className="mt-6 max-w-[65ch] border-l-2 border-border pl-4">
+          <div className="mt-6 border-l-2 border-border pl-4">
             <h3 className="text-base font-bold text-foreground">Doanh thu và chi phí năm đầu</h3>
             <p className="mt-1.5 text-muted">{report.deepDive.economics}</p>
           </div>
@@ -254,7 +254,7 @@ export function MarketReportArticle({ slug, nicheSlug }: { slug: string; nicheSl
         </section>
       )}
 
-      <section className="max-w-[65ch]">
+      <section>
         <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">Số liệu loại khỏi ước tính</h2>
         <p className="mt-2 text-muted">{report.rejectedNumbers}</p>
       </section>
@@ -283,9 +283,9 @@ export function MarketReportArticle({ slug, nicheSlug }: { slug: string; nicheSl
         <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">
           Khuyến nghị: {verdictLabels[report.verdict]}
         </h2>
-        <p className="mt-2 max-w-[65ch] text-foreground">{report.summary}</p>
+        <p className="mt-2 text-foreground">{report.summary}</p>
         <h3 className="mt-4 text-base font-bold text-foreground">Cách thử trước khi build</h3>
-        <p className="mt-1 max-w-[65ch] text-muted">{report.validation}</p>
+        <p className="mt-1 text-muted">{report.validation}</p>
       </section>
 
       <section id="nguon" className="border-t border-border pt-6">

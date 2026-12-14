@@ -29,7 +29,7 @@ export default function CamNangIndex() {
           }}
         />
         <h1 className="text-center text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-4xl">{MENU}</h1>
-        <p className="mx-auto mt-3 max-w-[65ch] text-center text-base leading-[1.7] text-muted">{metadata.description}</p>
+        <p className="mx-auto mt-3 max-w-2xl text-center text-base leading-[1.7] text-muted">{metadata.description}</p>
         {GROUP_KEYS.map((g) =>
           entries(g).length ? (
             <section key={g} className="mt-14">
@@ -42,8 +42,8 @@ export default function CamNangIndex() {
                   Xem tất cả ({entries(g).length}) →
                 </Link>
               </div>
-              <p className="mt-3 max-w-[65ch] text-base text-muted">{GROUPS[g].intro}</p>
-              <EntryList items={entries(g).slice(0, 4)} />
+              <p className="mt-3 text-base text-muted">{GROUPS[g].intro}</p>
+              <EntryList items={entries(g).slice(0, 6)} />
             </section>
           ) : null,
         )}
