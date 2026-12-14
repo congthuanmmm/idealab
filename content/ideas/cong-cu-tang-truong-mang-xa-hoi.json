@@ -63,12 +63,13 @@
       "screenshots": [],
       "country": "HK",
       "traffic": {
-        "value": 524221,
+        "value": 520190,
         "unit": "visits",
         "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/postiz.com/",
-        "fetchedAt": "2026-11-30"
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/postiz-com",
+        "fetchedAt": "2026-12-14"
       },
       "revenue": {
         "amountUsd": 541542.0,
@@ -180,12 +181,13 @@
       "screenshots": [],
       "country": "US",
       "traffic": {
-        "value": 403830,
+        "value": 303850,
         "unit": "visits",
         "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/liinks.co/",
-        "fetchedAt": "2026-11-30"
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/liinks-co",
+        "fetchedAt": "2026-12-14"
       },
       "revenue": {
         "amountUsd": 32003.0,
@@ -215,12 +217,13 @@
       "screenshots": [],
       "country": "VN",
       "traffic": {
-        "value": 113743,
+        "value": 100280,
         "unit": "visits",
         "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/vsub.io/",
-        "fetchedAt": "2026-11-30"
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/vsub-io",
+        "fetchedAt": "2026-12-14"
       },
       "revenue": {
         "amountUsd": 30478.0,
@@ -273,5 +276,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-14"
 }
