@@ -112,13 +112,13 @@
       "source": "web",
       "homepageUrl": "https://jogg.ai/",
       "traffic": {
-        "value": 206550,
+        "value": 200340,
         "unit": "visits",
         "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/jogg.ai/overview/",
-        "fetchedAt": "2026-12-03"
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/jogg-ai",
+        "fetchedAt": "2026-12-14"
       },
       "research": {
         "launch": "10/2024",
