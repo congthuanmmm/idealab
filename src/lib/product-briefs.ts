@@ -4,6 +4,16 @@ type Evidence = readonly [sourceUrl: string, ...features: SourcedFeature[]];
 // Mỗi dòng tóm tắt mô tả của nhà phát triển trên URL đi kèm.
 const checkedAt = "2026-12-02";
 const evidence: Readonly<Record<string, Evidence>> = {
+  shadcnblocks: [
+    "https://www.shadcnblocks.com/",
+    ["https://www.producthunt.com/products/shadcnblocks-2", "Xem và chọn các khối giao diện đáp ứng cho React, Tailwind và shadcn/ui."],
+    ["https://www.producthunt.com/products/shadcnblocks-2", "Sao chép mã hoặc cài khối qua shadcn CLI để dùng trong dự án."],
+  ],
+  datafast: [
+    "https://datafa.st/",
+    "Theo dõi lượt truy cập và so sánh các kênh mang khách đến website.",
+    ["https://datafa.st/changelog", "Liên kết dữ liệu thanh toán để xem doanh thu và tỷ lệ chuyển đổi theo nguồn."],
+  ],
   dzine: [
     "https://www.dzine.ai/tools/generative-fill/",
     "Khoanh vùng một phần của ảnh rồi mô tả chi tiết muốn thêm hoặc thay thế.",
