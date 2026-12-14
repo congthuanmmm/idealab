@@ -34,6 +34,11 @@ const evidence: Readonly<Record<string, Evidence>> = {
     "Tạo video từ link sản phẩm và tài nguyên hình ảnh.",
     "Dùng avatar AI và giọng đọc để trình bày nội dung theo kịch bản.",
   ],
+  "vid-ai": [
+    "https://vid.ai/",
+    ["https://vid.ai/", "Từ ý tưởng hoặc kịch bản đến video có hình minh họa và giọng đọc."],
+    ["https://vid.ai/changelog", "Chỉnh từng cảnh trong trình biên tập và tạo phụ đề cho video ngắn."],
+  ],
   crayo: [
     "https://crayo.ai/",
     "Tạo kịch bản và giọng đọc cho video ngắn.",

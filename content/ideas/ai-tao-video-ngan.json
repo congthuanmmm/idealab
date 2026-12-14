@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-14",
   "slug": "ai-tao-video-ngan",
   "title": "AI tạo video ngắn",
   "tagline": "Từ video tham chiếu, kịch bản hoặc ảnh sản phẩm đến clip ngắn cho mạng xã hội.",
@@ -148,6 +148,28 @@
         "launchUrl": "https://daniel-bitton.com/",
         "programUrl": "https://affiliates.crayo.ai/",
         "mvp": "Tạo giọng đọc, phụ đề và video ngắn theo một mẫu. Ưu tiên chất lượng giọng và phụ đề tiếng Việt."
+      }
+    },
+    {
+      "slug": "vid-ai",
+      "name": "Vid.AI",
+      "tagline": "Biến kịch bản thành video dọc có giọng đọc và phụ đề",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://vid.ai/",
+      "trustmrrUrl": "https://trustmrr.com/startup/vidai-llc",
+      "revenueAllTime": {
+        "amountUsd": 1717622,
+        "period": "total",
+        "publishedAt": "2026-12-13",
+        "sourceUrl": "https://trustmrr.com/startup/vidai-llc",
+        "sourceLabel": "TrustMRR (xác minh qua Stripe)"
+      },
+      "research": {
+        "launch": "Có bản công khai từ 9/2024",
+        "launchUrl": "https://vid.ai/changelog",
+        "programUrl": "https://vid.ai/affiliate",
+        "mvp": "Nhập kịch bản tiếng Việt, chỉnh từng cảnh, tạo giọng đọc và đồng bộ phụ đề rồi xuất một mẫu MP4 dọc 9:16. Thử trước với ảnh tự có; ưu tiên canh phụ đề và xử lý lỗi render, chưa cần avatar hay tự đăng."
       }
     }
   ]
