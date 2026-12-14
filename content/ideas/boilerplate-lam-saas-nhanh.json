@@ -256,7 +256,30 @@
         "sourceUrl": "https://trustmrr.com/startup/launchrepo",
         "sourceLabel": "TrustMRR"
       }
+    },
+    {
+      "slug": "shadcnblocks",
+      "name": "Shadcnblocks",
+      "tagline": "Thư viện khối giao diện React và Tailwind có thể xem trước và cài vào dự án",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://www.shadcnblocks.com/",
+      "traffic": {
+        "value": 124690,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/shadcnblocks-com",
+        "fetchedAt": "2026-12-14"
+      },
+      "research": {
+        "launch": "08/2024",
+        "launchUrl": "https://www.producthunt.com/products/shadcnblocks-2",
+        "programUrl": "https://www.shadcnblocks.com/affiliates",
+        "mvp": "Tự thiết kế 8–12 khối React/Tailwind cho đúng một ngách, ví dụ landing page cho creator. Cho xem trước trên máy tính và điện thoại, rồi sao chép mã hoặc cài qua CLI. Giữ bộ mẫu đồng nhất và dễ tùy biến thay vì chạy đua số lượng."
+      }
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-14"
 }

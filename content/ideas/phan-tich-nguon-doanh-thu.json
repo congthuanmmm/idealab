@@ -1,0 +1,68 @@
+{
+  "status": "published",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 4
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "high",
+  "updatedAt": "2026-12-14",
+  "slug": "phan-tich-nguon-doanh-thu",
+  "title": "Phân tích nguồn doanh thu",
+  "tagline": "Nối lượt truy cập với đơn hàng để biết nguồn nào mang về doanh thu.",
+  "emoji": "📊",
+  "color": "blue",
+  "sections": {
+    "idea": "Gắn mã theo dõi vào link chiến dịch, ghi nhận lượt bấm và đối chiếu với đơn đã thanh toán. Dashboard tách rõ lượt truy cập, số đơn và doanh thu, thay vì coi lượt bấm là chuyển đổi.",
+    "audience": "Solo builder, đội marketing nhỏ và creator bán sản phẩm số muốn biết video, email hay chiến dịch nào đưa khách đến mua.",
+    "retention": "Người dùng quay lại sau mỗi chiến dịch để so sánh doanh thu theo nguồn và phát hiện đơn chưa gán được nguồn."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "phân tích nguồn doanh thu",
+      "theo dõi chuyển đổi UTM",
+      "revenue attribution analytics"
+    ]
+  },
+  "products": [
+    {
+      "slug": "datafast",
+      "name": "DataFast",
+      "tagline": "Phân tích website và nối nguồn truy cập với doanh thu",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://datafa.st/",
+      "trustmrrUrl": "https://trustmrr.com/startup/datafast",
+      "traffic": {
+        "value": 176500,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/datafa.st/",
+        "fetchedAt": "2026-12-14"
+      },
+      "revenueAllTime": {
+        "amountUsd": 363726,
+        "period": "total",
+        "publishedAt": "2026-12-13",
+        "sourceUrl": "https://trustmrr.com/startup/datafast",
+        "sourceLabel": "TrustMRR (xác minh qua Stripe)"
+      },
+      "research": {
+        "launch": "10/2024",
+        "launchUrl": "https://marclou.com/book/Ive-made-3M-with-my-36-startups-Marc-Lou.pdf#page=28",
+        "programUrl": "https://datafa.st/affiliates",
+        "mvp": "Bắt đầu từ một website và một cổng thanh toán: theo dõi UTM, gắn mã phiên vào checkout, nhận đơn đã thanh toán rồi cộng doanh thu theo chiến dịch. Nếu dùng link affiliate, chỉ xác nhận đơn khi đối tác trả báo cáo hoặc mã đối soát."
+      }
+    }
+  ]
+}
