@@ -35,6 +35,10 @@ function load(): Idea[] {
 
 export type ProductWithIdea = Product & { idea: Pick<Idea, "slug" | "title" | "emoji"> };
 
+export function listAllIdeas(): Idea[] {
+  return load();
+}
+
 export function listIdeas(): Idea[] {
   return load().filter((i) => i.status === "published");
 }
