@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { existsSync } from "node:fs";
 import { getProduct, ideaStats, listIdeas, listProducts, parseIdeas, visitRel } from "./content";
 import { recordClick, resolveVisit } from "./redirect";
 import { getProductBrief } from "./product-briefs";
@@ -10,8 +11,31 @@ describe("content", () => {
       expect(listProducts().filter((p) => p.slug === slug), slug).toHaveLength(1);
     }
   });
-  it("every revenue has a source and date", () => {
-    for (const p of listProducts()) if (p.revenue) expect(p.revenue.sourceUrl && p.revenue.publishedAt).toBeTruthy();
+  it("ships only the reviewed catalog sources for the migration", () => {
+    const products = listProducts();
+    expect(listIdeas()).toHaveLength(14);
+    expect(products).toHaveLength(65);
+    for (const product of products) {
+      expect(JSON.stringify(product), product.slug).not.toMatch(/trustmrr/i);
+      expect(product.revenueAllTime, product.slug).toBeUndefined();
+      expect(product.traffic, product.slug).toBeUndefined();
+      expect(product.iconPath, product.slug).toBeTruthy();
+      expect(existsSync(`public${product.iconPath}`), product.slug).toBe(true);
+    }
+    expect(products.filter((p) => p.trafficReference)).toHaveLength(58);
+    expect(products.filter((p) => p.trafficReference?.month)).toHaveLength(38);
+    expect(products.filter((p) => p.storeMetrics?.ios)).toHaveLength(8);
+    expect(products.filter((p) => p.storeMetrics?.android)).toHaveLength(8);
+    expect(products.filter((p) => p.revenue).map((p) => p.slug).sort()).toEqual(["datafast", "shipfast"]);
+    expect(products.filter((p) => p.revenue || p.revenueObservations?.length)).toHaveLength(21);
+    expect(products.reduce((count, p) => count + Number(Boolean(p.revenue)) + (p.revenueObservations?.length ?? 0), 0)).toBe(29);
+    expect(getProduct("liinks")?.revenueObservations).toMatchObject([
+      { kind: "mrr", amount: 31000, currency: "USD", qualifier: "at_least" },
+    ]);
+    expect(getProduct("nutria-9e3eaa")?.revenueObservations).toMatchObject([
+      { kind: "revenue", amount: 30000, currency: "EUR" },
+    ]);
+    expect(getProduct("nutria-9e3eaa")).toMatchObject({ name: "Calyra", developer: "Nutria SAS" });
   });
   it("provides sourced feature descriptions without replacement characters for every product", () => {
     for (const { slug } of listProducts()) {
@@ -37,11 +61,18 @@ describe("content", () => {
     expect(ideaStats(i).topRevenue).toBe(Math.max(...i.products.map((p) => p.revenue?.amountUsd ?? 0)));
   });
   it("compares only metrics with compatible reporting units and periods", () => {
-    const product = listProducts().find((p) => p.revenue && p.traffic)!;
-    expect(monthlyRevenue({ ...product, revenue: { ...product.revenue!, amountUsd: 1200, period: "year" } })).toBe(100);
-    expect(monthlyRevenue({ ...product, revenue: { ...product.revenue!, period: "total" } })).toBeNull();
-    expect(monthlyVisits({ ...product, traffic: { ...product.traffic!, period: "year" } })).toBeNull();
-    expect(monthlyVisits({ ...product, traffic: { ...product.traffic!, unit: "installs" } })).toBeNull();
+    const product = listProducts()[0];
+    const revenue = {
+      amountUsd: 1200,
+      publishedAt: "2026-12-01",
+      sourceUrl: "https://example.com/revenue",
+      sourceLabel: "Fixture",
+    };
+    const traffic = { value: 100, source: "Fixture", fetchedAt: "2026-12-01" };
+    expect(monthlyRevenue({ ...product, revenue: { ...revenue, period: "year" } })).toBe(100);
+    expect(monthlyRevenue({ ...product, revenue: { ...revenue, period: "total" } })).toBeNull();
+    expect(monthlyVisits({ ...product, traffic: { ...traffic, unit: "visits", period: "year" } })).toBeNull();
+    expect(monthlyVisits({ ...product, traffic: { ...traffic, unit: "installs", period: "month" } })).toBeNull();
   });
 });
 

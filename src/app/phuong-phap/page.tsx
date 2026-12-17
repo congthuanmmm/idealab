@@ -3,22 +3,26 @@ import { Header } from "@/components/Header";
 
 export const metadata: Metadata = {
   title: "Phương pháp: số liệu lấy từ đâu",
-  description: "Cách Ngach.app chọn ngách, chọn sản phẩm, lấy lượt truy cập hằng tháng và doanh thu công bố có nguồn.",
+  description: "Cách Ngach.app chọn sản phẩm và đối chiếu nguồn chính thức.",
   alternates: { canonical: "/phuong-phap" },
 };
 
 const ITEMS: [string, string][] = [
   [
     "Chọn ngách và sản phẩm",
-    "Mỗi ngách giới thiệu các sản phẩm thật đang hoạt động, chủ yếu chọn từ TrustMRR (nơi founder kết nối Stripe, RevenueCat... để xác minh doanh thu) và từ App Store / Google Play. Chúng tôi ưu tiên sản phẩm có doanh thu được xác minh, website còn hoạt động và đại diện cho nhiều cách làm khác nhau trong ngách.",
+    "Mỗi ngách giới thiệu các sản phẩm đại diện cho nhiều cách làm khác nhau. Danh mục dùng website của sản phẩm, App Store hoặc Google Play để đối chiếu tên và đường dẫn.",
+  ],
+  [
+    "Lượt truy cập website",
+    "Cột lượt truy cập web dẫn đến trang ước tính của Similarweb. Kỳ đo chỉ xuất hiện khi đã đối chiếu được. Với các nguồn đang chờ xác nhận quyền tái đăng, bạn có thể bấm vào nguồn để xem ước tính.",
   ],
   [
     "Doanh thu công bố",
-    "Cột doanh thu chỉ hiển thị con số đã được công bố công khai, kèm ngày và đường dẫn nguồn để bạn tự kiểm tra. Hiện phần lớn là doanh thu 30 ngày gần nhất được TrustMRR xác minh trực tiếp từ cổng thanh toán. Không có nguồn thì ghi \"Chưa công bố\". Ngach.app không ước tính hay đoán doanh thu.",
+    "Cột Revenue ghi loại số liệu, tiền tệ, kỳ hoặc mốc công bố và đường dẫn gốc. Số liệu có thể đến từ founder, press kit, phỏng vấn, hồ sơ bán sản phẩm hoặc nguồn đo công khai. MRR và ARR là doanh thu định kỳ theo tháng và năm. Bảng xếp hạng doanh thu dùng số của tháng dương lịch được ghi rõ trong dữ liệu.",
   ],
   [
-    "Lượt truy cập/tháng",
-    "Lượt truy cập là số lượt vào website trong tháng gần nhất theo Similarweb. Nếu Similarweb không có dữ liệu, chúng tôi dùng số lượt truy cập 30 ngày mà founder kết nối Google Analytics trên TrustMRR. Sản phẩm chỉ có app mà chưa có số liệu sẽ ghi \"Chưa có\".",
+    "Chỉ số cửa hàng ứng dụng",
+    "Khi có số liệu đủ căn cứ công bố, điểm sao và số lượt đánh giá iOS đi kèm quốc gia và ngày quan sát. Bậc tải trên Google Play là lượt tải tích lũy. Cả hai đều có đường dẫn để đối chiếu trên cửa hàng tương ứng.",
   ],
   [
     "Phần phân tích",
@@ -30,7 +34,7 @@ const ITEMS: [string, string][] = [
   ],
   [
     "Tần suất cập nhật",
-    "Số liệu được làm mới mỗi tuần. Ngày cập nhật hiển thị ở đầu trang và cuối bảng sản phẩm của từng ngách.",
+    "Ngày cập nhật danh mục hiển thị trên trang ngách. Chỉ số cửa hàng, khi có, đi kèm ngày quan sát riêng.",
   ],
 ];
 
@@ -43,7 +47,7 @@ export default function Methodology() {
           Phương pháp
         </h1>
         <p className="mt-4 text-center text-base leading-[1.7] text-muted">
-          Ngach.app giúp bạn chọn ý tưởng dựa trên số liệu thật. Dưới đây là cách chúng tôi thu thập, kiểm chứng và trình bày từng chỉ số.
+          Ngach.app giúp bạn tìm ý tưởng qua các sản phẩm đang có trên thị trường.
         </p>
         <div className="mt-10 divide-y divide-border border-t border-border">
           {ITEMS.map(([h, t]) => (

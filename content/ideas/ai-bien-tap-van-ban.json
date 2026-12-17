@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-17",
   "slug": "ai-bien-tap-van-ban",
   "title": "AI biên tập văn bản",
   "tagline": "Chỉnh giọng văn và đối chiếu với bản gốc trước khi dùng.",
@@ -40,21 +40,17 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://humanizeaitext.ai/",
-      "traffic": {
-        "value": 388580,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/humanizeaitext-ai",
-        "fetchedAt": "2026-12-07"
-      },
       "research": {
         "launch": "06/2024",
         "launchUrl": "https://www.producthunt.com/products/humanize-ai-text-3",
         "programUrl": "https://humanizeaitext.ai/affiliate",
         "mvp": "Dùng API văn bản cho luồng dán nội dung, chọn giọng, so sánh trước và sau. Giữ nguyên tên riêng, số liệu và ý gốc là điểm cần kiểm thử."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/humanizeaitext.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/humanize-ai-text.png"
     }
   ]
 }

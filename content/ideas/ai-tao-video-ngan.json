@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-17",
   "slug": "ai-tao-video-ngan",
   "title": "AI tạo video ngắn",
   "tagline": "Từ video tham chiếu, kịch bản hoặc ảnh sản phẩm đến clip ngắn cho mạng xã hội.",
@@ -42,21 +42,17 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://getpoppy.ai/",
-      "traffic": {
-        "value": 204020,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/getpoppy-ai",
-        "fetchedAt": "2026-12-03"
-      },
       "research": {
         "launch": "2024",
         "launchUrl": "https://www.starterstory.com/stories/poppyai-write-emails-that-sell",
         "programUrl": "https://getpoppy.ai/affiliates",
         "mvp": "Cho Viral Owl, bắt đầu từ ba link video người dùng đưa, rút ra cách mở đầu và tạo năm kịch bản mới."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/getpoppy.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/poppy-ai.png"
     },
     {
       "slug": "arcads",
@@ -64,22 +60,28 @@
       "tagline": "Tạo video quảng cáo UGC bằng avatar AI",
       "kind": "saas",
       "source": "web",
-      "homepageUrl": "https://arcads.ai/",
-      "traffic": {
-        "value": 728600,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/arcads.ai/overview/",
-        "fetchedAt": "2026-12-03"
-      },
+      "homepageUrl": "https://www.arcads.ai/",
       "research": {
         "launch": "2024",
         "launchUrl": "https://www.arcads.ai/blog/arcads-raises-16m-seed",
         "programUrl": "https://www.arcads.ai/affiliate",
         "mvp": "Dùng một mẫu UGC và vài avatar để xuất ba biến thể mở đầu. Đo chi phí mỗi lần render trước khi định giá."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/arcads.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/arcads.png",
+      "revenueObservations": [
+        {
+          "kind": "arr",
+          "amount": 10000000,
+          "currency": "USD",
+          "periodLabel": "Công bố 14/11/2025",
+          "sourceLabel": "Phỏng vấn đồng sáng lập",
+          "sourceUrl": "https://getlatka.com/companies/arcads.ai/interviews/arcads-romain-torres-2025"
+        }
+      ]
     },
     {
       "slug": "topview",
@@ -87,22 +89,18 @@
       "tagline": "Biến ảnh hoặc link sản phẩm thành video quảng cáo",
       "kind": "saas",
       "source": "web",
-      "homepageUrl": "https://topview.ai/",
-      "traffic": {
-        "value": 2460000,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/topview.ai/overview/",
-        "fetchedAt": "2026-12-03"
-      },
+      "homepageUrl": "https://www.topview.ai/",
       "research": {
         "launch": "7/2024",
         "launchUrl": "https://www.producthunt.com/products/topview-ai/awards",
         "programUrl": "https://www.topview.ai/affiliate-program",
         "mvp": "Nhập ảnh hoặc link sản phẩm để xuất clip review 15 giây qua API video."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/topview.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/topview.png"
     },
     {
       "slug": "joggai",
@@ -110,22 +108,18 @@
       "tagline": "Tạo video giới thiệu sản phẩm với avatar đọc lời thoại",
       "kind": "saas",
       "source": "web",
-      "homepageUrl": "https://jogg.ai/",
-      "traffic": {
-        "value": 200340,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-11",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/jogg-ai",
-        "fetchedAt": "2026-12-14"
-      },
+      "homepageUrl": "https://www.jogg.ai/",
       "research": {
         "launch": "10/2024",
         "launchUrl": "https://www.producthunt.com/products/jogg-ai/awards",
         "programUrl": "https://www.jogg.ai/affiliate-program/",
         "mvp": "Nhập ảnh sản phẩm và lời thoại, dùng avatar có sẵn, chèn phụ đề rồi xuất video dọc 9:16."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/jogg.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/joggai.png"
     },
     {
       "slug": "crayo",
@@ -134,21 +128,27 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://crayo.ai/",
-      "traffic": {
-        "value": 335030,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/crayo.ai/overview/",
-        "fetchedAt": "2026-12-03"
-      },
       "research": {
         "launch": "2024",
         "launchUrl": "https://daniel-bitton.com/",
         "programUrl": "https://affiliates.crayo.ai/",
         "mvp": "Tạo giọng đọc, phụ đề và video ngắn theo một mẫu. Ưu tiên chất lượng giọng và phụ đề tiếng Việt."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/crayo.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/crayo.png",
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 600000,
+          "currency": "USD",
+          "periodLabel": "Mức doanh thu tháng nêu năm 2024",
+          "sourceLabel": "Phỏng vấn founder",
+          "sourceUrl": "https://www.youtube.com/watch?v=9IfpbkoYqqo&t=211s"
+        }
+      ]
     },
     {
       "slug": "vid-ai",
@@ -157,20 +157,36 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://vid.ai/",
-      "trustmrrUrl": "https://trustmrr.com/startup/vidai-llc",
-      "revenueAllTime": {
-        "amountUsd": 1717622,
-        "period": "total",
-        "publishedAt": "2026-12-13",
-        "sourceUrl": "https://trustmrr.com/startup/vidai-llc",
-        "sourceLabel": "TrustMRR (xác minh qua Stripe)"
-      },
       "research": {
         "launch": "Có bản công khai từ 9/2024",
         "launchUrl": "https://vid.ai/changelog",
         "programUrl": "https://vid.ai/affiliate",
         "mvp": "Nhập kịch bản tiếng Việt, chỉnh từng cảnh, tạo giọng đọc và đồng bộ phụ đề rồi xuất một mẫu MP4 dọc 9:16. Thử trước với ảnh tự có; ưu tiên canh phụ đề và xử lý lỗi render, chưa cần avatar hay tự đăng."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/vid.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/vid-ai.png",
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 90000,
+          "currency": "USD",
+          "periodLabel": "Tháng đầu sau khi ra mắt, 2024",
+          "sourceLabel": "Đồng sáng lập Vid.AI",
+          "sourceUrl": "https://www.linkedin.com/posts/priyamraj_2-years-ago-i-partnered-with-a-creator-matt-activity-7485424859032989696-1ybl"
+        },
+        {
+          "kind": "mrr",
+          "amount": 65000,
+          "currency": "USD",
+          "periodLabel": "Mốc bài đăng năm 2026",
+          "sourceLabel": "Đồng sáng lập Vid.AI",
+          "sourceUrl": "https://www.linkedin.com/posts/priyamraj_2-years-ago-i-partnered-with-a-creator-matt-activity-7485424859032989696-1ybl",
+          "qualifier": "approximate"
+        }
+      ]
     }
   ]
 }

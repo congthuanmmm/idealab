@@ -6,7 +6,7 @@ import { StatCard } from "@/components/Metric";
 import { NicheIcon } from "@/components/NicheIcon";
 import { ProductTable } from "@/components/ProductTable";
 import { getIdea, ideaStats, listIdeas, monthlyRevenue } from "@/lib/content";
-import { COMPETITION_VI, MONETIZATION_VI, PLATFORM_VI, compact, usd, viDate } from "@/lib/format";
+import { COMPETITION_VI, MONETIZATION_VI, PLATFORM_VI, usd, viDate } from "@/lib/format";
 import { getMarketReport } from "@/lib/market-reports";
 import { SITE_URL } from "@/lib/site";
 import { stepAnchor } from "@/lib/bat-dau";
@@ -52,7 +52,8 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
   const products = [...idea.products].sort((a, b) => monthlyRevenue(b) - monthlyRevenue(a));
   const researchedProducts = products.filter((product) => product.research);
   const relatedGuides = entriesForIdea(idea.slug);
-  const { visitCoverage } = stats;
+  const trafficCount = products.filter((product) => product.traffic?.unit === "visits").length;
+  const trafficReferenceCount = products.filter((product) => product.traffic?.unit === "visits" || product.trafficReference).length;
   const from = `/y-tuong/${idea.slug}`;
   const metaSummary = [
     PLATFORM_VI[idea.platform],
@@ -127,9 +128,9 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
             hint={stats.topRevenue ? stats.top?.name : undefined}
           />
           <StatCard
-            label="Tổng lượt truy cập/tháng"
-            value={visitCoverage ? compact(stats.totalTraffic) : "Chưa có"}
-            hint={`${visitCoverage}/${products.length} sản phẩm có số liệu`}
+            label="Nguồn lượt truy cập"
+            value={`${trafficReferenceCount}/${products.length} sản phẩm`}
+            hint={trafficCount ? `${trafficCount} sản phẩm có số liệu` : "Đường dẫn để đối chiếu"}
           />
           <StatCard
             label="Thời gian làm MVP"
@@ -143,7 +144,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           />
         </section>
 
-        <section className="mt-12">
+        <section className="mt-12 lg:relative lg:left-1/2 lg:w-[calc(100vw-2rem)] lg:max-w-[90rem] lg:-translate-x-1/2">
           <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">
             {products.length} sản phẩm trong ngách
           </h2>

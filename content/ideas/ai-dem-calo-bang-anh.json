@@ -55,202 +55,258 @@
       "name": "TrackAI",
       "tagline": "Chụp ảnh bữa ăn, tính calo và dinh dưỡng nhanh, dễ dàng.",
       "kind": "app",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://trackai.app/",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/pl/app/id6740784584",
+        "appStore": "https://apps.apple.com/pl/app/calorie-counter-trackai/id6740784584",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.yashchuk.trackai"
       },
-      "trustmrrUrl": "https://trustmrr.com/startup/trackai",
       "iconPath": "/icons/trackai.png",
       "screenshots": [],
       "country": "PL",
-      "traffic": {
-        "value": 10980,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/trackai.app/",
-        "fetchedAt": "2026-11-30"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/trackai.app/",
+        "month": "2026-11"
       },
-      "revenue": {
-        "amountUsd": 19541.0,
-        "period": "month",
-        "publishedAt": "2026-10-27",
-        "sourceUrl": "https://trustmrr.com/startup/trackai",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.7,
+          "ratingCountDisplay": "648",
+          "country": "PL",
+          "observedAt": "2026-12-14"
+        },
+        "android": {
+          "downloadTier": "100K+",
+          "observedAt": "2026-12-14"
+        }
       },
-      "revenueAllTime": {
-        "amountUsd": 286028.0,
-        "period": "total",
-        "publishedAt": "2026-10-27",
-        "sourceUrl": "https://trustmrr.com/startup/trackai",
-        "sourceLabel": "TrustMRR"
-      }
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 70000,
+          "currency": "USD",
+          "periodLabel": "Năm 2025",
+          "sourceLabel": "Đồng sáng lập TrackAI",
+          "sourceUrl": "https://www.linkedin.com/posts/oleksandr-yashchuk_0-10k-mrr-in-6-months-fast-or-slow-for-activity-7421180763578171393-LPpZ",
+          "qualifier": "approximate"
+        },
+        {
+          "kind": "mrr",
+          "amount": 10000,
+          "currency": "USD",
+          "periodLabel": "Cuối năm 2025",
+          "sourceLabel": "Đồng sáng lập TrackAI",
+          "sourceUrl": "https://www.linkedin.com/posts/oleksandr-yashchuk_0-10k-mrr-in-6-months-fast-or-slow-for-activity-7421180763578171393-LPpZ"
+        }
+      ]
     },
     {
       "slug": "nutria-9e3eaa",
-      "name": "Nutria",
+      "name": "Calyra",
       "tagline": "Theo dõi calo và dinh dưỡng bằng AI đơn giản, chuẩn xác.",
       "kind": "app",
-      "source": "trustmrr",
-      "homepageUrl": "https://apps.apple.com/us/app/calyra-ai-calorie-tracker/id6748324995?uo=4",
+      "source": "app_store",
+      "homepageUrl": "https://apps.apple.com/us/app/calyra-ai-calorie-tracker/id6748324995",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/us/app/id6748324995",
+        "appStore": "https://apps.apple.com/us/app/calyra-ai-calorie-tracker/id6748324995",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.nutria25.nutriaapp.beta"
       },
-      "trustmrrUrl": "https://trustmrr.com/startup/nutria-9e3eaa",
       "iconPath": "/icons/nutria-9e3eaa.png",
       "screenshots": [],
-      "revenue": {
-        "amountUsd": 56274.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/nutria-9e3eaa",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      "developer": "Nutria SAS",
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.7,
+          "ratingCountDisplay": "172",
+          "country": "US",
+          "observedAt": "2026-12-14"
+        },
+        "android": {
+          "downloadTier": "100K+",
+          "observedAt": "2026-12-14"
+        }
       },
-      "revenueAllTime": {
-        "amountUsd": 659612.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/nutria-9e3eaa",
-        "sourceLabel": "TrustMRR"
-      }
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 30000,
+          "currency": "EUR",
+          "periodLabel": "Tháng đầu sau khi ra mắt iOS",
+          "sourceLabel": "Case study firstapp",
+          "sourceUrl": "https://www.firstapp.fr/en/cas-detudes/nutria"
+        }
+      ]
     },
     {
       "slug": "mahlzait",
       "name": "Mahlzait",
       "tagline": "Ghi lại bữa ăn qua ảnh, video, barcode với dữ liệu dinh dưỡng minh bạch.",
       "kind": "app",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://www.mahlzait.de/",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/us/app/id6747400456",
+        "appStore": "https://apps.apple.com/us/app/calorie-counter-ai-mahlzait/id6747400456",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.promptit.mytemple"
       },
-      "trustmrrUrl": "https://trustmrr.com/startup/mahlzait",
       "iconPath": "/icons/mahlzait.png",
       "screenshots": [],
       "country": "DE",
-      "traffic": {
-        "value": 5485,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/mahlzait.de/",
-        "fetchedAt": "2026-11-30"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/mahlzait.de/"
       },
-      "revenue": {
-        "amountUsd": 4540.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/mahlzait",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      "storeMetrics": {
+        "android": {
+          "downloadTier": "10K+",
+          "observedAt": "2026-12-14",
+          "sourceAge": "khoảng 3 ngày trước"
+        }
       },
-      "revenueAllTime": {
-        "amountUsd": 33410.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/mahlzait",
-        "sourceLabel": "TrustMRR"
-      }
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 8332,
+          "currency": "USD",
+          "periodLabel": "28 ngày đến 17/12/2026",
+          "sourceLabel": "Verified Revenues",
+          "sourceUrl": "https://verifiedrevenues.app/apps/1129224b-d9ce-489b-9849-804f79fbf3d4"
+        },
+        {
+          "kind": "mrr",
+          "amount": 3590,
+          "currency": "USD",
+          "periodLabel": "Ảnh chụp 17/12/2026",
+          "sourceLabel": "Verified Revenues",
+          "sourceUrl": "https://verifiedrevenues.app/apps/1129224b-d9ce-489b-9849-804f79fbf3d4"
+        }
+      ]
     },
     {
       "slug": "fitcal",
       "name": "FitCal",
       "tagline": "Đếm calo bằng AI qua ảnh, giọng nói hoặc văn bản, có kế hoạch cá nhân.",
       "kind": "app",
-      "source": "trustmrr",
-      "homepageUrl": "https://apps.apple.com/app/id6739812257",
+      "source": "app_store",
+      "homepageUrl": "https://apps.apple.com/vn/app/fitcal-calorie-counter/id6739812257",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/us/app/id6739812257",
+        "appStore": "https://apps.apple.com/vn/app/fitcal-calorie-counter/id6739812257",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.lucasqueiroga.fitcal"
       },
-      "trustmrrUrl": "https://trustmrr.com/startup/fitcal",
       "iconPath": "/icons/fitcal.png",
       "screenshots": [],
       "country": "BR",
-      "revenue": {
-        "amountUsd": 1045.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/fitcal",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      "storeMetrics": {
+        "android": {
+          "downloadTier": "100K+",
+          "observedAt": "2026-12-14"
+        }
       },
-      "revenueAllTime": {
-        "amountUsd": 99718.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/fitcal",
-        "sourceLabel": "TrustMRR"
-      }
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 607.05,
+          "currency": "USD",
+          "periodLabel": "28 ngày đến 17/12/2026",
+          "sourceLabel": "Verified Revenues",
+          "sourceUrl": "https://verifiedrevenues.app/apps/a70145ed-93e2-45be-ad29-e878aa3aed0c"
+        },
+        {
+          "kind": "mrr",
+          "amount": 3646,
+          "currency": "USD",
+          "periodLabel": "Ảnh chụp 17/12/2026",
+          "sourceLabel": "Verified Revenues",
+          "sourceUrl": "https://verifiedrevenues.app/apps/a70145ed-93e2-45be-ad29-e878aa3aed0c"
+        }
+      ]
     },
     {
       "slug": "chefgpt",
       "name": "ChefGPT",
       "tagline": "Giúp theo dõi calo và tạo kế hoạch ăn uống tự động, từ nguyên liệu đến món ăn.",
       "kind": "app",
-      "source": "trustmrr",
-      "homepageUrl": "https://chefgpt.xyz/",
+      "source": "web",
+      "homepageUrl": "https://www.chefgpt.xyz/",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/us/app/id6449961549",
+        "appStore": "https://apps.apple.com/us/app/chefgpt-ai-calories-tracker/id6449961549",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.miudigital.chefgpt"
       },
-      "trustmrrUrl": "https://trustmrr.com/startup/chefgpt",
       "iconPath": "/icons/chefgpt.png",
       "screenshots": [],
-      "traffic": {
-        "value": 30512,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/chefgpt.xyz/",
-        "fetchedAt": "2026-11-30"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/chefgpt.xyz/",
+        "month": "2026-11"
       },
-      "revenue": {
-        "amountUsd": 791.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/chefgpt",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.4,
+          "ratingCountDisplay": "246",
+          "country": "US",
+          "observedAt": "2026-12-14",
+          "sourceAge": "hôm qua"
+        },
+        "android": {
+          "downloadTier": "100K+",
+          "observedAt": "2026-12-14"
+        }
       },
-      "revenueAllTime": {
-        "amountUsd": 56142.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/chefgpt",
-        "sourceLabel": "TrustMRR"
-      }
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 882.24,
+          "currency": "USD",
+          "periodLabel": "28 ngày đến 17/12/2026",
+          "sourceLabel": "Verified Revenues",
+          "sourceUrl": "https://verifiedrevenues.app/apps/b5d3bea8-8acf-49c6-9c66-63472b3a61eb"
+        },
+        {
+          "kind": "mrr",
+          "amount": 1531,
+          "currency": "USD",
+          "periodLabel": "Ảnh chụp 17/12/2026",
+          "sourceLabel": "Verified Revenues",
+          "sourceUrl": "https://verifiedrevenues.app/apps/b5d3bea8-8acf-49c6-9c66-63472b3a61eb"
+        }
+      ]
     },
     {
       "slug": "goldipal",
-      "name": "Goldi",
+      "name": "Goldion AI (Goldi)",
       "tagline": "Ảnh chụp bữa ăn tính calo nhanh kèm huấn luyện cá nhân hoá.",
       "kind": "app",
-      "source": "trustmrr",
-      "homepageUrl": "https://apps.apple.com/app/id6738281529",
+      "source": "app_store",
+      "homepageUrl": "https://apps.apple.com/us/app/goldion-ai-calorie-tracker/id6738281529",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/us/app/id6738281529",
+        "appStore": "https://apps.apple.com/us/app/goldion-ai-calorie-tracker/id6738281529",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.goldilocks.calorie.ai"
       },
-      "trustmrrUrl": "https://trustmrr.com/startup/goldipal",
       "iconPath": "/icons/goldipal.png",
       "screenshots": [],
-      "revenue": {
-        "amountUsd": 511.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/goldipal",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.8,
+          "ratingCountDisplay": "1K",
+          "country": "US",
+          "observedAt": "2026-12-14"
+        },
+        "android": {
+          "downloadTier": "10K+",
+          "observedAt": "2026-12-14",
+          "sourceAge": "khoảng 3 ngày trước"
+        }
       },
-      "revenueAllTime": {
-        "amountUsd": 2546.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/goldipal",
-        "sourceLabel": "TrustMRR"
-      }
+      "developer": "Promi LLC",
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 25997,
+          "currency": "USD",
+          "periodLabel": "Doanh thu gộp, chưa rõ kỳ",
+          "sourceLabel": "Hồ sơ Flippa",
+          "sourceUrl": "https://flippa.com/13885806-goldion-ai-calorie-tracker",
+          "qualifier": "approximate"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-17"
 }

@@ -1,8 +1,7 @@
 import { HomeExplorer } from "@/components/HomeExplorer";
 import type { Metadata } from "next";
 import { Header } from "@/components/Header";
-import { ideaStats, listIdeas, listProducts, monthlyRevenue } from "@/lib/content";
-import { usd } from "@/lib/format";
+import { ideaStats, listIdeas, listProducts } from "@/lib/content";
 import { getMarketReport } from "@/lib/market-reports";
 import { SITE_URL } from "@/lib/site";
 
@@ -21,7 +20,6 @@ export default function Home() {
     count: i.products.length,
     hasReport: Boolean(getMarketReport(i.slug)),
   }));
-  const total = products.reduce((sum, product) => sum + monthlyRevenue(product), 0);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -33,14 +31,15 @@ export default function Home() {
   return (
     <div>
       <Header />
-      <main className="mx-auto max-w-5xl px-4">
+      <main className="mx-auto max-w-[90rem] px-4">
         <section className="pt-8 text-center sm:pt-12">
           <h1 className="text-gradient mx-auto max-w-3xl text-3xl font-extrabold leading-[1.1] tracking-[-0.03em] text-foreground sm:text-5xl">
-            Tìm ngách app &amp; SaaS từ sản phẩm đã có doanh thu
+            Tìm ngách app &amp; SaaS từ sản phẩm đang hoạt động
           </h1>
           <p className="mx-auto mt-3 max-w-[60ch] text-base leading-relaxed text-muted">
-            Đối chiếu {ideas.length} ngách và {products.length} sản phẩm thật với tổng doanh thu công bố{" "}
-            <strong className="font-semibold tabular-nums text-foreground">{usd(total)}/tháng</strong> có nguồn kiểm chứng.
+            Đối chiếu {ideas.length} ngách và{" "}
+            <strong className="font-semibold tabular-nums text-foreground">{products.length} sản phẩm thật</strong>{" "}
+            với nguồn lượt truy cập và doanh thu công bố khi có.
           </p>
         </section>
         <HomeExplorer ideas={cards} products={products} />

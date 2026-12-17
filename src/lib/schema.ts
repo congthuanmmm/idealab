@@ -1,12 +1,13 @@
 import { z } from "zod";
 
 const webUrl = z.url({ protocol: /^https?$/ });
+const month = z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/);
 
 const traffic = z.object({
   value: z.number().nonnegative(),
   unit: z.enum(["visits", "installs"]),
   period: z.string(),
-  measuredMonth: z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/).optional(),
+  measuredMonth: month.optional(),
   source: z.string(),
   sourceUrl: webUrl.optional(),
   fetchedAt: z.iso.date(),
@@ -15,6 +16,7 @@ const traffic = z.object({
 const revenue = z.object({
   amountUsd: z.number().nonnegative(),
   period: z.enum(["month", "year", "total"]),
+  measuredMonth: month.optional(),
   publishedAt: z.iso.date(),
   sourceUrl: webUrl,
   sourceLabel: z.string(),
@@ -26,17 +28,43 @@ export const productSchema = z.object({
   tagline: z.string().min(1),
   developer: z.string().optional(),
   kind: z.enum(["app", "saas"]),
-  source: z.enum(["trustmrr", "app_store", "google_play", "web"]),
+  source: z.enum(["app_store", "google_play", "web"]),
   homepageUrl: webUrl,
   affiliateUrl: webUrl.optional(),
   storeUrls: z.object({ appStore: webUrl.optional(), googlePlay: webUrl.optional() }).default({}),
-  trustmrrUrl: webUrl.optional(),
+  storeMetrics: z.object({
+    ios: z.object({
+      stars: z.number().min(1).max(5),
+      ratingCountDisplay: z.string().regex(/^\d+(?:[.,]\d+)?[KMB]?$/),
+      country: z.string().regex(/^[A-Z]{2}$/),
+      observedAt: z.iso.date(),
+      sourceAge: z.string().optional(),
+    }).optional(),
+    android: z.object({
+      downloadTier: z.string().regex(/^\d+(?:[.,]\d+)?[KMB]?\+$/),
+      observedAt: z.iso.date(),
+      sourceAge: z.string().optional(),
+    }).optional(),
+  }).optional(),
   iconPath: z.string().optional(),
   screenshots: z.array(z.string()).default([]),
   country: z.string().optional(),
   traffic: traffic.optional(),
+  trafficReference: z.object({
+    url: webUrl,
+    month: month.optional(),
+  }).optional(),
   revenue: revenue.optional(),
   revenueAllTime: revenue.optional(),
+  revenueObservations: z.array(z.object({
+    kind: z.enum(["revenue", "mrr", "arr"]),
+    amount: z.number().nonnegative(),
+    currency: z.enum(["USD", "EUR"]),
+    qualifier: z.enum(["approximate", "at_least"]).optional(),
+    periodLabel: z.string().min(1),
+    sourceLabel: z.string().min(1),
+    sourceUrl: webUrl,
+  })).optional(),
   research: z.object({
     launch: z.string(),
     launchUrl: webUrl,

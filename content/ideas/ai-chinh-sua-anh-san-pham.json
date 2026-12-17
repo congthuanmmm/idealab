@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-17",
   "slug": "ai-chinh-sua-anh-san-pham",
   "title": "AI chỉnh sửa ảnh sản phẩm",
   "tagline": "Khoanh vùng để đổi phông nền mà không phải dựng lại cả ảnh.",
@@ -40,21 +40,27 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://www.dzine.ai/",
-      "traffic": {
-        "value": 837960,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/dzine.ai/overview/",
-        "fetchedAt": "2026-12-07"
-      },
       "research": {
         "launch": "01/2024 (Stylar)",
         "launchUrl": "https://www.producthunt.com/products/stylar?launch=stylar",
         "programUrl": "https://www.dzine.ai/affiliate-program/",
         "mvp": "Bắt đầu bằng tính năng thay nền ảnh sản phẩm qua API ảnh có sẵn. Kiểm tra chữ và hình dáng sản phẩm có còn nguyên, đồng thời đo chi phí cho mỗi ảnh xuất."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/dzine.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/dzine.png",
+      "revenueObservations": [
+        {
+          "kind": "arr",
+          "amount": 10000000,
+          "currency": "USD",
+          "periodLabel": "Công bố 03/12/2026",
+          "sourceLabel": "Tọa đàm với CPO Dzine",
+          "sourceUrl": "https://www.ffcap.cn/research/20261203a0d0jy00"
+        }
+      ]
     }
   ]
 }

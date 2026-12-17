@@ -100,6 +100,8 @@ describe("metrics refresh CLI", () => {
     const catalog = fixture();
     for (const observed of [
       { ...traffic, sourceUrl: undefined },
+      { ...traffic, sourceUrl: "https://www.trustmrr.com/startup/postiz" },
+      { ...traffic, source: "TrustMRR (Google Analytics)" },
       { ...traffic, fetchedAt: "2000-01-01" },
       { ...traffic, unit: "installs" },
     ]) {

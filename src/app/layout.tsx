@@ -15,9 +15,9 @@ const THEME_SCRIPT = `try{if(localStorage.getItem("theme")==="light")document.do
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Ngach.app - Ý tưởng app & SaaS có doanh thu thật", template: "%s | Ngach.app" },
+  title: { default: "Ngach.app - Ý tưởng app & SaaS", template: "%s | Ngach.app" },
   description:
-    "Kho ý tưởng app và SaaS miễn phí: mỗi ngách kèm các sản phẩm thật, traffic hằng tháng và doanh thu đã công bố có nguồn.",
+    "Kho ý tưởng app và SaaS miễn phí bằng tiếng Việt, kèm sản phẩm tham khảo và đường dẫn đến nguồn chính thức.",
   openGraph: { siteName: "Ngach.app", locale: "vi_VN", type: "website" },
   icons: {
     icon: { url: "/favicon.ico?v=ngach", type: "image/x-icon", sizes: "16x16 32x32 48x48" },
@@ -41,7 +41,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 Ngach<span className="text-accent">.app</span>
               </Link>
               <p className="mt-2.5 max-w-[32ch] leading-relaxed text-muted">
-                Ý tưởng app &amp; SaaS kèm số liệu doanh thu và lượt truy cập có nguồn đối chiếu.
+                Ý tưởng app &amp; SaaS kèm sản phẩm tham khảo từ nguồn chính thức.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-x-6 gap-y-2">
@@ -59,7 +59,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               </div>
             </div>
             <p className="leading-relaxed text-muted">
-              Ngach.app có thể nhận hoa hồng từ liên kết được đánh dấu Tiếp thị. Số liệu doanh thu lấy từ nguồn công khai, xem trang Phương pháp.
+              Ngach.app có thể nhận hoa hồng từ liên kết được đánh dấu Tiếp thị.
             </p>
           </div>
         </footer>

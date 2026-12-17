@@ -55,34 +55,14 @@
       "name": "Natively AI",
       "tagline": "AI đồng hành phỏng vấn, ghi chú và trả lời câu hỏi cuộc gọi thời gian thực",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://heynatively.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/natively-ai",
       "iconPath": "/icons/natively-ai.png",
       "screenshots": [],
       "country": "IN",
-      "traffic": {
-        "value": 8868,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/heynatively.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 19472.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/natively-ai",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 98148.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/natively-ai",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/heynatively.com/"
       }
     },
     {
@@ -90,33 +70,13 @@
       "name": "Aarivi",
       "tagline": "Tìm việc tự động, gửi email nguội đến nhà sáng lập và theo dõi ứng tuyển",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://aarivi.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/aarivi",
       "iconPath": "/icons/aarivi.png",
       "screenshots": [],
-      "traffic": {
-        "value": 164935,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/aarivi.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 1553.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/aarivi",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 3702.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/aarivi",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/aarivi.com/"
       }
     },
     {
@@ -124,69 +84,49 @@
       "name": "ResuMax AI",
       "tagline": "Nền tảng AI giúp tạo và tối ưu CV kỹ thuật, luyện phỏng vấn, đàm phán lương",
       "kind": "saas",
-      "source": "trustmrr",
-      "homepageUrl": "https://www.resumax.ai/",
+      "source": "web",
+      "homepageUrl": "https://resumax.ai/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/resumax-ai",
       "iconPath": "/icons/resumax-ai.png",
       "screenshots": [],
       "country": "CA",
-      "traffic": {
-        "value": 35712,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/resumax.ai/",
-        "fetchedAt": "2026-11-30"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/resumax.ai/",
+        "month": "2026-11"
       },
-      "revenue": {
-        "amountUsd": 1296.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/resumax-ai",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 23241.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/resumax-ai",
-        "sourceLabel": "TrustMRR"
-      }
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 19785,
+          "currency": "USD",
+          "periodLabel": "01–11/2026",
+          "sourceLabel": "Hồ sơ SideProjectors",
+          "sourceUrl": "https://www.sideprojectors.com/project/122714/resumax-ai"
+        },
+        {
+          "kind": "mrr",
+          "amount": 960,
+          "currency": "USD",
+          "periodLabel": "16/12/2026",
+          "sourceLabel": "Hồ sơ SideProjectors",
+          "sourceUrl": "https://www.sideprojectors.com/project/122714/resumax-ai"
+        }
+      ]
     },
     {
       "slug": "rezly-ai",
       "name": "Rezly AI",
       "tagline": "Xây dựng CV chuyên nghiệp, thân thiện ATS, nhanh và miễn phí",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://www.rezly.ai/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/rezly-ai",
       "iconPath": "/icons/rezly-ai.png",
       "screenshots": [],
       "country": "LT",
-      "traffic": {
-        "value": 41634,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/rezly.ai/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 1286.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/rezly-ai",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 7650.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/rezly-ai",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/rezly.ai/",
+        "month": "2026-11"
       }
     },
     {
@@ -194,34 +134,15 @@
       "name": "ResumeHog",
       "tagline": "Tùy chỉnh CV phù hợp từng công việc chỉ với một cú nhấp chuột",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://resumehog.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/resumehog-com",
       "iconPath": "/icons/resumehog-com.png",
       "screenshots": [],
       "country": "CA",
-      "traffic": {
-        "value": 8429,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/resumehog.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 488.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/resumehog-com",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 8760.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/resumehog-com",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/resumehog.com/",
+        "month": "2026-11"
       }
     },
     {
@@ -229,36 +150,16 @@
       "name": "Elevate AI",
       "tagline": "Tạo hồ sơ và thư xin việc chuẩn chỉ trong 60 giây, luyện phỏng vấn AI",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://www.elev-ai.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/elevate-ai",
       "iconPath": "/icons/elevate-ai.png",
       "screenshots": [],
       "country": "SE",
-      "traffic": {
-        "value": 536,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/elev-ai.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 157.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/elevate-ai",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 1303.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/elevate-ai",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/elev-ai.com/"
       }
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-17"
 }

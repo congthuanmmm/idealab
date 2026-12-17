@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ProductWithIdea } from "@/lib/content";
 import type { Product } from "@/lib/schema";
 import { ProductIcon } from "./ProductIcon";
-import { RevenueCell, TrafficCell } from "./Metric";
+import { PublishedRevenue, StoreListings, WebTraffic } from "./Metric";
 import { VisitButton } from "./VisitButton";
 
 export function ProductTable({
@@ -43,7 +43,10 @@ export function ProductTable({
                   : "Lượt truy cập"}
               </th>
               <th scope="col" className="px-3 py-3 font-medium">
-                Doanh thu công bố
+                Revenue
+              </th>
+              <th scope="col" className="px-3 py-3 font-medium lg:min-w-48">
+                Chỉ số cửa hàng
               </th>
               <th scope="col" className="px-3 py-3 text-right font-medium">
                 Liên kết
@@ -78,20 +81,6 @@ export function ProductTable({
                         <span className="text-sm text-muted">· {p.kind === "app" ? "App" : "SaaS"}</span>
                       </div>
                       <p className="mt-0.5 max-w-[28ch] text-sm leading-snug text-muted">{p.tagline}</p>
-                      {!showIdea && (p.storeUrls.appStore || p.storeUrls.googlePlay) && (
-                        <div className="mt-1 flex flex-wrap gap-x-3 text-sm text-muted [&>a]:inline-flex [&>a]:min-h-9 [&>a]:items-center [&>a]:underline [&>a]:underline-offset-2 [&>a]:hover:text-foreground">
-                          {p.storeUrls.appStore && (
-                            <a href={p.storeUrls.appStore} target="_blank" rel="nofollow noopener">
-                              App Store
-                            </a>
-                          )}
-                          {p.storeUrls.googlePlay && (
-                            <a href={p.storeUrls.googlePlay} target="_blank" rel="nofollow noopener">
-                              Google Play
-                            </a>
-                          )}
-                        </div>
-                      )}
                     </div>
                   </div>
                 </td>
@@ -109,14 +98,22 @@ export function ProductTable({
                   <span aria-hidden="true" className="mb-1 block text-sm text-muted md:hidden">
                     {p.traffic?.unit === "installs" ? "Lượt cài đặt" : "Lượt truy cập"}
                   </span>
-                  <TrafficCell product={p} />
+                  <WebTraffic product={p} />
                 </td>
                 <td role="cell" className="border-t border-border pt-3 tabular-nums md:border-0 md:px-3 md:py-3.5">
                   <span aria-hidden="true" className="mb-1 block text-sm text-muted md:hidden">
-                    Doanh thu công bố
+                    Revenue
                   </span>
-                  <RevenueCell product={p} />
+                  <PublishedRevenue product={p} />
                 </td>
+                {p.storeUrls.appStore || p.storeUrls.googlePlay ? (
+                  <td role="cell" className="col-span-2 border-t border-border pt-3 md:border-0 md:px-3 md:py-3.5">
+                    <span className="mb-1 block font-medium md:hidden">Chỉ số cửa hàng</span>
+                    <StoreListings product={p} />
+                  </td>
+                ) : (
+                  <td role="cell" className="hidden text-muted md:table-cell md:px-3 md:py-3.5">—</td>
+                )}
                 <td role="cell" className="col-span-2 md:px-3 md:py-3.5">
                   <div className="flex flex-wrap items-center justify-between gap-2 md:flex-col md:items-end">
                     <VisitButton product={p} from={from} />

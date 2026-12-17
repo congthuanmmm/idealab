@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-17",
   "slug": "ai-lap-lich-du-lich",
   "title": "AI lập lịch du lịch",
   "tagline": "Gợi ý lịch trình theo sở thích, kèm bản đồ và link đặt dịch vụ.",
@@ -41,21 +41,17 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://mindtrip.ai/",
-      "traffic": {
-        "value": 2160000,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/mindtrip.ai/overview/",
-        "fetchedAt": "2026-12-03"
-      },
       "research": {
         "launch": "5/2024",
         "launchUrl": "https://mindtrip.ai/press/ai-powered-trip-planner-mindtrip-officially-launches-2024-05-01",
         "programUrl": "https://resources.mindtrip.ai/creators/creator-academy/how-to-earn-commissions-on-mindtrip",
         "mvp": "Lập lịch đi hai ngày tại một địa phương, kèm bản đồ và link đặt dịch vụ bên ngoài."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/mindtrip.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/mindtrip.png"
     }
   ]
 }

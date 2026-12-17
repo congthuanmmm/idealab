@@ -55,28 +55,21 @@
       "name": "House Goals",
       "tagline": "Chụp ảnh phòng hoặc sân vườn để nhận thiết kế nội thất photorealistic nhanh chóng",
       "kind": "app",
-      "source": "trustmrr",
-      "homepageUrl": "https://apps.apple.com/us/app/ai-room-design-house-goals/id6758757448?uo=4",
+      "source": "app_store",
+      "homepageUrl": "https://apps.apple.com/us/app/ai-room-design-house-goals/id6758757448",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/us/app/id6758757448"
+        "appStore": "https://apps.apple.com/us/app/ai-room-design-house-goals/id6758757448"
       },
-      "trustmrrUrl": "https://trustmrr.com/startup/house-goals",
       "iconPath": "/icons/house-goals.png",
       "screenshots": [],
       "country": "GB",
-      "revenue": {
-        "amountUsd": 8294.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/house-goals",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 63030.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/house-goals",
-        "sourceLabel": "TrustMRR"
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.0,
+          "ratingCountDisplay": "4",
+          "country": "US",
+          "observedAt": "2026-12-14"
+        }
       }
     },
     {
@@ -84,33 +77,13 @@
       "name": "KitchenDesign",
       "tagline": "Thiết kế lại phòng, không gian hoặc sân ngoài trời từ ảnh với AI",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://kitchendesign.io/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/ai-kitchendesign",
       "iconPath": "/icons/ai-kitchendesign.png",
       "screenshots": [],
-      "traffic": {
-        "value": 7153,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/kitchendesign.io/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 2116.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/ai-kitchendesign",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 45011.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/ai-kitchendesign",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/kitchendesign.io/"
       }
     },
     {
@@ -118,34 +91,15 @@
       "name": "MoodBoardly",
       "tagline": "Tạo bảng ý tưởng kết hợp thiết kế phòng bằng AI và staging ảo",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://myroomdesigner.ai/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/moodboardly",
       "iconPath": "/icons/moodboardly.png",
       "screenshots": [],
       "country": "HU",
-      "traffic": {
-        "value": 11774,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/myroomdesigner.ai/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 2802.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/moodboardly",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 126218.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/moodboardly",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/myroomdesigner.ai/",
+        "month": "2026-11"
       }
     },
     {
@@ -153,34 +107,15 @@
       "name": "InstantInterior AI",
       "tagline": "Biến ảnh phòng thành thiết kế nội thất thanh lịch bằng AI",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://instantinteriorai.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/instantinterior-ai",
       "iconPath": "/icons/instantinterior-ai.png",
       "screenshots": [],
       "country": "NL",
-      "traffic": {
-        "value": 9985,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/instantinteriorai.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 597.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/instantinterior-ai",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 18586.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/instantinterior-ai",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/instantinteriorai.com/",
+        "month": "2026-11"
       }
     },
     {
@@ -188,34 +123,15 @@
       "name": "Decoratly",
       "tagline": "Thiết kế lại phòng thực tế với nhiều phong cách mới photorealistic",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://www.decoratly.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/decoratly",
       "iconPath": "/icons/decoratly.png",
       "screenshots": [],
       "country": "PL",
-      "traffic": {
-        "value": 26499,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/decoratly.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 311.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/decoratly",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 53797.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/decoratly",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/decoratly.com/",
+        "month": "2026-11"
       }
     },
     {
@@ -223,30 +139,22 @@
       "name": "HomeAura",
       "tagline": "Khám phá hơn 40 phong cách trang trí nội thất chỉ từ ảnh phòng",
       "kind": "app",
-      "source": "trustmrr",
-      "homepageUrl": "https://apps.apple.com/app/id6747737105",
+      "source": "app_store",
+      "homepageUrl": "https://apps.apple.com/vn/app/interior-design-homeaura/id6747737105",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/us/app/id6747737105"
+        "appStore": "https://apps.apple.com/vn/app/interior-design-homeaura/id6747737105"
       },
-      "trustmrrUrl": "https://trustmrr.com/startup/ai-interior-design-homeaura",
       "iconPath": "/icons/ai-interior-design-homeaura.png",
       "screenshots": [],
-      "traffic": {
-        "value": 208,
-        "unit": "visits",
-        "period": "month",
-        "source": "TrustMRR (Google Analytics)",
-        "sourceUrl": "https://trustmrr.com/startup/ai-interior-design-homeaura",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 255.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/ai-interior-design-homeaura",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.6,
+          "ratingCountDisplay": "21",
+          "country": "VN",
+          "observedAt": "2026-12-14"
+        }
       }
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-17"
 }

@@ -53,34 +53,23 @@
       "name": "ShipFast",
       "tagline": "Boilerplate NextJS giúp ra mắt startup trong vài ngày nhanh chóng",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://shipfa.st/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/shipfast",
       "iconPath": "/icons/shipfast.png",
       "screenshots": [],
       "country": "SG",
-      "traffic": {
-        "value": 42400,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/shipfa.st/",
-        "fetchedAt": "2026-11-30"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/shipfa.st/",
+        "month": "2026-11"
       },
       "revenue": {
-        "amountUsd": 548.0,
+        "amountUsd": 548,
         "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/shipfast",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 1273440.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/shipfast",
-        "sourceLabel": "TrustMRR"
+        "measuredMonth": "2026-11",
+        "publishedAt": "2026-12-02",
+        "sourceUrl": "https://marclou.com/p/i-made-105-143-in-november",
+        "sourceLabel": "Marc Lou tự công bố"
       }
     },
     {
@@ -88,34 +77,15 @@
       "name": "MkSaaS",
       "tagline": "Boilerplate Next.js đầy đủ cho SaaS AI, tích hợp auth, thanh toán, i18n...",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://mksaas.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/mksaas",
       "iconPath": "/icons/mksaas.png",
       "screenshots": [],
       "country": "US",
-      "traffic": {
-        "value": 5386,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/mksaas.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 1386.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/mksaas",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 110420.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/mksaas",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/mksaas.com/",
+        "month": "2026-11"
       }
     },
     {
@@ -123,33 +93,13 @@
       "name": "Native Templates",
       "tagline": "Bộ template React Native production-ready cho app iOS/Android đa dạng",
       "kind": "app",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://www.native-templates.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/native-templates",
       "iconPath": "/icons/native-templates.png",
       "screenshots": [],
-      "traffic": {
-        "value": 3682,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/native-templates.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 1350.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/native-templates",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 88469.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/native-templates",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/native-templates.com/"
       }
     },
     {
@@ -157,34 +107,14 @@
       "name": "Supastack",
       "tagline": "Boilerplate Turborepo đa nền tảng web, mobile, desktop, không lo code drift",
       "kind": "saas",
-      "source": "trustmrr",
-      "homepageUrl": "https://www.supastack.dev/",
+      "source": "web",
+      "homepageUrl": "https://supastack.dev/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/supastack",
       "iconPath": "/icons/supastack.png",
       "screenshots": [],
       "country": "CA",
-      "traffic": {
-        "value": 915,
-        "unit": "visits",
-        "period": "month",
-        "source": "TrustMRR (Google Analytics)",
-        "sourceUrl": "https://trustmrr.com/startup/supastack",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 1168.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/supastack",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 1168.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/supastack",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/supastack.dev/"
       }
     },
     {
@@ -192,34 +122,14 @@
       "name": "Nativelaunch",
       "tagline": "Starter kit React Native + Expo giúp dev build app nhanh với nhiều tính năng",
       "kind": "app",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://nativelaunch.dev/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/nativelaunch",
       "iconPath": "/icons/nativelaunch.png",
       "screenshots": [],
       "country": "KZ",
-      "traffic": {
-        "value": 2280,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/nativelaunch.dev/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 354.0,
-        "period": "month",
-        "publishedAt": "2026-10-08",
-        "sourceUrl": "https://trustmrr.com/startup/nativelaunch",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 13550.0,
-        "period": "total",
-        "publishedAt": "2026-10-08",
-        "sourceUrl": "https://trustmrr.com/startup/nativelaunch",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/nativelaunch.dev/"
       }
     },
     {
@@ -227,34 +137,15 @@
       "name": "LaunchRepo",
       "tagline": "Boilerplate AI agent tự động submit SaaS lên 220+ thư mục launch sản phẩm",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://launchrepo.dev/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/launchrepo",
       "iconPath": "/icons/launchrepo.png",
       "screenshots": [],
       "country": "DE",
-      "traffic": {
-        "value": 5941,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/launchrepo.dev/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 267.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/launchrepo",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 6678.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/launchrepo",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/launchrepo.dev/",
+        "month": "2026-11"
       }
     },
     {
@@ -264,22 +155,28 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://www.shadcnblocks.com/",
-      "traffic": {
-        "value": 124690,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-11",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/shadcnblocks-com",
-        "fetchedAt": "2026-12-14"
-      },
       "research": {
         "launch": "08/2024",
         "launchUrl": "https://www.producthunt.com/products/shadcnblocks-2",
         "programUrl": "https://www.shadcnblocks.com/affiliates",
         "mvp": "Tự thiết kế 8–12 khối React/Tailwind cho đúng một ngách, ví dụ landing page cho creator. Cho xem trước trên máy tính và điện thoại, rồi sao chép mã hoặc cài qua CLI. Giữ bộ mẫu đồng nhất và dễ tùy biến thay vì chạy đua số lượng."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/shadcnblocks.com/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/shadcnblocks.png",
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 100000,
+          "currency": "USD",
+          "periodLabel": "01–19/11/2026, đợt Black Friday",
+          "sourceLabel": "Rob Austin tự công bố",
+          "sourceUrl": "https://x.com/ausrobdev/status/2123357705255682125"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-17"
 }

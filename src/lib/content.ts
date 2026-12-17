@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import { ideaSchema, type Idea, type Product } from "./schema";
+import { z } from "zod";
+import { ideaSchema, productSchema, type Idea, type Product } from "./schema";
 import { monthlyRevenue as knownMonthlyRevenue, monthlyVisits } from "./format";
 
 const DIR = path.join(process.cwd(), "content", "ideas");
@@ -30,6 +31,18 @@ function load(): Idea[] {
   if (cache) return cache;
   const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".json")).sort();
   cache = parseIdeas(files.map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8"))));
+  const previewPath = process.env.IDEA_LOCAL_TRAFFIC_PREVIEW;
+  if (process.env.NODE_ENV === "development" && previewPath) {
+    const previewSchema = z.record(z.string(), productSchema.shape.traffic.unwrap());
+    const preview = previewSchema.parse(JSON.parse(fs.readFileSync(previewPath, "utf8")));
+    cache = cache.map((idea) => ({
+      ...idea,
+      products: idea.products.map((product) => {
+        const traffic = preview[product.slug];
+        return traffic ? { ...product, traffic } : product;
+      }),
+    }));
+  }
   return cache;
 }
 

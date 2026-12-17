@@ -53,69 +53,41 @@
       "name": "ChatDash",
       "tagline": "Bảng điều khiển AI chatbot thương hiệu riêng cho agency quản lý tri thức khách hàng.",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://chat-dash.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/chatdash-llc",
       "iconPath": "/icons/chatdash-llc.png",
       "screenshots": [],
       "country": "US",
-      "traffic": {
-        "value": 13173,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/chat-dash.com/",
-        "fetchedAt": "2026-11-30"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/chat-dash.com/",
+        "month": "2026-11"
       },
-      "revenue": {
-        "amountUsd": 17740.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/chatdash-llc",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 616826.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/chatdash-llc",
-        "sourceLabel": "TrustMRR"
-      }
+      "revenueObservations": [
+        {
+          "kind": "arr",
+          "amount": 300000,
+          "currency": "USD",
+          "periodLabel": "Sau 22 tháng, công bố năm 2025",
+          "sourceLabel": "Habeen Jun tự công bố",
+          "sourceUrl": "https://www.linkedin.com/posts/habeen-jun-aa5439282_i-bootstrapped-chatdash-to-300k-arr-in-22-activity-7361968487415619584-_ud2"
+        }
+      ]
     },
     {
       "slug": "czat-ai",
       "name": "Czat.ai",
       "tagline": "Chatbot AI tiếng Ba Lan đa năng trả trước hoặc đăng ký theo gói.",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://czat.ai/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/czat-ai",
       "iconPath": "/icons/czat-ai.png",
       "screenshots": [],
       "country": "PL",
-      "traffic": {
-        "value": 31720,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/czat.ai/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 10333.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/czat-ai",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 368327.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/czat-ai",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/czat.ai/",
+        "month": "2026-11"
       }
     },
     {
@@ -123,34 +95,14 @@
       "name": "Coralflavor",
       "tagline": "Chatbot AI riêng tư, mã hóa đầu cuối, ưu tiên tự do thông tin và không thiên kiến.",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://coralflavor.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/coralflavor",
       "iconPath": "/icons/coralflavor.png",
       "screenshots": [],
       "country": "US",
-      "traffic": {
-        "value": 93008,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/coralflavor.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 3881.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/coralflavor",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 19669.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/coralflavor",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/coralflavor.com/"
       }
     },
     {
@@ -158,35 +110,15 @@
       "name": "Chatwith",
       "tagline": "Chatbot AI tuỳ chỉnh trên website, tích hợp 6000+ ứng dụng, không cần code.",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://chatwith.tools/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/chatwith",
       "iconPath": "/icons/chatwith.png",
       "screenshots": [],
       "country": "US",
-      "traffic": {
-        "value": 26260,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-11",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/chatwith-tools",
-        "fetchedAt": "2026-12-14"
-      },
-      "revenue": {
-        "amountUsd": 3672.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/chatwith",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 119435.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/chatwith",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/chatwith.tools/",
+        "month": "2026-11"
       }
     },
     {
@@ -194,34 +126,14 @@
       "name": "Coco",
       "tagline": "Trợ lý chatbot cá nhân trên WhatsApp và Telegram hỗ trợ nhắc việc và ghi chú.",
       "kind": "app",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://textcoco.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/coco",
       "iconPath": "/icons/coco.png",
       "screenshots": [],
       "country": "US",
-      "traffic": {
-        "value": 2174,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/textcoco.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 1332.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/coco",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 28776.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/coco",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/textcoco.com/"
       }
     },
     {
@@ -229,36 +141,17 @@
       "name": "BubblaV",
       "tagline": "Trợ lý AI hỗ trợ khách hàng đa kênh, chatbot website và soạn câu trả lời tự động cho đội ngũ.",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://www.bubblav.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/bubblav",
       "iconPath": "/icons/bubblav.png",
       "screenshots": [],
       "country": "SE",
-      "traffic": {
-        "value": 481,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/bubblav.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 482.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/bubblav",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 1614.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/bubblav",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/bubblav.com/",
+        "month": "2026-11"
       }
     }
   ],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-17"
 }

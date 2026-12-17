@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-17",
   "slug": "phan-tich-nguon-doanh-thu",
   "title": "Phân tích nguồn doanh thu",
   "tagline": "Nối lượt truy cập với đơn hàng để biết nguồn nào mang về doanh thu.",
@@ -40,29 +40,35 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://datafa.st/",
-      "trustmrrUrl": "https://trustmrr.com/startup/datafast",
-      "traffic": {
-        "value": 176500,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-11",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/datafa.st/",
-        "fetchedAt": "2026-12-14"
-      },
-      "revenueAllTime": {
-        "amountUsd": 363726,
-        "period": "total",
-        "publishedAt": "2026-12-13",
-        "sourceUrl": "https://trustmrr.com/startup/datafast",
-        "sourceLabel": "TrustMRR (xác minh qua Stripe)"
-      },
       "research": {
         "launch": "10/2024",
         "launchUrl": "https://marclou.com/book/Ive-made-3M-with-my-36-startups-Marc-Lou.pdf#page=28",
         "programUrl": "https://datafa.st/affiliates",
         "mvp": "Bắt đầu từ một website và một cổng thanh toán: theo dõi UTM, gắn mã phiên vào checkout, nhận đơn đã thanh toán rồi cộng doanh thu theo chiến dịch. Nếu dùng link affiliate, chỉ xác nhận đơn khi đối tác trả báo cáo hoặc mã đối soát."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/datafa.st/",
+        "month": "2026-11"
+      },
+      "revenue": {
+        "amountUsd": 25850,
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "publishedAt": "2026-12-02",
+        "sourceUrl": "https://marclou.com/p/i-made-105-143-in-november",
+        "sourceLabel": "Marc Lou tự công bố"
+      },
+      "iconPath": "/icons/datafast.png",
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 28000,
+          "currency": "USD",
+          "periodLabel": "Công bố 02/12/2026",
+          "sourceLabel": "Marc Lou tự công bố",
+          "sourceUrl": "https://marclou.com/p/i-made-105-143-in-november"
+        }
+      ]
     }
   ]
 }

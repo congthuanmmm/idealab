@@ -18,16 +18,23 @@ const date = z.iso.date().refine((value) => value <= today, "Observation date is
 const sourceUrl = z.url({ protocol: /^https$/ }).refine((value) => {
   const url = new URL(value);
   return !url.username && !url.password;
-}, "Source URL must be public");
+}, "Source URL must be public").refine((value) => {
+  const host = new URL(value).hostname.replace(/\.$/, "");
+  return host !== "trustmrr.com" && !host.endsWith(".trustmrr.com");
+}, "TrustMRR observations are no longer accepted");
+const sourceLabel = z.string().trim().min(1).refine(
+  (label) => !/trust[\s-]*mrr/i.test(label),
+  "TrustMRR observations are no longer accepted",
+);
 const metricSchemas = {
   traffic: productSchema.shape.traffic.unwrap().extend({
-    source: z.string().trim().min(1),
+    source: sourceLabel,
     sourceUrl,
     fetchedAt: date,
     period: z.string().trim().min(1),
   }),
   revenue: productSchema.shape.revenue.unwrap().extend({
-    sourceLabel: z.string().trim().min(1),
+    sourceLabel,
     sourceUrl,
     publishedAt: date,
   }),
@@ -102,7 +109,7 @@ for (const name of files) {
         warnings.push(`${product.slug} / ${metric}: stale or conflicting observation`);
         continue;
       }
-      product[metric] = { ...previous, ...next };
+      product[metric] = metric === "revenue" ? next : { ...previous, ...next };
       updates.push(`${product.slug} / ${metric} (${next[dateKey]})`);
       changed = true;
     }

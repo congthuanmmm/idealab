@@ -55,189 +55,140 @@
       "name": "Postiz",
       "tagline": "Tự động lên lịch và đăng bài mạng xã hội với AI",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://postiz.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/postiz",
       "iconPath": "/icons/postiz.png",
       "screenshots": [],
       "country": "HK",
-      "traffic": {
-        "value": 520190,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-11",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/postiz-com",
-        "fetchedAt": "2026-12-14"
-      },
-      "revenue": {
-        "amountUsd": 541542.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/postiz",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 2264191,
-        "period": "total",
-        "publishedAt": "2026-12-03",
-        "sourceUrl": "https://trustmrr.com/startup/postiz",
-        "sourceLabel": "TrustMRR (xác minh qua Stripe)"
-      },
       "research": {
         "launch": "2024",
         "launchUrl": "https://postiz.com/news",
         "programUrl": "https://partners.dub.co/postiz",
         "mvp": "Soạn, lên lịch và đăng bài lên một mạng xã hội. Ưu tiên quyền đăng bài qua API và xử lý lỗi đăng."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/postiz.com/",
+        "month": "2026-11"
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 6523,
+          "currency": "USD",
+          "periodLabel": "Tháng 07/2025",
+          "sourceLabel": "Nevo David tự công bố",
+          "sourceUrl": "https://dev.to/nevodavid/i-did-it-my-open-source-company-now-makes-142k-monthly-as-a-single-developer-1179"
+        },
+        {
+          "kind": "mrr",
+          "amount": 186713,
+          "currency": "USD",
+          "periodLabel": "Công bố 08/09/2026",
+          "sourceLabel": "Blog Postiz",
+          "sourceUrl": "https://postiz.com/blog/saas-marketing-strategy-chatgpt-astra-2-2m-arr"
+        }
+      ]
     },
     {
       "slug": "post-bridge",
       "name": "Post Bridge",
       "tagline": "Đăng nội dung cùng lúc trên nhiều mạng xã hội nhanh chóng",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://www.post-bridge.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/post-bridge",
       "iconPath": "/icons/post-bridge.png",
       "screenshots": [],
       "country": "CA",
-      "traffic": {
-        "value": 105470,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/post-bridge.com/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 53266,
-        "period": "month",
-        "publishedAt": "2026-12-05",
-        "sourceUrl": "https://trustmrr.com/startup/post-bridge?offer=1",
-        "sourceLabel": "TrustMRR · 30 ngày gần nhất, đối chiếu qua Stripe"
-      },
-      "revenueAllTime": {
-        "amountUsd": 621897,
-        "period": "total",
-        "publishedAt": "2026-12-05",
-        "sourceUrl": "https://trustmrr.com/startup/post-bridge?offer=1",
-        "sourceLabel": "TrustMRR · đối chiếu qua Stripe"
-      },
       "research": {
         "launch": "10/2024",
         "launchUrl": "https://www.jackfriks.com/wiki",
         "programUrl": "https://support.post-bridge.com/external-integrations/post-bridge-affiliate-program",
         "mvp": "Tải video lên, chọn giờ và đăng lên một mạng xã hội. Phần khó nhất là xin quyền đăng qua API và xử lý lỗi khi bài không lên đúng giờ."
-      }
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/post-bridge.com/",
+        "month": "2026-11"
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 15700,
+          "currency": "USD",
+          "periodLabel": "Tháng 05/2025",
+          "sourceLabel": "Jack Friks tự công bố",
+          "sourceUrl": "https://www.linkedin.com/posts/jackfriks_i-made-17602-in-may-2025-post-bridge-activity-7334938624351748096-Z0PU"
+        }
+      ]
     },
     {
       "slug": "podawaa",
       "name": "Podawaa",
       "tagline": "Tăng tương tác và tiếp cận bài đăng LinkedIn bằng AI",
       "kind": "saas",
-      "source": "trustmrr",
-      "homepageUrl": "https://podawaa.com/",
+      "source": "web",
+      "homepageUrl": "https://www.podawaa.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/podawaa",
       "iconPath": "/icons/podawaa.png",
       "screenshots": [],
       "country": "FR",
-      "traffic": {
-        "value": 41696,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/podawaa.com/",
-        "fetchedAt": "2026-11-30"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/podawaa.com/",
+        "month": "2026-11"
       },
-      "revenue": {
-        "amountUsd": 54965.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/podawaa",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 1293971.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/podawaa",
-        "sourceLabel": "TrustMRR"
-      }
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 60000,
+          "currency": "USD",
+          "periodLabel": "Mốc sau 24 tháng vận hành",
+          "sourceLabel": "Tom Benattar tự công bố",
+          "sourceUrl": "https://www.linkedin.com/posts/tom-benattar_10-12k-mrr-8kmonth-in-servers-most-activity-7505167712944300032-AXDN"
+        }
+      ]
     },
     {
       "slug": "liinks",
       "name": "Liinks",
       "tagline": "Tạo link bio chuyên nghiệp, liên kết nội dung và mạng xã hội",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://www.liinks.co/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/liinks",
       "iconPath": "/icons/liinks.png",
       "screenshots": [],
       "country": "US",
-      "traffic": {
-        "value": 303850,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-11",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/liinks-co",
-        "fetchedAt": "2026-12-14"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/liinks.co/",
+        "month": "2026-11"
       },
-      "revenue": {
-        "amountUsd": 32003.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/liinks",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 1822226.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/liinks",
-        "sourceLabel": "TrustMRR"
-      }
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 31000,
+          "currency": "USD",
+          "periodLabel": "Tháng 10/2026",
+          "sourceLabel": "Press kit Liinks",
+          "sourceUrl": "https://www.liinks.co/press",
+          "qualifier": "at_least"
+        }
+      ]
     },
     {
       "slug": "vsub",
       "name": "Vsub",
       "tagline": "Chuyển lời dẫn thành video không cần xuất hiện gương mặt tự động",
       "kind": "saas",
-      "source": "trustmrr",
+      "source": "web",
       "homepageUrl": "https://vsub.io/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/vsub",
       "iconPath": "/icons/vsub.png",
       "screenshots": [],
       "country": "VN",
-      "traffic": {
-        "value": 100280,
-        "unit": "visits",
-        "period": "month",
-        "measuredMonth": "2026-11",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/vsub-io",
-        "fetchedAt": "2026-12-14"
-      },
-      "revenue": {
-        "amountUsd": 30478.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/vsub",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 290782.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/vsub",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/vsub.io/",
+        "month": "2026-11"
       }
     },
     {
@@ -245,36 +196,17 @@
       "name": "Clipster",
       "tagline": "Nền tảng kết nối nhãn hàng với influencer và quản lý chiến dịch",
       "kind": "saas",
-      "source": "trustmrr",
-      "homepageUrl": "https://clipster.gg/",
+      "source": "web",
+      "homepageUrl": "https://www.clipster.com/",
       "storeUrls": {},
-      "trustmrrUrl": "https://trustmrr.com/startup/saikyo-llc",
       "iconPath": "/icons/saikyo-llc.png",
       "screenshots": [],
       "country": "US",
-      "traffic": {
-        "value": 268564,
-        "unit": "visits",
-        "period": "month",
-        "source": "Similarweb",
-        "sourceUrl": "https://www.similarweb.com/website/clipster.gg/",
-        "fetchedAt": "2026-11-30"
-      },
-      "revenue": {
-        "amountUsd": 178107.0,
-        "period": "month",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/saikyo-llc",
-        "sourceLabel": "TrustMRR (xác minh qua cổng thanh toán)"
-      },
-      "revenueAllTime": {
-        "amountUsd": 1239825.0,
-        "period": "total",
-        "publishedAt": "2026-11-30",
-        "sourceUrl": "https://trustmrr.com/startup/saikyo-llc",
-        "sourceLabel": "TrustMRR"
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/clipster.gg/",
+        "month": "2026-11"
       }
     }
   ],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-17"
 }

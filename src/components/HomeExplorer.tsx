@@ -40,11 +40,13 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
     [ideas, nq],
   );
   const visibleIdeas = showAllIdeas || nq ? shownIdeas : shownIdeas.slice(0, featuredNicheCount);
+  const hasVisitCounts = products.some((product) => monthlyVisits(product) !== null);
   const shownProducts = useMemo(() => {
     const list = products.filter(
       (p) => (kind === "all" || p.kind === kind) && (!nq || norm([p.name, p.tagline, p.idea.title].join(" ")).includes(nq)),
     );
-    const val = (p: ProductWithIdea) => (sort === "revenue" ? monthlyRevenue(p) : monthlyVisits(p)) ?? -1;
+    const val = (p: ProductWithIdea) =>
+      sort === "revenue" ? monthlyRevenue(p) ?? -1 : monthlyVisits(p) ?? (p.trafficReference ? -1 : -2);
     return [...list].sort((a, b) => val(b) - val(a));
   }, [products, kind, sort, nq]);
 
@@ -198,7 +200,9 @@ export function HomeExplorer({ ideas, products }: { ideas: IdeaCard[]; products:
               aria-label="Sắp xếp sản phẩm"
             >
               <option value="revenue">Sắp xếp: Doanh thu</option>
-              <option value="traffic">Sắp xếp: Lượt truy cập</option>
+              <option value="traffic">
+                {hasVisitCounts ? "Sắp xếp: Lượt truy cập" : "Sắp xếp: Có nguồn lượt truy cập"}
+              </option>
             </select>
           </div>
         </div>

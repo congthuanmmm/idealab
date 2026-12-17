@@ -45,23 +45,12 @@
       "homepageUrl": "https://rankprompt.com/",
       "tagline": "Đo độ hiện diện, vị trí và nguồn trích dẫn của thương hiệu trong câu trả lời AI.",
       "kind": "saas",
-      "source": "trustmrr",
-      "trustmrrUrl": "https://trustmrr.com/startup/rank-prompt",
-      "revenue": {
-        "amountUsd": 51806,
-        "period": "month",
-        "publishedAt": "2026-12-02",
-        "sourceUrl": "https://trustmrr.com/startup/rank-prompt",
-        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
+      "source": "web",
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/rankprompt.com/",
+        "month": "2026-11"
       },
-      "traffic": {
-        "value": 27417,
-        "unit": "visits",
-        "period": "month",
-        "source": "TrustMRR (snapshot 30 ngày)",
-        "sourceUrl": "https://trustmrr.com/startup/rank-prompt",
-        "fetchedAt": "2026-12-02"
-      }
+      "iconPath": "/icons/rank-prompt.png"
     },
     {
       "slug": "era-ai",
@@ -69,47 +58,46 @@
       "homepageUrl": "https://tryera.ai/",
       "tagline": "Theo dõi độ hiện diện GEO theo mô hình và thị trường, kèm công cụ cải thiện nội dung.",
       "kind": "saas",
-      "source": "trustmrr",
-      "trustmrrUrl": "https://trustmrr.com/startup/era-ai",
-      "revenue": {
-        "amountUsd": 4506,
-        "period": "month",
-        "publishedAt": "2026-12-02",
-        "sourceUrl": "https://trustmrr.com/startup/era-ai",
-        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
-      }
+      "source": "web",
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/tryera.ai/"
+      },
+      "iconPath": "/icons/era-ai.png"
     },
     {
       "slug": "promptmonitor-ai-visibility-geo-tracker",
       "name": "Promptmonitor",
-      "homepageUrl": "https://www.promptmonitor.io/",
+      "homepageUrl": "https://promptmonitor.io/",
       "tagline": "Theo dõi câu hỏi, thương hiệu cạnh tranh và nguồn AI sử dụng.",
       "kind": "saas",
-      "source": "trustmrr",
-      "trustmrrUrl": "https://trustmrr.com/startup/promptmonitor-ai-visibility-geo-tracker",
-      "revenue": {
-        "amountUsd": 1826,
-        "period": "month",
-        "publishedAt": "2026-01-25",
-        "sourceUrl": "https://trustmrr.com/startup/promptmonitor-ai-visibility-geo-tracker",
-        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
-      }
+      "source": "web",
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/promptmonitor.io/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/promptmonitor-ai-visibility-geo-tracker.png",
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 500,
+          "currency": "USD",
+          "periodLabel": "Trước khi bán tháng 01/2026",
+          "sourceLabel": "Phỏng vấn No Code Exits",
+          "sourceUrl": "https://nocodeexits.substack.com/p/stuck-at-500-mrr-for-months-sold"
+        }
+      ]
     },
     {
       "slug": "getmentioned",
       "name": "GetMentioned",
-      "homepageUrl": "https://getmentioned.co/",
+      "homepageUrl": "https://www.getmentioned.co/",
       "tagline": "So sánh mức độ được AI giới thiệu theo chủ đề, đối thủ và nguồn trích dẫn.",
       "kind": "saas",
-      "source": "trustmrr",
-      "trustmrrUrl": "https://trustmrr.com/startup/getmentioned",
-      "revenue": {
-        "amountUsd": 741,
-        "period": "month",
-        "publishedAt": "2026-12-02",
-        "sourceUrl": "https://trustmrr.com/startup/getmentioned",
-        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
-      }
+      "source": "web",
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/getmentioned.co/"
+      },
+      "iconPath": "/icons/getmentioned.png"
     },
     {
       "slug": "airanq",
@@ -117,15 +105,11 @@
       "homepageUrl": "https://www.airanq.com/",
       "tagline": "Quét câu hỏi theo tuần để xem AI giới thiệu thương hiệu nào và ưu tiên việc cần sửa.",
       "kind": "saas",
-      "source": "trustmrr",
-      "trustmrrUrl": "https://trustmrr.com/startup/airanq",
-      "revenue": {
-        "amountUsd": 0,
-        "period": "month",
-        "publishedAt": "2026-12-02",
-        "sourceUrl": "https://trustmrr.com/startup/airanq",
-        "sourceLabel": "TrustMRR (doanh thu 30 ngày)"
-      }
+      "source": "web",
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/airanq.com/"
+      },
+      "iconPath": "/icons/airanq.png"
     },
     {
       "slug": "showyourbrand",
@@ -133,9 +117,12 @@
       "homepageUrl": "https://showyourbrand.app/",
       "tagline": "Theo dõi định kỳ thương hiệu được nhắc và dẫn nguồn trong công cụ trả lời AI.",
       "kind": "saas",
-      "source": "trustmrr",
-      "trustmrrUrl": "https://trustmrr.com/startup/showyourbrand"
+      "source": "web",
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/showyourbrand.app/"
+      },
+      "iconPath": "/icons/showyourbrand.png"
     }
   ],
-  "updatedAt": "2026-12-02"
+  "updatedAt": "2026-12-17"
 }
