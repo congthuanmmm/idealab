@@ -6,12 +6,12 @@ import { formatMeasuredMonth, productRevenue } from "@/lib/product-metrics";
 const exactNumber = new Intl.NumberFormat("vi-VN", { maximumFractionDigits: 20 });
 
 function MissingMetric({ label }: { label: string }) {
-  return <span className="text-muted"><span aria-hidden="true">—</span><span className="sr-only">{label}</span></span>;
+  return <span className="font-mono text-[13px] text-muted"><span aria-hidden="true">—</span><span className="sr-only">{label}</span></span>;
 }
 
 function SourceLink({ href, children }: { href: string; children: ReactNode }) {
   return (
-    <a href={href} target="_blank" rel="nofollow noopener" className="font-medium text-accent underline underline-offset-4">
+    <a href={href} target="_blank" rel="nofollow noopener" className="font-medium text-accent underline underline-offset-4 hover:text-accent-hover">
       {children}
     </a>
   );
@@ -23,12 +23,17 @@ export function WebTraffic({ product, detail = false }: { product: Product; deta
 
   return (
     <div>
-      <div className="text-base font-bold leading-tight tabular-nums text-foreground">{exactNumber.format(traffic.value)} <span className={detail ? "" : "sr-only"}>{traffic.unit === "installs" ? "lượt cài đặt" : "lượt truy cập"}</span></div>
-      <div className="text-sm leading-snug text-muted">
+      <div className="font-mono text-[13px] font-medium leading-tight tabular-nums text-foreground">
+        {exactNumber.format(traffic.value)}
+        <span className={detail ? " font-sans font-normal text-muted" : "sr-only"}>
+          {" "}{traffic.unit === "installs" ? "lượt cài đặt" : "lượt truy cập"}
+        </span>
+      </div>
+      <div className="mt-0.5 text-[11.5px] leading-snug text-muted">
         {traffic.measuredMonth ? `Tháng ${formatMeasuredMonth(traffic.measuredMonth)}` : "Chưa rõ kỳ đo"}
       </div>
       {detail && (
-        <div className="mt-1 text-muted">
+        <div className="mt-1 text-xs text-muted">
           {traffic.sourceUrl ? <SourceLink href={traffic.sourceUrl}>{traffic.source}</SourceLink> : traffic.source}
           {" · Ghi nhận "}<time dateTime={traffic.fetchedAt}>{viDate(traffic.fetchedAt)}</time>
         </div>
@@ -45,19 +50,19 @@ export function PublishedRevenue({ product, detail = false, renderMore }: {
   const observations = productRevenue(product);
   if (!observations.length) return <MissingMetric label="Chưa có nguồn" />;
   return (
-    <div className="space-y-2">
+    <div className="space-y-1.5">
       {(detail ? observations : observations.slice(0, 1)).map((observation, index) => (
         <div key={index}>
-          <div className="inline-flex flex-wrap items-baseline gap-x-2">
-            <span className="whitespace-nowrap text-base font-bold leading-tight tabular-nums text-[#087b55] dark:text-emerald-300">
+          <div className={`inline-flex items-center gap-1 ${detail ? "flex-wrap" : "flex-nowrap lg:justify-end"}`}>
+            <span className="inline-flex shrink-0 items-center whitespace-nowrap rounded-[6px] border border-good-border bg-good-bg px-1.5 py-0.5 font-mono text-[12px] font-semibold leading-tight tabular-nums text-good">
               {observation.qualifier === "approximate" && "≈ "}
               {exactNumber.format(observation.amount)}{observation.qualifier === "at_least" && "+"} {observation.currency}
             </span>
             {index === 0 && observations.length > 1 && renderMore?.(observations.length - 1)}
           </div>
-          <div className="text-sm leading-snug text-muted">{observation.typeLabel} · {observation.periodLabel}</div>
+          <div className="mt-0.5 truncate text-[11.5px] leading-snug text-muted">{observation.typeLabel} · {observation.periodLabel}</div>
           {detail && (
-            <div className="mt-1 text-muted">
+            <div className="mt-1 text-xs text-muted">
               <SourceLink href={observation.sourceUrl}>{observation.sourceLabel}</SourceLink>
               {observation.publishedAt && !observation.periodLabel.startsWith("Công bố") && (
                 <> · Công bố <time dateTime={observation.publishedAt}>{viDate(observation.publishedAt)}</time></>
@@ -78,15 +83,15 @@ export function StoreListings({ product, detail = false }: { product: Product; d
   }
 
   return (
-    <ul className="space-y-1">
+    <ul className="space-y-1 text-[12px]">
       {appStore && (
-        <li>
-          {detail ? <SourceLink href={appStore}>App Store</SourceLink> : <span>{ios ? "iOS" : "App Store"}</span>}
+        <li className={`text-muted ${detail ? "" : "truncate whitespace-nowrap"}`}>
+          {detail ? <SourceLink href={appStore}>App Store</SourceLink> : <span className="font-medium text-foreground">{ios ? "iOS" : "App Store"}</span>}
           {ios && (
             <>
-              <span> · {exactNumber.format(ios.stars)} <span aria-hidden="true">★</span><span className="sr-only"> sao</span> ({ios.ratingCountDisplay}{detail && " đánh giá"})</span>
+              <span className="font-mono tabular-nums"> · {exactNumber.format(ios.stars)}<span aria-hidden="true">★</span><span className="sr-only"> sao</span> ({ios.ratingCountDisplay}{detail && " đánh giá"})</span>
               {detail && (
-                <div className="text-muted">
+                <div className="text-xs text-muted">
                   {ios.country} · <time dateTime={ios.observedAt}>{viDate(ios.observedAt)}</time>
                   {ios.sourceAge && ` · Bản xem ${ios.sourceAge}`}
                 </div>
@@ -96,13 +101,13 @@ export function StoreListings({ product, detail = false }: { product: Product; d
         </li>
       )}
       {googlePlay && (
-        <li>
-          {detail ? <SourceLink href={googlePlay}>Google Play</SourceLink> : <span>{android ? "Android" : "Google Play"}</span>}
+        <li className={`text-muted ${detail ? "" : "truncate whitespace-nowrap"}`}>
+          {detail ? <SourceLink href={googlePlay}>Google Play</SourceLink> : <span className="font-medium text-foreground">{android ? "Android" : "Google Play"}</span>}
           {android && (
             <>
-              <span> · {android.downloadTier}{detail ? " lượt tải tích lũy" : " lượt tải"}</span>
+              <span className="font-mono tabular-nums"> · {android.downloadTier}{detail ? " lượt tải tích lũy" : ""}</span>
               {detail && (
-                <div className="text-muted">
+                <div className="text-xs text-muted">
                   <time dateTime={android.observedAt}>{viDate(android.observedAt)}</time>
                   {android.sourceAge && ` · Bản xem ${android.sourceAge}`}
                 </div>
@@ -118,9 +123,9 @@ export function StoreListings({ product, detail = false }: { product: Product; d
 export function StatCard({ label, value, hint }: { label: string; value: string; hint?: string }) {
   return (
     <div className="py-4 sm:px-5 sm:first:pl-0 sm:last:pr-0">
-      <div className="text-sm font-medium text-muted">{label}</div>
-      <div className="mt-1 text-xl font-bold tabular-nums tracking-[-0.02em] text-foreground">{value}</div>
-      {hint && <div className="mt-1 text-sm text-muted">{hint}</div>}
+      <div className="oa-label">{label}</div>
+      <div className="mt-1.5 font-mono text-lg font-semibold tabular-nums tracking-[-0.02em] text-foreground">{value}</div>
+      {hint && <div className="mt-0.5 text-xs text-muted">{hint}</div>}
     </div>
   );
 }

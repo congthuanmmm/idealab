@@ -80,13 +80,13 @@ export function NicheIcon({
   slug: string;
   size?: "md" | "lg";
 }) {
-  const box = size === "lg" ? "size-12 rounded-xl" : "size-10 rounded-lg";
-  const icon = size === "lg" ? "size-6" : "size-5";
+  const box = size === "lg" ? "size-11 rounded-[10px]" : "size-9 rounded-[9px]";
+  const icon = size === "lg" ? "size-5" : "size-[18px]";
 
   return (
     <span
       aria-hidden="true"
-      className={`grid shrink-0 place-items-center bg-surface-subtle text-accent ${box}`}
+      className={`grid shrink-0 place-items-center border border-border bg-surface-subtle text-accent ${box}`}
     >
       <svg
         viewBox="0 0 24 24"

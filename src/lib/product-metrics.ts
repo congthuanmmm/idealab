@@ -55,3 +55,18 @@ export function revenueSortValue(product: Product, group: RevenueGroup): number 
   const comparable = productRevenue(product).find((observation) => observation.group === group);
   return comparable?.amount ?? null;
 }
+
+const EUR_TO_USD = 1.08;
+
+export function revenueComparableUsd(product: Product): number | null {
+  const observations = productRevenue(product);
+  if (!observations.length) return null;
+  let best = 0;
+  for (const obs of observations) {
+    const usd = obs.currency === "EUR" ? obs.amount * EUR_TO_USD : obs.amount;
+    const isAnnual = obs.typeLabel === "ARR" || obs.typeLabel === "Doanh thu năm";
+    const monthly = isAnnual ? usd / 12 : usd;
+    if (monthly > best) best = monthly;
+  }
+  return best;
+}

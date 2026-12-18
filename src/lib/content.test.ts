@@ -26,8 +26,8 @@ describe("content", () => {
     expect(products.filter((p) => p.storeMetrics?.ios)).toHaveLength(8);
     expect(products.filter((p) => p.storeMetrics?.android)).toHaveLength(8);
     expect(products.filter((p) => p.revenue).map((p) => p.slug).sort()).toEqual(["datafast", "shipfast"]);
-    expect(products.filter((p) => p.revenue || p.revenueObservations?.length)).toHaveLength(21);
-    expect(products.reduce((count, p) => count + Number(Boolean(p.revenue)) + (p.revenueObservations?.length ?? 0), 0)).toBe(29);
+    expect(products.filter((p) => p.revenue || p.revenueObservations?.length)).toHaveLength(25);
+    expect(products.reduce((count, p) => count + Number(Boolean(p.revenue)) + (p.revenueObservations?.length ?? 0), 0)).toBe(33);
     expect(getProduct("liinks")?.revenueObservations).toMatchObject([
       { kind: "mrr", amount: 31000, currency: "USD", qualifier: "at_least" },
     ]);

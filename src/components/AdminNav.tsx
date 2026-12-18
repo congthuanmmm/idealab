@@ -13,7 +13,7 @@ const TABS = [
 export function AdminNav() {
   const pathname = usePathname() ?? "/admin";
   return (
-    <nav aria-label="Quản trị" className="flex flex-wrap gap-1 rounded-lg bg-surface-subtle p-1 text-sm">
+    <nav aria-label="Quản trị" className="flex flex-wrap gap-0.5 rounded-lg border border-border bg-surface-subtle p-0.5 text-[13px]">
       {TABS.map((t) => {
         const active = t.href === "/admin" ? pathname === "/admin" : pathname.startsWith(t.href);
         return (
@@ -21,7 +21,7 @@ export function AdminNav() {
             key={t.href}
             href={t.href}
             aria-current={active ? "page" : undefined}
-            className={`inline-flex min-h-9 items-center rounded-md px-3.5 font-medium transition-colors duration-200 ${active ? "bg-card font-semibold text-foreground shadow-xs" : "text-muted hover:text-foreground"}`}
+            className={`inline-flex h-8 items-center rounded-[6px] px-3 font-medium transition-colors duration-150 ${active ? "bg-card font-semibold text-foreground" : "text-muted hover:text-foreground"}`}
           >
             {t.label}
           </Link>

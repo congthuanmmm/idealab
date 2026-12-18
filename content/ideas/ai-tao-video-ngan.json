@@ -61,7 +61,18 @@
         "url": "https://www.similarweb.com/website/getpoppy.ai/",
         "month": "2026-11"
       },
-      "iconPath": "/icons/poppy-ai.png"
+      "iconPath": "/icons/poppy-ai.png",
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 400000,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Tháng 5/2025",
+          "sourceLabel": "Starter Story",
+          "sourceUrl": "https://www.starterstory.com/stories/how-we-built-a-4m-year-ai-content-app"
+        }
+      ]
     },
     {
       "slug": "arcads",
@@ -155,7 +166,18 @@
         "url": "https://www.similarweb.com/website/jogg.ai/",
         "month": "2026-11"
       },
-      "iconPath": "/icons/joggai.png"
+      "iconPath": "/icons/joggai.png",
+      "revenueObservations": [
+        {
+          "kind": "arr",
+          "amount": 770000,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Cuối 2025",
+          "sourceLabel": "GetLatka",
+          "sourceUrl": "https://getlatka.com/companies/joggai-avatarx"
+        }
+      ]
     },
     {
       "slug": "crayo",

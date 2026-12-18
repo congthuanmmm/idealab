@@ -54,7 +54,8 @@ export default function BatDau() {
   return (
     <>
       <Header />
-      <main className="mx-auto max-w-3xl px-4 pt-8 pb-16">
+      <main className="oa-frame px-4 py-8 sm:px-8 lg:px-12 lg:py-12">
+        <div className="mx-auto max-w-3xl">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(ld) }} />
         <h1 className="text-center text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-4xl">
           {guide.title}
@@ -152,6 +153,7 @@ export default function BatDau() {
           </Link>
           .
         </p>
+        </div>
       </main>
     </>
   );

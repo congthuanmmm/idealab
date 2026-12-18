@@ -1,25 +1,33 @@
 import Image from "next/image";
 
-export function ProductIcon({ src, name, size = 36 }: { src?: string; name: string; size?: number }) {
+export function ProductIcon({ src, name, size = 32 }: { src?: string; name: string; size?: number }) {
+  const monogram = name.trim().slice(0, 1).toUpperCase() || "?";
+  const boxStyle = { width: size, height: size, minWidth: size, minHeight: size };
+
   if (!src) {
     return (
       <span
-        style={{ width: size, height: size }}
-        className="grid shrink-0 place-items-center rounded-lg bg-surface-subtle text-sm font-bold text-foreground"
+        style={boxStyle}
+        className="inline-grid shrink-0 place-items-center rounded-[9px] border border-border bg-surface-subtle font-mono text-xs font-semibold text-foreground"
       >
-        {name.slice(0, 1)}
+        {monogram}
       </span>
     );
   }
+
   return (
-    <Image
-      src={src}
-      alt={name}
-      width={size}
-      height={size}
-      sizes={`${size}px`}
-      className="shrink-0 rounded-lg border border-border bg-card object-cover"
-      style={{ width: size, height: size }}
-    />
+    <span
+      style={boxStyle}
+      className="relative inline-grid shrink-0 place-items-center overflow-hidden rounded-[9px] border border-border bg-surface-subtle"
+    >
+      <Image
+        src={src}
+        alt={name}
+        width={size}
+        height={size}
+        sizes={`${size}px`}
+        className="size-full object-cover"
+      />
+    </span>
   );
 }

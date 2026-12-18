@@ -37,15 +37,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Rec
   return (
     <div>
       <Header />
-      <main className="mx-auto max-w-[90rem] px-4">
-        <section className="mx-auto max-w-3xl pt-3.5 text-center sm:pt-9">
-          <h1 className="text-[clamp(1.55rem,4vw,2.5rem)] font-extrabold leading-tight tracking-[-0.035em]">
-            Khám phá ý tưởng từ <span className="text-accent">những sản phẩm thật.</span>
-          </h1>
-          <p className="mt-1.5 hidden text-base leading-tight text-muted sm:block">
-            Thư viện App &amp; SaaS dành cho Indie Hacker, Vibe Coder và lập trình viên Việt Nam.
-          </p>
-        </section>
+      <main className="oa-frame">
         <HomeExplorer ideas={cards} products={products} initialSearch={initialSearch} guides={guides} />
       </main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />

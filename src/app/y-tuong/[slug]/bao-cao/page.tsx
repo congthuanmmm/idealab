@@ -31,28 +31,29 @@ export default async function ReportPage({ params }: ReportPageProps) {
   return (
     <>
       <Header />
-      <main className="mx-auto max-w-5xl px-4 pt-6 pb-12">
-        <nav aria-label="Breadcrumb" className="text-sm text-muted">
-          <Link href="/" className="transition-colors duration-200 hover:text-foreground">
+      <main className="oa-frame px-4 py-8 sm:px-8 lg:px-12 lg:py-12">
+        <nav aria-label="Breadcrumb" className="font-mono text-xs text-muted">
+          <Link href="/" className="transition-colors hover:text-foreground">
             Ngach.app
           </Link>{" "}
           <span aria-hidden="true">/</span>{" "}
-          <Link href={`/y-tuong/${idea.slug}`} className="transition-colors duration-200 hover:text-foreground">
+          <Link href={`/y-tuong/${idea.slug}`} className="transition-colors hover:text-foreground">
             {idea.title}
           </Link>{" "}
           <span aria-hidden="true">/</span> <span className="text-foreground">Báo cáo thị trường Việt Nam</span>
         </nav>
 
-        <header className="mt-6 text-center">
-          <h1 id="report-title" className="text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-5xl">
+        <header className="mt-6 max-w-[46rem]">
+          <p className="oa-label">Báo cáo thị trường Việt Nam</p>
+          <h1 id="report-title" className="mt-2 text-3xl font-bold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-4xl">
             {idea.title}
           </h1>
-          <p className="mx-auto mt-4 max-w-2xl text-base leading-[1.7] text-muted">
+          <p className="mt-3 text-[15px] leading-[1.7] text-muted">
             {report?.teaser ?? idea.tagline}
           </p>
         </header>
 
-        <article aria-labelledby="report-title" className="mx-auto mt-8 max-w-[50rem]">
+        <article aria-labelledby="report-title" className="mt-8 max-w-[46rem]">
           {report && idea.products[0] ? (
             <MarketReportArticle slug={idea.products[0].slug} nicheSlug={idea.slug} />
           ) : (

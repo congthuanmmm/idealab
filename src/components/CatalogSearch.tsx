@@ -49,7 +49,7 @@ export function CatalogSearch({
 
   return (
     <div
-      className="relative mx-auto mt-2.5 max-w-2xl sm:mt-4"
+      className="relative mt-5 max-w-xl"
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) {
           setFocused(false);
@@ -57,7 +57,7 @@ export function CatalogSearch({
         }
       }}
     >
-      <div className="flex items-center gap-3 rounded-xl border border-input bg-card px-4 focus-within:border-accent focus-within:ring-[3px] focus-within:ring-accent/15">
+      <div className="flex h-11 items-center gap-2.5 rounded-[10px] border border-border-strong bg-card px-3.5 transition-colors duration-150 focus-within:border-accent focus-within:ring-2 focus-within:ring-accent/15">
         <svg aria-hidden="true" viewBox="0 0 20 20" className="size-4 shrink-0 text-muted" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round">
           <circle cx="9" cy="9" r="5.5" />
           <path d="m13.5 13.5 3.5 3.5" />
@@ -93,23 +93,23 @@ export function CatalogSearch({
               document.getElementById(`${id}-${Math.max(active, 0)}`)?.click();
             }
           }}
-          placeholder="Tìm ngách hoặc sản phẩm"
-          className="min-h-12 w-full bg-transparent text-base outline-none placeholder:text-muted"
+          placeholder="Tìm theo tên sản phẩm, ngách hoặc từ khóa…"
+          className="h-full w-full bg-transparent text-[14px] text-foreground outline-none placeholder:text-muted"
         />
         {query ? (
-          <button type="button" onClick={() => { onChange(""); setActive(-1); input.current?.focus(); }} className="min-h-11 shrink-0 cursor-pointer rounded-md px-2.5 text-sm text-muted hover:bg-hover">
+          <button type="button" onClick={() => { onChange(""); setActive(-1); input.current?.focus(); }} className="h-7 shrink-0 cursor-pointer rounded-md px-2 text-xs font-medium text-muted hover:bg-hover hover:text-foreground">
             Xóa
           </button>
         ) : (
-          <kbd className="hidden shrink-0 rounded border border-border px-1.5 py-0.5 text-xs text-muted sm:block">Ctrl / ⌘ K</kbd>
+          <kbd className="hidden shrink-0 rounded-[5px] border border-border bg-surface-subtle px-1.5 py-0.5 font-mono text-[11px] text-muted sm:block">⌘K</kbd>
         )}
       </div>
       {expanded && (
-        <div id={id} role="listbox" aria-label="Kết quả tìm kiếm" className="absolute z-20 mt-2 max-h-[60vh] w-full overflow-auto rounded-xl border border-border bg-card p-2 shadow-lg">
+        <div id={id} role="listbox" aria-label="Kết quả tìm kiếm" className="absolute z-30 mt-2 max-h-[60vh] w-full overflow-auto rounded-[12px] border border-border-strong bg-card p-1.5">
           {[{ label: "Ngách", entries: niches, offset: 0 }, { label: "Sản phẩm", entries: products, offset: niches.length }].map(({ label, entries, offset }) => (
             entries.length > 0 && (
-              <div key={label} role="group" aria-label={label}>
-                <div aria-hidden="true" className="px-3 py-1 text-xs font-semibold text-muted">{label}</div>
+              <div key={label} role="group" aria-label={label} className="mb-1 last:mb-0">
+                <div aria-hidden="true" className="oa-label px-2.5 py-1.5">{label}</div>
                 {entries.map((result, index) => (
                   <Link
                     key={result.href}
@@ -118,10 +118,10 @@ export function CatalogSearch({
                     aria-selected={active === offset + index}
                     tabIndex={-1}
                     href={result.href}
-                    className="block rounded-lg px-3 py-2 text-sm hover:bg-hover aria-selected:bg-hover"
+                    className="block rounded-lg px-2.5 py-2 text-[13.5px] transition-colors hover:bg-hover aria-selected:bg-hover"
                     onClick={() => { setFocused(false); setActive(-1); }}
                   >
-                    <span className="block font-semibold">{result.title}</span>
+                    <span className="block font-semibold text-foreground">{result.title}</span>
                     <span className="block truncate text-xs text-muted">{result.subtitle}</span>
                   </Link>
                 ))}

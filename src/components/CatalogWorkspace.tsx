@@ -41,23 +41,25 @@ export function useCatalogWorkspace() {
   };
 }
 
-const actionClass = "min-h-11 rounded-lg border border-border px-3 text-sm font-medium hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50";
+const actionClass = "inline-flex h-9 items-center justify-center rounded-lg border border-border-strong bg-card px-3 text-[13px] font-medium text-foreground transition-colors duration-150 hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50";
 
-const catalogAction = "inline-flex min-h-11 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-lg px-2 text-sm font-semibold text-muted hover:bg-hover hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent aria-pressed:bg-accent-soft aria-pressed:text-accent disabled:opacity-40";
+const catalogActionBase = "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border border-transparent text-[13px] font-medium text-muted transition-colors duration-150 hover:border-border hover:bg-hover hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent aria-pressed:border-accent/30 aria-pressed:bg-accent-soft aria-pressed:text-accent disabled:opacity-40";
 
-export function CatalogActions({ slug, label, saved, onSave, compared, onCompare, compareFull }: {
+export function CatalogActions({ slug, label, saved, onSave, compared, onCompare, compareFull, compact = false }: {
   slug: string; label: string; saved: boolean; onSave: (slug: string) => void;
-  compared?: boolean; onCompare?: (slug: string) => void; compareFull?: boolean;
+  compared?: boolean; onCompare?: (slug: string) => void; compareFull?: boolean; compact?: boolean;
 }) {
+  const sizeClass = compact ? "h-8 px-2 lg:size-7 lg:px-0" : "h-9 px-2.5";
+  const labelClass = compact ? "lg:sr-only" : "";
   return (
-    <div className="flex shrink-0 flex-nowrap gap-1">
-      <button type="button" className={catalogAction} title={saved ? "Bỏ lưu" : "Lưu"} aria-label={`Lưu ${label}`} aria-pressed={saved} onClick={() => onSave(slug)}>
-        <span aria-hidden="true" className="text-base">{saved ? "♥" : "♡"}</span>
-        <span aria-hidden="true">{saved ? "Đã lưu" : "Lưu"}</span>
+    <div className="flex shrink-0 flex-nowrap items-center gap-1">
+      <button type="button" className={`${catalogActionBase} ${sizeClass}`} title={saved ? "Bỏ lưu" : "Lưu"} aria-label={`Lưu ${label}`} aria-pressed={saved} onClick={() => onSave(slug)}>
+        <span aria-hidden="true" className="text-[14px] leading-none">{saved ? "♥" : "♡"}</span>
+        <span className={labelClass}>{saved ? "Đã lưu" : "Lưu"}</span>
       </button>
-      {onCompare && <button type="button" className={catalogAction} title={compared ? "Bỏ so sánh" : "So sánh"} aria-label={`So sánh ${label}`} aria-pressed={compared} disabled={compareFull && !compared} onClick={() => onCompare(slug)}>
-        <span aria-hidden="true" className="text-base">{compared ? "✓" : "⇄"}</span>
-        <span aria-hidden="true">{compared ? "Đã chọn" : "So sánh"}</span>
+      {onCompare && <button type="button" className={`${catalogActionBase} ${sizeClass}`} title={compared ? "Bỏ so sánh" : "So sánh"} aria-label={`So sánh ${label}`} aria-pressed={compared} disabled={compareFull && !compared} onClick={() => onCompare(slug)}>
+        <span aria-hidden="true" className="text-[14px] leading-none">{compared ? "✓" : "⇄"}</span>
+        <span className={labelClass}>{compared ? "Đã chọn" : "So sánh"}</span>
       </button>}
     </div>
   );
@@ -105,9 +107,9 @@ export function CatalogComparison({ products, onRemove, onClear }: {
   const partner = partners.find((product) => product.slug === partnerSlug) ?? partners[0];
   const mobileProducts = partner ? [products[0], partner] : [products[0]];
   return (
-    <section className="sticky bottom-2 z-20 my-4 rounded-xl border border-border bg-card p-3 shadow-lg" aria-label="So sánh sản phẩm">
+    <section className="sticky bottom-3 z-20 mx-4 my-4 rounded-[14px] border border-border-strong bg-card p-3.5 sm:mx-8 lg:mx-12" aria-label="So sánh sản phẩm">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <p className="text-sm font-semibold" role="status">Đã chọn {products.length}/3 sản phẩm</p>
+        <p className="font-mono text-[13px] font-medium text-foreground" role="status">Đã chọn {products.length}/3 sản phẩm</p>
         <div className="flex gap-2">
           <button type="button" ref={mobileOpener} className={`${actionClass} md:hidden`} aria-haspopup="dialog" onClick={() => {
             mobileDialog.current?.showModal();

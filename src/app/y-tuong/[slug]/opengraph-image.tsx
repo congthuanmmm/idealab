@@ -12,13 +12,12 @@ export default async function OG({ params }: { params: Promise<{ slug: string }>
   const idea = getIdea((await params).slug);
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "linear-gradient(200deg,#33315e 0%,#1b1626 45%,#161322 70%,#231b41 100%)", color: "#fafafa", fontFamily: "monospace" }}>
-        <div style={{ fontSize: 32, fontWeight: 700 }}>Ngach.app</div>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "#042F32", color: "#F7FBF8", fontFamily: "sans-serif", border: "12px solid #083D41" }}>
+        <div style={{ fontSize: 30, fontWeight: 700, color: "#9EC0BD" }}>Ngach.app</div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 84 }}>{idea?.title.charAt(0).toLocaleUpperCase("vi")}</div>
-          <div style={{ fontSize: 64, fontWeight: 700 }}>{idea?.title}</div>
+          <div style={{ fontSize: 64, fontWeight: 700, letterSpacing: "-0.03em" }}>{idea?.title}</div>
         </div>
-        <div style={{ display: "flex", gap: 48, fontSize: 32 }}>
+        <div style={{ display: "flex", gap: 48, fontSize: 30, color: "#D6FFCB", fontFamily: "monospace" }}>
           <div>{`${idea?.products.length ?? 0} sản phẩm thật`}</div>
         </div>
       </div>

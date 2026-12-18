@@ -15,7 +15,7 @@ export default function CamNangIndex() {
   return (
     <>
       <Header />
-      <main className="mx-auto max-w-5xl px-4 pt-8 pb-16">
+      <main className="oa-frame px-4 py-8 sm:px-8 lg:px-12 lg:py-12">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

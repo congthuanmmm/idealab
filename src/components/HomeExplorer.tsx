@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useId, useRef, useSyncExternalStore, type ReactNode } from "react";
+import { useId, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import type { Idea } from "@/lib/schema";
 import type { ProductWithIdea } from "@/lib/content";
 import { PLATFORM_VI, monthlyVisits } from "@/lib/format";
-import { productRevenue, revenueGroupLabel, revenueSortValue } from "@/lib/product-metrics";
+import { revenueComparableUsd } from "@/lib/product-metrics";
 import { CatalogSearch, matchesSearch, normalizeSearch } from "./CatalogSearch";
 import { CatalogActions, CatalogComparison, useCatalogWorkspace } from "./CatalogWorkspace";
 import { NicheIcon } from "./NicheIcon";
@@ -21,13 +21,14 @@ const tabs = { discover: "Khám phá", niches: "Ngách", products: "Sản phẩm
 type Tab = keyof typeof tabs;
 const legacyTabs = { "#y-tuong": "niches", "#top-san-pham": "products" } as const;
 const previewCount = 6;
-const controlClass = "min-h-10 rounded-lg border border-input bg-card px-2.5 text-sm font-medium focus-visible:outline-2 focus-visible:outline-accent";
+const controlClass =
+  "h-9 rounded-lg border border-border-strong bg-card px-2.5 text-[13px] font-medium text-foreground transition-colors duration-150 hover:bg-hover focus-visible:outline-2 focus-visible:outline-accent";
 const compareNames = (a: string, b: string) => a.localeCompare(b, "vi", { numeric: true });
 
 function readTab(params: URLSearchParams, hash: string): Tab {
   const legacy = legacyTabs[hash as keyof typeof legacyTabs];
   const tab = params.get("tab");
-  return legacy ?? (tab && Object.hasOwn(tabs, tab) ? tab as Tab : "discover");
+  return legacy ?? (tab && Object.hasOwn(tabs, tab) ? (tab as Tab) : "discover");
 }
 
 function getCatalogLocation() {
@@ -61,25 +62,11 @@ function subscribeTab(update: () => void) {
   };
 }
 
-function trackToolbarHeight(toolbar: HTMLDivElement | null) {
-  if (!toolbar) return;
-  const section = toolbar.parentElement;
-  if (!section) return;
-  const update = () => section.style.setProperty("--catalog-column-top", `calc(65px + ${toolbar.offsetHeight}px)`);
-  update();
-  const observer = new ResizeObserver(update);
-  observer.observe(toolbar);
-  return () => {
-    observer.disconnect();
-    section.style.removeProperty("--catalog-column-top");
-  };
-}
-
-function Filter({ label, value, onChange, children }: {
-  label: string; value: string; onChange: (value: string) => void; children: ReactNode;
+function Filter({ label, value, onChange, className = "", children }: {
+  label: string; value: string; onChange: (value: string) => void; className?: string; children: ReactNode;
 }) {
   return (
-    <select aria-label={label} value={value} onChange={(event) => onChange(event.target.value)} className={`${controlClass} max-w-full`}>
+    <select aria-label={label} value={value} onChange={(event) => onChange(event.target.value)} className={`${controlClass} ${className}`}>
       {children}
     </select>
   );
@@ -105,8 +92,11 @@ export function HomeExplorer({ ideas, products, initialSearch, guides }: {
   const niche = params.get("niche") ?? "";
   const kind = params.get("kind") ?? "";
   const data = params.get("data") ?? "";
-  const sort = params.get("sort") ?? "name";
+  const sort = params.get("sort") ?? "signal";
   const view = params.get("view") === "cards" ? "cards" : "table";
+
+  const [pageState, setPageState] = useState<{ key: string; page: number }>({ key: "", page: 1 });
+  const [pageSize, setPageSize] = useState<number>(25);
 
   function updateParam(key: string, value: string, replace = false) {
     const next = new URL(window.location.href);
@@ -130,6 +120,7 @@ export function HomeExplorer({ ideas, products, initialSearch, guides }: {
   const reportNiches = new Set(ideas.filter((idea) => idea.hasReport).map((idea) => idea.slug));
   const hasRevenue = (product: ProductWithIdea) => Boolean(product.revenue || product.revenueAllTime || product.revenueObservations?.length);
   const hasTraffic = (product: ProductWithIdea) => product.traffic?.unit === "visits";
+  const hasStore = (product: ProductWithIdea) => Boolean(product.storeUrls.appStore || product.storeUrls.googlePlay);
   const revenueNiches = new Set(products.filter(hasRevenue).map((product) => product.idea.slug));
   const trafficNiches = new Set(products.filter(hasTraffic).map((product) => product.idea.slug));
   const matchesData = (revenue: boolean, traffic: boolean) => data === "revenue" ? revenue : data === "traffic" ? traffic : data === "none" ? !revenue && !traffic : true;
@@ -150,21 +141,41 @@ export function HomeExplorer({ ideas, products, initialSearch, guides }: {
       && matchesData(hasRevenue(product), hasTraffic(product))
     )),
   );
-  const revenueGroupCounts = new Map<string, number>();
-  for (const product of shownProducts) {
-    const groups = new Set(productRevenue(product).flatMap(({ group }) => group ? [group] : []));
-    for (const group of groups) revenueGroupCounts.set(group, (revenueGroupCounts.get(group) ?? 0) + 1);
-  }
-  const revenueGroups = [...revenueGroupCounts.keys()].filter((group) => (revenueGroupCounts.get(group) ?? 0) >= 2).sort().reverse();
+  const canSortRevenue = shownProducts.filter((product) => revenueComparableUsd(product) !== null).length >= 2;
   const canSortTraffic = shownProducts.filter((product) => monthlyVisits(product) !== null).length >= 2;
-  const validSort = (sort === "traffic" && canSortTraffic) || revenueGroups.includes(sort) ? sort : "name";
-  if (isProductView && validSort !== "name") {
-    const sortValue = validSort === "traffic" ? monthlyVisits : (product: ProductWithIdea) => revenueSortValue(product, validSort);
-    shownProducts.sort((a, b) => (sortValue(b) ?? -1) - (sortValue(a) ?? -1));
+  const validSort = sort === "name" || (sort === "revenue" && canSortRevenue) || (sort === "traffic" && canSortTraffic) ? sort : "signal";
+
+  if (isProductView) {
+    if (validSort === "signal") {
+      const signalScore = (product: ProductWithIdea) =>
+        (hasRevenue(product) ? 4 : 0) + (hasTraffic(product) ? 2 : 0) + (hasStore(product) ? 1 : 0);
+      shownProducts.sort((a, b) => {
+        const diff = signalScore(b) - signalScore(a);
+        if (diff !== 0) return diff;
+        const visitsDiff = (monthlyVisits(b) ?? -1) - (monthlyVisits(a) ?? -1);
+        if (visitsDiff !== 0) return visitsDiff;
+        return compareNames(a.name, b.name);
+      });
+    } else if (validSort !== "name") {
+      const sortValue = validSort === "traffic" ? monthlyVisits : revenueComparableUsd;
+      shownProducts.sort((a, b) => {
+        const diff = (sortValue(b) ?? -1) - (sortValue(a) ?? -1);
+        return diff !== 0 ? diff : compareNames(a.name, b.name);
+      });
+    }
   }
+
+  const filterKey = `${tab}|${query}|${niche}|${kind}|${data}|${report}|${validSort}|${pageSize}`;
+  const currentPage = pageState.key === filterKey ? pageState.page : 1;
+  const effectivePageSize = pageSize === 0 ? Math.max(shownProducts.length, 1) : pageSize;
+  const totalPages = Math.max(1, Math.ceil(shownProducts.length / effectivePageSize));
+  const safePage = Math.min(currentPage, totalPages);
+  const visibleProducts = isProductView
+    ? shownProducts.slice((safePage - 1) * effectivePageSize, safePage * effectivePageSize)
+    : shownProducts;
+
   const isPreview = tab === "discover" && !search;
   const visibleIdeas = isPreview ? shownIdeas.slice(0, previewCount) : shownIdeas;
-  const visibleProducts = shownProducts;
   const savedCount = workspace.savedNiches.length + workspace.savedProducts.length;
 
   const comparedProducts = workspace.compared.flatMap((slug) => {
@@ -172,9 +183,12 @@ export function HomeExplorer({ ideas, products, initialSearch, guides }: {
     return product ? [product] : [];
   });
 
-  function shortcutHref(key: "revenue" | "traffic" | "reports") {
-    if (key === "reports") return "/?tab=niches&report=available#y-tuong";
-    return `/?data=${key}#top-san-pham`;
+  const revenueProductCount = products.filter(hasRevenue).length;
+  const trafficProductCount = products.filter(hasTraffic).length;
+
+  function setPage(next: number) {
+    setPageState({ key: filterKey, page: Math.max(1, Math.min(next, totalPages)) });
+    document.getElementById("top-san-pham")?.scrollIntoView({ behavior: "smooth" });
   }
 
   function clearFilters() {
@@ -185,151 +199,304 @@ export function HomeExplorer({ ideas, products, initialSearch, guides }: {
     window.dispatchEvent(new Event("catalog-location"));
   }
 
-  function reportFilter() {
+  function reportFilter(fullWidth = false) {
     return (
-      <Filter label="Lọc theo báo cáo ngách" value={report} onChange={(value) => updateParam("report", value)}>
-        <option value="">Báo cáo ngách</option>
-        <option value="available">Có báo cáo</option>
+      <Filter label="Lọc theo báo cáo thị trường VN" value={report} onChange={(value) => updateParam("report", value)} className={fullWidth ? "w-full" : ""}>
+        <option value="">Báo cáo thị trường VN</option>
+        <option value="available">Có báo cáo thị trường VN</option>
         <option value="unavailable">Chưa có báo cáo</option>
       </Filter>
     );
   }
 
-  function dataFilter() {
+  function dataFilter(fullWidth = false) {
     return (
-      <Filter label="Lọc theo dữ liệu" value={data} onChange={(value) => updateParam("data", value)}>
-        <option value="">Dữ liệu</option>
-        <option value="revenue">Có doanh thu</option>
+      <Filter label="Lọc theo dữ liệu" value={data} onChange={(value) => updateParam("data", value)} className={fullWidth ? "w-full" : ""}>
+        <option value="">Tất cả dữ liệu</option>
+        <option value="revenue">Có Revenue</option>
         {trafficNiches.size > 0 && <option value="traffic">Có lượt truy cập</option>}
-        <option value="none">Chưa có doanh thu và lượt truy cập</option>
+        <option value="none">Chưa có số liệu</option>
       </Filter>
     );
   }
 
-  const advancedCount = [niche, data, report, sort !== "name"].filter(Boolean).length;
+  const advancedCount = [niche, data, report, validSort !== "signal"].filter(Boolean).length;
+  const hasActiveFilters = Boolean(query || niche || kind || data || report || validSort !== "signal");
 
-  function nicheFilter() {
+  function nicheFilter(fullWidth = false) {
     return (
-      <Filter label="Lọc sản phẩm theo ngách" value={niche} onChange={(value) => updateParam("niche", value)}>
+      <Filter label="Lọc sản phẩm theo ngách" value={niche} onChange={(value) => updateParam("niche", value)} className={fullWidth ? "w-full" : "max-w-[11rem]"}>
         <option value="">Tất cả ngách</option>
         {orderedIdeas.map((idea) => <option key={idea.slug} value={idea.slug}>{idea.title}</option>)}
       </Filter>
     );
   }
 
-  function sortFilter() {
+  function sortFilter(fullWidth = false) {
     return (
-      <Filter label="Sắp xếp sản phẩm" value={validSort} onChange={(value) => updateParam("sort", value === "name" ? "" : value)}>
-        <option value="name">Tên A–Z</option>
-        {revenueGroups.map((group) => <option value={group} key={group}>{revenueGroupLabel(group)}</option>)}
+      <Filter label="Sắp xếp sản phẩm" value={validSort} onChange={(value) => updateParam("sort", value === "signal" ? "" : value)} className={fullWidth ? "w-full" : ""}>
+        <option value="signal">Đủ dữ liệu nhất</option>
+        {canSortRevenue && <option value="revenue">Revenue</option>}
         {canSortTraffic && <option value="traffic">Lượt truy cập tháng</option>}
+        <option value="name">Tên A–Z</option>
       </Filter>
     );
   }
 
   return (
     <>
-      <CatalogSearch
-        query={query}
-        onChange={(value) => updateParam("q", value, true)}
-        niches={search ? matchingIdeas.slice(0, 5).map((idea) => ({ title: idea.title, subtitle: idea.tagline, href: `/y-tuong/${idea.slug}` })) : []}
-        products={search ? matchingProducts.slice(0, 5).map((product) => ({
-          title: product.name, subtitle: product.idea.title, href: `/y-tuong/${product.idea.slug}#san-pham-${product.slug}`,
-        })) : []}
-      />
-      <div className="mx-auto mt-2.5 grid max-w-3xl auto-cols-fr grid-flow-col divide-x divide-border overflow-hidden rounded-lg border border-border bg-card sm:mt-3 sm:gap-3 sm:divide-x-0 sm:overflow-visible sm:border-0 sm:bg-transparent">
-        {([
-          ["revenue", "Có doanh thu", "Revenue", products.filter(hasRevenue).length, "sản phẩm"],
-          ["traffic", "Có lượt truy cập", "Truy cập", products.filter(hasTraffic).length, "sản phẩm"],
-          ["reports", "Báo cáo Việt Nam", "Báo cáo", reportNiches.size, "ngách"],
-        ] as const).filter(([, , , count]) => count > 0).map(([key, label, mobileLabel, count, unit]) => (
-          <Link key={key} href={shortcutHref(key)} className="group flex min-h-10 min-w-0 items-center justify-center gap-1.5 px-1 text-sm leading-tight hover:bg-hover focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent sm:block sm:rounded-lg sm:border sm:border-border sm:bg-card sm:px-4 sm:py-2 sm:hover:border-accent/40">
-            <span className="hidden font-semibold text-muted sm:block">{label}</span>
-            <span className="text-muted sm:hidden">{mobileLabel}</span>
-            <span className="font-bold tabular-nums">{count}</span> <span className="hidden text-xs text-muted sm:inline">{unit}</span>
-            <span aria-hidden="true" className="float-right hidden rounded bg-accent-soft px-1.5 py-0.5 text-accent group-hover:translate-x-0.5 sm:inline">↗</span>
-          </Link>
-        ))}
-      </div>
-      <div id="catalog" className="mt-3.5 scroll-mt-20 sm:mt-7">
-        {tab === "saved" && !savedCount && <p className="py-6 text-sm text-muted">Lưu ngách và sản phẩm để xem lại tại đây.</p>}
+      <section className="px-4 py-8 sm:px-8 lg:px-12 lg:py-14">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-end lg:gap-12">
+          <div className="min-w-0">
+            <p className="oa-label">Thư viện App &amp; SaaS · Có nguồn đối chiếu</p>
+            <h1 className="mt-3 text-[clamp(2rem,4.1vw,3.1rem)] font-bold leading-[1.08] tracking-[-0.035em] text-foreground">
+              Khám phá ý tưởng từ những sản phẩm thật.
+            </h1>
+            <p className="mt-3.5 max-w-[54ch] text-[15px] leading-relaxed text-foreground/80">
+              Danh mục sản phẩm kèm Revenue công bố, lượt truy cập có nguồn và báo cáo thị trường Việt Nam dành cho Indie Hacker &amp; Vibe Coder.
+            </p>
+            <p className="mt-3 font-mono text-[12.5px] text-muted">
+              {products.length} sản phẩm · {revenueProductCount} có Revenue · {ideas.length} ngách · {reportNiches.size} báo cáo thị trường VN
+            </p>
+            <div className="mt-5 flex flex-wrap items-center gap-2.5">
+              <a
+                href="#top-san-pham"
+                className="inline-flex h-10 items-center gap-1.5 rounded-[10px] bg-primary px-4 text-[13.5px] font-semibold text-primary-foreground transition-colors duration-150 hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                Khám phá danh mục <span aria-hidden="true">→</span>
+              </a>
+              <Link
+                href="/top"
+                className="inline-flex h-10 items-center rounded-[10px] border border-border-strong bg-card px-4 text-[13.5px] font-medium text-foreground transition-colors duration-150 hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                Bảng xếp hạng
+              </Link>
+              <Link
+                href="/bat-dau"
+                className="inline-flex h-10 items-center rounded-[10px] border border-border-strong bg-card px-4 text-[13.5px] font-medium text-foreground transition-colors duration-150 hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                Lộ trình bắt đầu
+              </Link>
+            </div>
+            <CatalogSearch
+              query={query}
+              onChange={(value) => updateParam("q", value, true)}
+              niches={search ? matchingIdeas.slice(0, 5).map((idea) => ({ title: idea.title, subtitle: idea.tagline, href: `/y-tuong/${idea.slug}` })) : []}
+              products={search ? matchingProducts.slice(0, 5).map((product) => ({
+                title: product.name, subtitle: product.idea.title, href: `/y-tuong/${product.idea.slug}#san-pham-${product.slug}`,
+              })) : []}
+            />
+          </div>
+
+          <div
+            aria-label="Thống kê nhanh"
+            className="grid grid-cols-2 gap-px overflow-hidden rounded-[14px] border border-border bg-border"
+          >
+            <Link href="/#top-san-pham" className="group bg-card p-4 transition-colors hover:bg-hover focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent">
+              <div className="oa-label">Sản phẩm</div>
+              <div className="mt-1.5 font-mono text-2xl font-semibold tabular-nums tracking-[-0.02em] text-foreground">{products.length}</div>
+              <div className="mt-0.5 text-xs text-muted">Trong {ideas.length} ngách</div>
+            </Link>
+            <Link href="/?data=revenue#top-san-pham" className="group bg-card p-4 transition-colors hover:bg-hover focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent">
+              <div className="oa-label">Có Revenue</div>
+              <div className="mt-1.5 flex items-baseline gap-2">
+                <span className="font-mono text-2xl font-semibold tabular-nums tracking-[-0.02em] text-foreground">{revenueProductCount}</span>
+                <span className="rounded-[5px] border border-good-border bg-good-bg px-1.5 py-0.5 font-mono text-[10px] font-semibold text-good">
+                  có nguồn
+                </span>
+              </div>
+              <div className="mt-0.5 text-xs text-muted">Kèm nguồn công bố</div>
+            </Link>
+            <Link href={trafficProductCount > 0 ? "/?data=traffic#top-san-pham" : "/#top-san-pham"} className="group bg-card p-4 transition-colors hover:bg-hover focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent">
+              <div className="oa-label">Có truy cập</div>
+              <div className="mt-1.5 font-mono text-2xl font-semibold tabular-nums tracking-[-0.02em] text-foreground">{trafficProductCount}</div>
+              <div className="mt-0.5 text-xs text-muted">Số liệu theo tháng</div>
+            </Link>
+            <Link href="/?tab=niches&report=available#y-tuong" className="group bg-card p-4 transition-colors hover:bg-hover focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent">
+              <div className="oa-label">Báo cáo thị trường VN</div>
+              <div className="mt-1.5 font-mono text-2xl font-semibold tabular-nums tracking-[-0.02em] text-foreground">
+                {reportNiches.size}
+                <span className="text-sm font-normal text-muted">/{ideas.length}</span>
+              </div>
+              <div className="mt-0.5 text-xs text-accent group-hover:underline">Xem ngách →</div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <div id="catalog" className="scroll-mt-16">
+        {tab === "saved" && !savedCount && (
+          <section className="oa-band px-4 py-10 sm:px-8 lg:px-12">
+            <p className="text-sm text-muted">Lưu ngách và sản phẩm để xem lại tại đây.</p>
+          </section>
+        )}
 
         {(tab !== "niches" && (tab !== "saved" || savedCount > 0)) && (
-          <section id="top-san-pham" className="scroll-mt-20 [--catalog-column-top:auto]" aria-labelledby="catalog-products">
-            <div ref={trackToolbarHeight} data-catalog-toolbar className="md:sticky md:top-[65px] md:z-[25] md:border-b md:border-border md:bg-background md:py-2">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="md:flex md:items-baseline md:gap-3">
-                <h2 id="catalog-products" className="text-xl font-bold">Danh sách sản phẩm</h2>
-                <p className="text-sm text-muted sm:mt-1" role="status">{visibleProducts.length} sản phẩm</p>
+          <section id="top-san-pham" className="oa-band scroll-mt-16 px-4 py-7 sm:px-8 lg:px-12 lg:py-10" aria-labelledby="catalog-products">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <div className="flex flex-wrap items-baseline gap-2.5">
+                <h2 id="catalog-products" className="text-lg font-bold tracking-[-0.02em] text-foreground">
+                  Danh sách sản phẩm
+                </h2>
+                <span className="rounded-[6px] border border-border bg-surface-subtle px-2 py-0.5 font-mono text-xs tabular-nums text-muted" role="status">
+                  {shownProducts.length} sản phẩm
+                </span>
               </div>
-              {isProductView && (
-                <div role="group" aria-label="Kiểu hiển thị" className="hidden gap-1 rounded-lg bg-surface-subtle p-1 lg:flex">
-                  {(["table", "cards"] as const).map((option) => (
-                    <button key={option} type="button" aria-pressed={view === option} onClick={() => updateParam("view", option === "table" ? "" : option)} className="min-h-8 cursor-pointer rounded px-3 text-sm text-muted aria-pressed:bg-card aria-pressed:font-semibold aria-pressed:text-foreground">
-                      {option === "cards" ? "Thẻ" : "Bảng"}
-                    </button>
-                  ))}
-                </div>
+              {hasActiveFilters && (
+                <button type="button" onClick={clearFilters} className="cursor-pointer text-[13px] font-medium text-accent hover:underline">
+                  Xóa bộ lọc
+                </button>
               )}
             </div>
+
             {isProductView && (
-              <div className="mt-2 flex flex-wrap items-center gap-1.5 md:gap-2">
-                <div role="group" aria-label="Lọc theo loại sản phẩm" className="inline-flex rounded-lg border border-border bg-card p-0.5">
-                  {([["", "Tất cả"], ["saas", "SaaS"], ["app", "App"]] as const).map(([value, label]) => (
-                    <button key={label} type="button" aria-pressed={kind === value} onClick={() => updateParam("kind", value)} className="min-h-9 rounded-md px-2.5 text-sm font-semibold text-muted hover:bg-hover aria-pressed:bg-accent-soft aria-pressed:text-accent">{label}</button>
-                  ))}
-                </div>
-                <div className="hidden min-w-0 flex-wrap gap-2 lg:flex">{nicheFilter()}{dataFilter()}{sortFilter()}</div>
-                <button type="button" aria-haspopup="dialog" onClick={() => filterDialog.current?.showModal()} className={controlClass}>Bộ lọc{advancedCount ? ` (${advancedCount})` : ""}</button>
-                {(query || niche || kind || data || report || sort !== "name") && (
-                  <button type="button" onClick={clearFilters} className="min-h-10 px-1 text-sm text-accent hover:underline">Xóa bộ lọc</button>
-                )}
-                <dialog ref={filterDialog} aria-labelledby={filterDialogTitle} className="fixed inset-x-0 bottom-0 top-auto m-0 max-h-[85dvh] w-full max-w-none overflow-y-auto rounded-t-2xl border border-border bg-card p-5 text-foreground backdrop:bg-black/40 md:inset-0 md:m-auto md:h-fit md:max-w-md md:rounded-xl">
-                  <div className="flex items-center justify-between gap-3">
-                    <h3 id={filterDialogTitle} className="text-lg font-bold">Bộ lọc và sắp xếp</h3>
-                    <form method="dialog"><button className={controlClass}>Đóng</button></form>
+              <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-b border-border pb-4">
+                <div className="flex flex-wrap items-center gap-2">
+                  <div role="group" aria-label="Lọc theo loại sản phẩm" className="inline-flex rounded-lg border border-border bg-surface-subtle p-0.5">
+                    {([["", "Tất cả"], ["saas", "SaaS"], ["app", "App"]] as const).map(([value, label]) => (
+                      <button
+                        key={label}
+                        type="button"
+                        aria-pressed={kind === value}
+                        onClick={() => updateParam("kind", value)}
+                        className="h-8 cursor-pointer rounded-[6px] px-2.5 text-[13px] font-medium text-muted transition-colors hover:text-foreground aria-pressed:bg-card aria-pressed:font-semibold aria-pressed:text-foreground"
+                      >
+                        {label}
+                      </button>
+                    ))}
                   </div>
-                  <div className="mt-4 grid gap-2">
+                  <div className="hidden min-w-0 items-center gap-2 lg:flex">
                     {nicheFilter()}
                     {dataFilter()}
                     {reportFilter()}
                     {sortFilter()}
                   </div>
-                </dialog>
+                  <button type="button" aria-haspopup="dialog" onClick={() => filterDialog.current?.showModal()} className={`${controlClass} lg:hidden`}>
+                    Bộ lọc{advancedCount ? ` (${advancedCount})` : ""}
+                  </button>
+                  <dialog ref={filterDialog} aria-labelledby={filterDialogTitle} className="fixed inset-x-0 bottom-0 top-auto m-0 max-h-[85dvh] w-full max-w-none overflow-y-auto rounded-t-2xl border border-border-strong bg-card p-5 text-foreground backdrop:bg-black/50 md:inset-0 md:m-auto md:h-fit md:max-w-md md:rounded-[14px]">
+                    <div className="flex items-center justify-between gap-3">
+                      <h3 id={filterDialogTitle} className="text-base font-bold">Bộ lọc và sắp xếp</h3>
+                      <form method="dialog"><button className={controlClass}>Đóng</button></form>
+                    </div>
+                    <div className="mt-4 grid gap-2.5">
+                      {nicheFilter(true)}
+                      {dataFilter(true)}
+                      {reportFilter(true)}
+                      {sortFilter(true)}
+                    </div>
+                  </dialog>
+                </div>
+
+                <div role="group" aria-label="Kiểu hiển thị" className="hidden gap-0.5 rounded-lg border border-border bg-surface-subtle p-0.5 lg:inline-flex">
+                  {(["table", "cards"] as const).map((option) => (
+                    <button
+                      key={option}
+                      type="button"
+                      aria-pressed={view === option}
+                      onClick={() => updateParam("view", option === "table" ? "" : option)}
+                      className="h-8 cursor-pointer rounded-[6px] px-2.5 text-[13px] font-medium text-muted transition-colors hover:text-foreground aria-pressed:bg-card aria-pressed:font-semibold aria-pressed:text-foreground"
+                    >
+                      {option === "cards" ? "Thẻ" : "Bảng"}
+                    </button>
+                  ))}
+                </div>
               </div>
             )}
-            </div>
-            <div className="mt-3">
+
+            <div className="mt-4">
               {visibleProducts.length ? (
-                <ProductTable
-                  products={visibleProducts}
-                  from="/"
-                  showIdea
-                  reportNiches={[...reportNiches]}
-                  view={isProductView ? view : "cards"}
-                  renderActions={(product) => (
-                    <CatalogActions
-                      slug={product.slug}
-                      label={product.name}
-                      saved={workspace.savedProducts.includes(product.slug)}
-                      onSave={workspace.toggleProduct}
-                      compared={workspace.compared.includes(product.slug)}
-                      onCompare={workspace.toggleCompare}
-                      compareFull={workspace.compared.length >= 3}
-                    />
+                <>
+                  <ProductTable
+                    products={visibleProducts}
+                    from="/"
+                    showIdea
+                    reportNiches={[...reportNiches]}
+                    view={isProductView ? view : "cards"}
+                    renderActions={(product, { compact }) => (
+                      <CatalogActions
+                        slug={product.slug}
+                        label={product.name}
+                        saved={workspace.savedProducts.includes(product.slug)}
+                        onSave={workspace.toggleProduct}
+                        compared={workspace.compared.includes(product.slug)}
+                        onCompare={workspace.toggleCompare}
+                        compareFull={workspace.compared.length >= 3}
+                        compact={compact}
+                      />
+                    )}
+                  />
+                  {isProductView && shownProducts.length > 25 && (
+                    <div className="mt-4 flex flex-wrap items-center justify-between gap-3 pt-1 text-[13px] text-muted">
+                      <div className="flex items-center gap-2">
+                        <span className="font-mono text-xs tabular-nums">
+                          Hiển thị {(safePage - 1) * effectivePageSize + 1}–{Math.min(safePage * effectivePageSize, shownProducts.length)} / {shownProducts.length}
+                        </span>
+                        <div className="inline-flex rounded-lg border border-border bg-surface-subtle p-0.5">
+                          {([25, 50, 0] as const).map((size) => (
+                            <button
+                              key={size}
+                              type="button"
+                              aria-pressed={pageSize === size}
+                              onClick={() => { setPageSize(size); setPageState({ key: filterKey, page: 1 }); }}
+                              className="h-7 cursor-pointer rounded-[5px] px-2 font-mono text-xs text-muted transition-colors hover:text-foreground aria-pressed:bg-card aria-pressed:font-semibold aria-pressed:text-foreground"
+                            >
+                              {size === 0 ? "Tất cả" : size}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                      {totalPages > 1 && (
+                        <div className="flex items-center gap-1.5">
+                          <button
+                            type="button"
+                            disabled={safePage <= 1}
+                            onClick={() => setPage(safePage - 1)}
+                            className="h-8 cursor-pointer rounded-lg border border-border-strong bg-card px-3 text-xs font-medium text-foreground transition-colors hover:bg-hover disabled:cursor-not-allowed disabled:opacity-40"
+                          >
+                            ← Trước
+                          </button>
+                          <span className="px-2 font-mono text-xs tabular-nums text-muted">
+                            {safePage} / {totalPages}
+                          </span>
+                          <button
+                            type="button"
+                            disabled={safePage >= totalPages}
+                            onClick={() => setPage(safePage + 1)}
+                            className="h-8 cursor-pointer rounded-lg border border-border-strong bg-card px-3 text-xs font-medium text-foreground transition-colors hover:bg-hover disabled:cursor-not-allowed disabled:opacity-40"
+                          >
+                            Sau →
+                          </button>
+                        </div>
+                      )}
+                    </div>
                   )}
-                />
-              ) : <p className="py-5 text-sm text-muted">Không có sản phẩm phù hợp.</p>}
+                </>
+              ) : (
+                <div className="rounded-[14px] border border-border bg-card px-6 py-10 text-center">
+                  <p className="text-sm text-muted">Không có sản phẩm phù hợp với bộ lọc hiện tại.</p>
+                  {hasActiveFilters && (
+                    <button type="button" onClick={clearFilters} className="mt-3 cursor-pointer text-[13px] font-semibold text-accent hover:underline">
+                      Xóa tất cả bộ lọc
+                    </button>
+                  )}
+                </div>
+              )}
             </div>
           </section>
         )}
 
         {(tab !== "products" && (tab !== "saved" || savedCount > 0)) && (
-          <section id="y-tuong" className="mt-8 scroll-mt-20" aria-labelledby="catalog-niches">
-            <div className="flex flex-wrap items-center justify-between gap-3">
+          <section id="y-tuong" className="oa-band scroll-mt-16 px-4 py-8 sm:px-8 lg:px-12 lg:py-12" aria-labelledby="catalog-niches">
+            <div className="flex flex-wrap items-end justify-between gap-3">
               <div>
-                <h2 id="catalog-niches" className="text-xl font-bold">Khám phá theo ngách</h2>
-                <p className="mt-1 text-sm text-muted" role="status">{visibleIdeas.length}{isPreview ? ` / ${shownIdeas.length}` : ""} ngách</p>
+                <p className="oa-label">Khám phá theo thị trường</p>
+                <div className="mt-1 flex flex-wrap items-baseline gap-2.5">
+                  <h2 id="catalog-niches" className="text-lg font-bold tracking-[-0.02em] text-foreground">Khám phá theo ngách</h2>
+                  <span className="font-mono text-xs tabular-nums text-muted" role="status">
+                    {visibleIdeas.length}{isPreview ? ` / ${shownIdeas.length}` : ""} ngách
+                  </span>
+                </div>
               </div>
               {tab === "niches" ? (
                 <div className="flex flex-wrap gap-2">
@@ -341,32 +508,41 @@ export function HomeExplorer({ ideas, products, initialSearch, guides }: {
                   {reportFilter()}
                 </div>
               ) : tab === "discover" && shownIdeas.length > previewCount && !search ? (
-                <Link href="/?tab=niches#y-tuong" className="text-sm font-semibold text-accent hover:underline">Xem tất cả ngách →</Link>
+                <Link href="/?tab=niches#y-tuong" className="text-[13.5px] font-semibold text-accent hover:underline">
+                  Xem tất cả {shownIdeas.length} ngách →
+                </Link>
               ) : null}
             </div>
             {visibleIdeas.length ? (
-              <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+              <ul className="mt-5 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
                 {visibleIdeas.map((idea) => (
-                  <li key={idea.slug} className="flex min-w-0 flex-col rounded-xl border border-border bg-card">
-                    <Link href={`/y-tuong/${idea.slug}`} className="group flex flex-1 gap-3 rounded-xl p-4 focus-visible:outline-2 focus-visible:outline-accent">
+                  <li key={idea.slug} className="flex min-w-0 flex-col rounded-[14px] border border-border bg-card transition-colors duration-150 hover:border-border-strong">
+                    <Link href={`/y-tuong/${idea.slug}`} className="group flex flex-1 items-start gap-3 p-4 focus-visible:outline-2 focus-visible:outline-accent">
                       <NicheIcon slug={idea.slug} />
-                      <div className="min-w-0">
-                        <h3 className="font-semibold group-hover:text-accent">{idea.title}</h3>
-                        <p className="mt-1 line-clamp-2 text-sm text-muted">{idea.tagline}</p>
-                        <p className="mt-2 flex flex-wrap gap-x-2 text-xs font-medium text-muted">
-                          <span>{PLATFORM_VI[idea.platform]}</span>
-                          <span>{idea.count} sản phẩm</span>
-                          {idea.hasReport && <span>Có báo cáo</span>}
-                        </p>
+                      <div className="min-w-0 flex-1">
+                        <h3 className="text-[14.5px] font-semibold leading-snug text-foreground transition-colors group-hover:text-accent">
+                          {idea.title}
+                        </h3>
+                        <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-muted">{idea.tagline}</p>
                       </div>
                     </Link>
-                    <div className="flex items-center justify-between gap-2 px-4 pb-3">
-                      <div className="flex flex-wrap gap-1">
-                        {products.filter((product) => product.idea.slug === idea.slug).slice(0, 4).map((product) =>
-                          <ProductIcon key={product.slug} src={product.iconPath} name={product.name} size={24} />
+                    <div className="flex items-center justify-between gap-2 border-t border-border/70 px-4 py-2.5">
+                      <div className="flex min-w-0 items-center gap-2">
+                        <div className="flex shrink-0 -space-x-1">
+                          {products.filter((product) => product.idea.slug === idea.slug).slice(0, 3).map((product) => (
+                            <ProductIcon key={product.slug} src={product.iconPath} name={product.name} size={22} />
+                          ))}
+                        </div>
+                        <span className="truncate font-mono text-[11.5px] text-muted">
+                          {idea.count} sp · {PLATFORM_VI[idea.platform]}
+                        </span>
+                        {idea.hasReport && (
+                          <span className="shrink-0 rounded-[5px] border border-good-border bg-good-bg px-1.5 py-0.5 font-mono text-[10px] font-medium text-good">
+                            Báo cáo thị trường VN
+                          </span>
                         )}
                       </div>
-                      <CatalogActions slug={idea.slug} label={idea.title} saved={workspace.savedNiches.includes(idea.slug)} onSave={workspace.toggleNiche} />
+                      <CatalogActions slug={idea.slug} label={idea.title} saved={workspace.savedNiches.includes(idea.slug)} onSave={workspace.toggleNiche} compact />
                     </div>
                   </li>
                 ))}
@@ -376,16 +552,23 @@ export function HomeExplorer({ ideas, products, initialSearch, guides }: {
         )}
 
         {tab === "discover" && (
-          <section className="mt-8 border-t border-border pt-5">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <h2 className="text-xl font-bold">Cẩm nang dành cho Vibe Coder</h2>
-              <Link href="/cam-nang" className="text-sm font-semibold text-accent hover:underline">Xem cẩm nang →</Link>
+          <section className="oa-band px-4 py-8 sm:px-8 lg:px-12 lg:py-12">
+            <div className="flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <p className="oa-label">Tài liệu thực hành</p>
+                <h2 className="mt-1 text-lg font-bold tracking-[-0.02em] text-foreground">Cẩm nang dành cho Vibe Coder</h2>
+              </div>
+              <Link href="/cam-nang" className="text-[13.5px] font-semibold text-accent hover:underline">Xem toàn bộ cẩm nang →</Link>
             </div>
-            <ul className="mt-3 grid gap-3 md:grid-cols-3">
-              {guides.map(({ title, href }) => (
+            <ul className="mt-5 grid gap-3.5 md:grid-cols-3">
+              {guides.map(({ title, href }, index) => (
                 <li key={href}>
-                  <Link href={href} className="flex h-full items-center justify-between gap-3 rounded-xl border border-border bg-card p-4 font-semibold hover:bg-hover">
-                    {title}<span aria-hidden="true" className="text-accent">↗</span>
+                  <Link href={href} className="group flex h-full flex-col justify-between gap-4 rounded-[14px] border border-border bg-card p-4 transition-colors duration-150 hover:border-border-strong hover:bg-hover">
+                    <span className="oa-label">Hướng dẫn 0{index + 1}</span>
+                    <div className="flex items-end justify-between gap-3">
+                      <span className="text-[14.5px] font-semibold leading-snug text-foreground group-hover:text-accent">{title}</span>
+                      <span aria-hidden="true" className="shrink-0 font-mono text-sm text-muted transition-colors group-hover:text-accent">↗</span>
+                    </div>
                   </Link>
                 </li>
               ))}

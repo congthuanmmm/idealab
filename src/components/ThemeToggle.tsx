@@ -23,7 +23,7 @@ export function ThemeToggle() {
       onClick={toggle}
       aria-label={dark ? "Chuyển sang nền sáng" : "Chuyển sang nền tối"}
       title={dark ? "Nền sáng" : "Nền tối"}
-      className="grid size-11 cursor-pointer place-items-center rounded-lg border border-border bg-card text-muted transition-[color,border-color,background-color,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-foreground/30 hover:bg-hover hover:text-foreground active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      className="grid size-9 cursor-pointer place-items-center rounded-lg border border-border bg-card text-muted transition-colors duration-150 hover:border-border-strong hover:bg-hover hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
     >
       {dark ? (
         <svg aria-hidden="true" viewBox="0 0 20 20" className="size-4" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">

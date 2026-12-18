@@ -109,7 +109,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/looktara.com/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 4000,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Tháng 4/2026",
+          "sourceLabel": "Founder trên Reddit r/SaaS",
+          "sourceUrl": "https://www.reddit.com/r/SaaS/search/?q=looktara+4k+MRR"
+        }
+      ]
     },
     {
       "slug": "aiselfi-es",
