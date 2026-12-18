@@ -11,7 +11,7 @@ const inconsolata = Inconsolata({
   display: "swap",
 });
 
-const THEME_SCRIPT = `try{if(localStorage.getItem("theme")==="light")document.documentElement.classList.remove("dark")}catch(e){}`;
+const THEME_SCRIPT = `try{if(localStorage.getItem("theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="vi" className={`dark ${inconsolata.variable}`} suppressHydrationWarning>
+    <html lang="vi" className={inconsolata.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
@@ -35,7 +35,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           {process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ? <ClerkProvider>{children}</ClerkProvider> : children}
         </div>
         <footer className="mt-20 border-t border-border bg-card">
-          <div className="mx-auto grid max-w-5xl gap-8 px-4 py-12 text-sm sm:grid-cols-3">
+          <div className="mx-auto grid max-w-[90rem] gap-8 px-4 py-12 text-sm sm:grid-cols-3">
             <div>
               <Link href="/" className="text-base font-extrabold tracking-tight text-foreground">
                 Ngach<span className="text-accent">.app</span>

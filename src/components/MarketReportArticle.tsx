@@ -169,6 +169,15 @@ export function MarketReportArticle({ slug, nicheSlug }: { slug: string; nicheSl
         ))}
       </nav>
 
+      <section id="khuyen-nghi" className="rounded-xl border border-accent/30 bg-accent-soft p-6">
+        <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">
+          Khuyến nghị: {verdictLabels[report.verdict]}
+        </h2>
+        <p className="mt-2 text-foreground">{report.summary}</p>
+        <h3 className="mt-4 text-base font-bold text-foreground">Cách thử trước khi build</h3>
+        <p className="mt-1 text-muted">{report.validation}</p>
+      </section>
+
       <section id="phan-tich" className="space-y-6">
         <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">Phân tích thị trường</h2>
         {sections.map(([title, body]) => (
@@ -264,7 +273,7 @@ export function MarketReportArticle({ slug, nicheSlug }: { slug: string; nicheSl
         <div className="grid items-start gap-5 md:grid-cols-2">
           {report.gap && (
             <ReportAssessment
-              title="Điểm GAP thị trường"
+              title="Khoảng trống thị trường"
               assessment={report.gap}
               higherMeans="Điểm cao nghĩa là khoảng trống có bằng chứng mạnh hơn."
             />
@@ -277,15 +286,6 @@ export function MarketReportArticle({ slug, nicheSlug }: { slug: string; nicheSl
             />
           )}
         </div>
-      </section>
-
-      <section id="khuyen-nghi" className="rounded-xl border border-accent/30 bg-accent-soft p-6">
-        <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">
-          Khuyến nghị: {verdictLabels[report.verdict]}
-        </h2>
-        <p className="mt-2 text-foreground">{report.summary}</p>
-        <h3 className="mt-4 text-base font-bold text-foreground">Cách thử trước khi build</h3>
-        <p className="mt-1 text-muted">{report.validation}</p>
       </section>
 
       <section id="nguon" className="border-t border-border pt-6">

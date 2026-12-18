@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CopyMvp } from "@/components/CopyMvp";
 import { Header } from "@/components/Header";
 import { StatCard } from "@/components/Metric";
 import { NicheIcon } from "@/components/NicheIcon";
 import { ProductTable } from "@/components/ProductTable";
-import { getIdea, ideaStats, listIdeas, monthlyRevenue } from "@/lib/content";
+import { getIdea, listIdeas } from "@/lib/content";
 import { COMPETITION_VI, MONETIZATION_VI, PLATFORM_VI, usd, viDate } from "@/lib/format";
+import { productRevenue } from "@/lib/product-metrics";
 import { getMarketReport } from "@/lib/market-reports";
 import { SITE_URL } from "@/lib/site";
 import { stepAnchor } from "@/lib/bat-dau";
@@ -19,8 +21,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const idea = getIdea((await params).slug);
   if (!idea) return {};
-  const { topRevenue } = ideaStats(idea);
-  const title = `${idea.title}: ${idea.products.length} sản phẩm${topRevenue ? `, top 1 ${usd(topRevenue)}/tháng` : ""}`;
+  const title = `${idea.title}: ${idea.products.length} sản phẩm`;
   return {
     title,
     description: idea.tagline,
@@ -47,13 +48,13 @@ function Paragraphs({ text }: { text: string }) {
 export default async function IdeaPage({ params }: { params: Promise<{ slug: string }> }) {
   const idea = getIdea((await params).slug);
   if (!idea) notFound();
-  const stats = ideaStats(idea);
   const report = getMarketReport(idea.slug);
-  const products = [...idea.products].sort((a, b) => monthlyRevenue(b) - monthlyRevenue(a));
+  const products = [...idea.products].sort((a, b) => a.name.localeCompare(b.name, "vi"));
   const researchedProducts = products.filter((product) => product.research);
   const relatedGuides = entriesForIdea(idea.slug);
+  const relatedNiches = listIdeas().filter((item) => item.slug !== idea.slug && item.platform === idea.platform).slice(0, 3);
   const trafficCount = products.filter((product) => product.traffic?.unit === "visits").length;
-  const trafficReferenceCount = products.filter((product) => product.traffic?.unit === "visits" || product.trafficReference).length;
+  const revenueCount = products.filter((product) => productRevenue(product).length > 0).length;
   const from = `/y-tuong/${idea.slug}`;
   const metaSummary = [
     PLATFORM_VI[idea.platform],
@@ -91,7 +92,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
   return (
     <>
       <Header />
-      <main className="mx-auto max-w-5xl px-4 pt-6 pb-8">
+      <main className="mx-auto max-w-[90rem] px-4 pt-6 pb-8">
         <nav aria-label="Breadcrumb" className="text-sm text-muted">
           <Link href="/" className="transition-colors duration-200 hover:text-foreground">
             Ngach.app
@@ -99,7 +100,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           <span aria-hidden="true">/</span> <span className="text-foreground">{idea.title}</span>
         </nav>
 
-        <header className="mt-6 flex flex-col items-center gap-4 text-center">
+        <header className="mt-6 flex flex-wrap items-center gap-4">
           <NicheIcon slug={idea.slug} size="lg" />
           <div>
             <h1 className="text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-foreground sm:text-4xl">
@@ -123,14 +124,13 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           className="mt-8 grid grid-cols-1 divide-y divide-border border-y border-border sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x"
         >
           <StatCard
-            label="Doanh thu cao nhất"
-            value={stats.topRevenue ? `${usd(stats.topRevenue)}/tháng` : "Chưa công bố"}
-            hint={stats.topRevenue ? stats.top?.name : undefined}
+            label="Có dữ liệu doanh thu"
+            value={`${revenueCount}/${products.length} sản phẩm`}
           />
           <StatCard
-            label="Nguồn lượt truy cập"
-            value={`${trafficReferenceCount}/${products.length} sản phẩm`}
-            hint={trafficCount ? `${trafficCount} sản phẩm có số liệu` : "Đường dẫn để đối chiếu"}
+            label="Số liệu lượt truy cập"
+            value={`${trafficCount}/${products.length} sản phẩm`}
+            hint={trafficCount ? "Có số lượt truy cập web" : "Chưa có số liệu"}
           />
           <StatCard
             label="Thời gian làm MVP"
@@ -144,7 +144,10 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           />
         </section>
 
-        <section className="mt-12 lg:relative lg:left-1/2 lg:w-[calc(100vw-2rem)] lg:max-w-[90rem] lg:-translate-x-1/2">
+        <nav aria-label="Mục lục ngách" className="sticky top-16 z-20 mt-5 flex gap-3 overflow-auto border-b border-border bg-background">
+          {([["san-pham", "Sản phẩm"], ["co-hoi", "Phân tích"], ...(researchedProducts.length ? [["mvp", "MVP tham khảo"]] : []), ["bao-cao", "Báo cáo"], ["tu-khoa", "Từ khóa"]]).map(([id, name]) => <a key={id} href={`#${id}`} className="inline-flex min-h-11 shrink-0 items-center rounded px-2 text-sm font-semibold text-muted hover:bg-hover hover:text-foreground">{name}</a>)}
+        </nav>
+        <section id="san-pham" className="mt-8 scroll-mt-36">
           <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">
             {products.length} sản phẩm trong ngách
           </h2>
@@ -156,8 +159,26 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           </p>
         </section>
 
+        <section id="co-hoi" className="mt-10 scroll-mt-36">
+          <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">Phân tích ngách</h2>
+          <div className="mt-4 grid gap-8 border-t border-border pt-6 md:grid-cols-3">
+            {(
+              [
+                ["Ý tưởng cốt lõi", idea.sections.idea],
+                ["Khách hàng sử dụng", idea.sections.audience],
+                ["Động lực quay lại", idea.sections.retention],
+              ] as const
+            ).map(([h, t]) => (
+              <div key={h}>
+                <h3 className="text-base font-bold text-foreground">{h}</h3>
+                <Paragraphs text={t} />
+              </div>
+            ))}
+          </div>
+        </section>
+
         {researchedProducts.length > 0 && (
-          <section className="mt-14">
+          <section id="mvp" className="mt-10 scroll-mt-36">
             <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">MVP tham khảo</h2>
             <div className="mt-4 grid gap-x-8 gap-y-6 border-t border-border pt-6 md:grid-cols-2">
               {researchedProducts.map(
@@ -166,6 +187,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
                     <article key={slug} className="border-l-2 border-border pl-4">
                       <h3 className="text-base font-bold text-foreground">{name}</h3>
                       <p className="mt-2 text-base leading-[1.65] text-muted">{research.mvp}</p>
+                      <CopyMvp markdown={`# MVP · ${name}\n\n${research.mvp}`} />
                       {revenueAllTime && (
                         <p className="mt-2.5 text-sm text-foreground">
                           Doanh thu lũy kế <strong className="tabular-nums">{usd(revenueAllTime.amountUsd)}</strong> ·{" "}
@@ -194,19 +216,19 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           </section>
         )}
 
-        <section className="mt-14 border-y border-border bg-surface-subtle/60 px-5 py-6 sm:px-6">
+        <section id="bao-cao" className="mt-10 scroll-mt-36 border-y border-border bg-surface-subtle/60 px-5 py-6 sm:px-6">
           <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">
-            Bước tiếp theo sau khi xem ngách
+            Báo cáo thị trường Việt Nam
           </h2>
           <p className="mt-2 text-base leading-relaxed text-muted">
-            Mở báo cáo thị trường để kiểm tra khoảng trống và độ khó, sau đó chọn một sản phẩm thật trong bảng trên để phân tích cách kiếm tiền.
+            {report ? "Đọc phân tích cơ hội, độ khó và hướng thử MVP." : "Ngách này chưa có báo cáo thị trường."}
           </p>
           <div className="mt-4">
             <Link
-              href={stepAnchor(2)}
+              href={report ? `/y-tuong/${idea.slug}/bao-cao` : stepAnchor(2)}
               className="inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 transition-colors duration-200 hover:text-accent-hover"
             >
-              Xem hướng dẫn bước 2 trong quy trình Bắt đầu →
+              {report ? "Đọc báo cáo →" : "Xem cách tự nghiên cứu ngách →"}
             </Link>
           </div>
         </section>
@@ -232,25 +254,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
           </section>
         )}
 
-        <section className="mt-14">
-          <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">Phân tích ngách</h2>
-          <div className="mt-4 grid gap-8 border-t border-border pt-6 md:grid-cols-3">
-            {(
-              [
-                ["Ý tưởng cốt lõi", idea.sections.idea],
-                ["Khách hàng sử dụng", idea.sections.audience],
-                ["Động lực quay lại", idea.sections.retention],
-              ] as const
-            ).map(([h, t]) => (
-              <div key={h}>
-                <h3 className="text-base font-bold text-foreground">{h}</h3>
-                <Paragraphs text={t} />
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="mt-14">
+        <section id="tu-khoa" className="mt-10 scroll-mt-36">
           <h2 className="text-xl font-bold tracking-[-0.02em] text-foreground">Từ khóa ASO &amp; SEO</h2>
           <div className="mt-4 grid gap-8 border-t border-border pt-6 md:grid-cols-2">
             {(
@@ -272,6 +276,12 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
             ))}
           </div>
         </section>
+        {relatedNiches.length > 0 && <section className="mt-10 border-t border-border pt-5">
+          <h2 className="text-xl font-bold">Ngách cùng nền tảng</h2>
+          <ul className="mt-3 grid gap-2 sm:grid-cols-3">
+            {relatedNiches.map((item) => <li key={item.slug}><Link className="flex min-h-11 items-center rounded-lg border border-border px-3 hover:bg-hover" href={`/y-tuong/${item.slug}`}>{item.title} →</Link></li>)}
+          </ul>
+        </section>}
       </main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </>

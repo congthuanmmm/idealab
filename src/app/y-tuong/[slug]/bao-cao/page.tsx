@@ -24,8 +24,8 @@ export default async function ReportPage({ params }: ReportPageProps) {
 
   const report = getMarketReport(idea.slug);
   const scores = [
-    { title: "GAP thị trường", assessment: report?.gap, note: "Độ mạnh của bằng chứng về khoảng trống tại Việt Nam." },
-    { title: "Độ khó build", assessment: report?.buildDifficulty, note: "Ước tính kỹ thuật cho phạm vi MVP ban đầu." },
+    { title: "Khoảng trống thị trường", assessment: report?.gap, note: "Điểm cao hơn nghĩa là bằng chứng về khoảng trống mạnh hơn." },
+    { title: "Độ khó triển khai", assessment: report?.buildDifficulty, note: "Điểm cao hơn nghĩa là MVP khó triển khai hơn." },
   ];
 
   return (
@@ -52,7 +52,15 @@ export default async function ReportPage({ params }: ReportPageProps) {
           </p>
         </header>
 
-        <article aria-labelledby="report-title" className="mx-auto mt-8 max-w-4xl">
+        <article aria-labelledby="report-title" className="mx-auto mt-8 max-w-[50rem]">
+          {report && idea.products[0] ? (
+            <MarketReportArticle slug={idea.products[0].slug} nicheSlug={idea.slug} />
+          ) : (
+            <p className="border-y border-border py-5 text-base text-muted">
+              Ngách này chưa có báo cáo đã kiểm tra.
+            </p>
+          )}
+
           {scores.some(({ assessment }) => assessment) && (
             <section
               aria-label="Tổng quan điểm"
@@ -76,14 +84,6 @@ export default async function ReportPage({ params }: ReportPageProps) {
                 );
               })}
             </section>
-          )}
-
-          {report && idea.products[0] ? (
-            <MarketReportArticle slug={idea.products[0].slug} nicheSlug={idea.slug} />
-          ) : (
-            <p className="border-y border-border py-5 text-base text-muted">
-              Ngách này chưa có báo cáo đã kiểm tra.
-            </p>
           )}
 
           <aside className="mt-12 border-t border-border pt-6">

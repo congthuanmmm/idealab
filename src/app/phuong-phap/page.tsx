@@ -14,7 +14,7 @@ const ITEMS: [string, string][] = [
   ],
   [
     "Lượt truy cập website",
-    "Cột lượt truy cập web dẫn đến trang ước tính của Similarweb. Kỳ đo chỉ xuất hiện khi đã đối chiếu được. Với các nguồn đang chờ xác nhận quyền tái đăng, bạn có thể bấm vào nguồn để xem ước tính.",
+    "Cột lượt truy cập hiển thị số lượt vào website và kỳ đo khi xác định được. Đường dẫn nguồn đi kèm số liệu để đối chiếu. Sản phẩm chưa có số để hiển thị được ghi là Chưa có số liệu.",
   ],
   [
     "Doanh thu công bố",

@@ -1,122 +1,109 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import type { ProductWithIdea } from "@/lib/content";
 import type { Product } from "@/lib/schema";
-import { ProductIcon } from "./ProductIcon";
 import { PublishedRevenue, StoreListings, WebTraffic } from "./Metric";
+import { ProductIcon } from "./ProductIcon";
+import { ProductQuickViewButton, ProductQuickViewRoot } from "./ProductQuickView";
 import { VisitButton } from "./VisitButton";
 
-export function ProductTable({
+export function ProductTable<T extends Product | ProductWithIdea>({
   products,
   from,
   showIdea = false,
+  view = "table",
+  renderActions,
+  reportNiches = [],
 }: {
-  products: (Product | ProductWithIdea)[];
+  products: T[];
   from: string;
   nicheSlug?: string;
   showIdea?: boolean;
+  view?: "table" | "cards";
+  reportNiches?: readonly string[];
+  renderActions?: (product: T) => ReactNode;
 }) {
+  const isTable = view === "table";
+  const cellPadding = isTable ? "lg:px-3 lg:py-3.5" : "";
+  const cardLabel = `mb-0.5 block text-sm font-medium text-muted ${isTable ? "lg:hidden" : ""}`;
+  const metricCell = `min-w-0 text-sm leading-tight tabular-nums ${isTable ? "lg:text-center" : ""} ${cellPadding}`;
+  const hasInstalls = products.some((product) => product.traffic?.unit === "installs");
+
   return (
-    <div>
+    <ProductQuickViewRoot from={from}>
       {products.some((p) => p.affiliateUrl) && (
         <p className="mb-3 text-sm text-muted">
           Ngach.app có thể nhận hoa hồng từ các liên kết được đánh dấu Tiếp thị.
         </p>
       )}
-      <div className="md:overflow-hidden md:rounded-xl md:border md:border-border md:bg-card">
-        <table role="table" aria-label="So sánh sản phẩm" className="block w-full text-left text-sm md:table">
-          <thead role="rowgroup" className="sr-only border-b border-border bg-surface-subtle/60 text-sm text-muted md:not-sr-only">
+      <div className={isTable ? "lg:rounded-xl lg:border lg:border-border lg:bg-card" : ""}>
+        <table role="table" aria-label="So sánh sản phẩm" className={`block w-full text-left text-sm ${isTable ? "lg:table" : ""}`}>
+          <thead
+            role="rowgroup"
+            className={`sr-only ${isTable ? "lg:not-sr-only lg:sticky lg:top-[var(--catalog-column-top,65px)] lg:z-20 lg:table-header-group lg:bg-surface-subtle lg:text-muted lg:shadow-[0_1px_var(--border)]" : ""}`}
+          >
             <tr role="row">
-              <th scope="col" className="w-12 px-3 py-3 text-center font-medium" aria-label="Xếp hạng">
-                #
-              </th>
-              <th scope="col" className="px-3 py-3 font-medium">
-                Sản phẩm
-              </th>
-              {showIdea && (
-                <th scope="col" className="px-3 py-3 font-medium">
-                  Ngách
-                </th>
-              )}
-              <th scope="col" className="px-3 py-3 font-medium">
-                {products.some((product) => product.traffic?.unit === "installs")
-                  ? "Truy cập / cài đặt"
-                  : "Lượt truy cập"}
-              </th>
-              <th scope="col" className="px-3 py-3 font-medium">
-                Revenue
-              </th>
-              <th scope="col" className="px-3 py-3 font-medium lg:min-w-48">
-                Chỉ số cửa hàng
-              </th>
-              <th scope="col" className="px-3 py-3 text-right font-medium">
-                Liên kết
-              </th>
+              <th scope="col" className="px-3 py-2 font-medium">Sản phẩm</th>
+              {showIdea && <th scope="col" className="px-3 py-2 font-medium">Ngách</th>}
+              <th scope="col" className="px-3 py-2 text-center font-medium lg:min-w-32 lg:whitespace-nowrap">{hasInstalls ? "Truy cập / cài đặt" : "Lượt truy cập"}</th>
+              <th scope="col" className="px-3 py-2 text-center font-medium">Revenue</th>
+              <th scope="col" className="px-3 py-2 font-medium">Cửa hàng</th>
+              <th scope="col" className="px-3 py-2 text-right font-medium lg:w-[15rem]">Thao tác</th>
             </tr>
           </thead>
-          <tbody role="rowgroup" className="grid gap-3 md:table-row-group">
-            {products.map((p, index) => (
+          <tbody role="rowgroup" className={`grid gap-3 ${isTable ? "md:grid-cols-2 lg:table-row-group" : "sm:grid-cols-2"}`}>
+            {products.map((p) => (
               <tr
                 role="row"
+                id={`san-pham-${p.slug}`}
                 key={p.slug}
-                className="relative grid min-w-0 grid-cols-2 gap-3 rounded-xl border border-border bg-card p-4 transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] md:static md:table-row md:rounded-none md:border-0 md:border-b md:bg-transparent md:p-0 md:last:border-b-0 md:hover:bg-hover"
+                className={`grid min-w-0 scroll-mt-40 grid-cols-2 content-start gap-x-3 gap-y-2 rounded-xl border border-border bg-card p-3 ${isTable ? "lg:table-row lg:rounded-none lg:border-x-0 lg:border-t-0 lg:bg-transparent lg:p-0 lg:last:border-b-0 lg:hover:bg-hover" : ""}`}
               >
-                <td
-                  role="cell"
-                  className="absolute right-4 top-4 min-w-6 text-center tabular-nums md:static md:px-3 md:py-3.5"
-                >
-                  <span className="sr-only">Hạng {index + 1}</span>
-                  <span
-                    aria-hidden="true"
-                    className={`text-sm font-bold ${index < 3 ? "text-accent" : "text-muted"}`}
-                  >
-                    {index + 1}
-                  </span>
-                </td>
-                <td role="cell" className="col-span-2 min-w-0 pr-8 md:px-3 md:py-3.5">
-                  <div className="flex items-start gap-3">
-                    <ProductIcon src={p.iconPath} name={p.name} />
-                    <div className="min-w-0">
-                      <div className="flex flex-wrap items-baseline gap-x-2">
-                        <span className="text-base font-semibold text-foreground">{p.name}</span>
-                        <span className="text-sm text-muted">· {p.kind === "app" ? "App" : "SaaS"}</span>
+                <th role="rowheader" scope="row" className={`col-span-2 min-w-0 text-left font-normal ${cellPadding}`}>
+                  <ProductQuickViewButton product={p} className="group flex min-h-11 min-w-0 cursor-pointer items-center gap-2.5 rounded-md text-left focus-visible:outline-2 focus-visible:outline-accent">
+                    <ProductIcon src={p.iconPath} name={p.name} size={36} />
+                    <span className="min-w-0">
+                      <span className="flex flex-wrap items-baseline gap-x-2">
+                        <span className="text-[17px] font-bold leading-tight text-foreground group-hover:text-accent">{p.name}</span>
+                        <span className="text-sm text-muted">{p.kind === "app" ? "App" : "SaaS"}</span>
+                        <span className="whitespace-nowrap text-sm font-semibold text-accent underline-offset-4 group-hover:underline">Xem nhanh</span>
+                      </span>
+                      <span className="mt-0.5 block max-w-[38ch] text-sm leading-tight text-muted lg:line-clamp-1">{p.tagline}</span>
+                    </span>
+                  </ProductQuickViewButton>
+                </th>
+                {showIdea && (
+                  <td role="cell" className={`col-span-2 text-sm leading-tight text-muted ${cellPadding}`}>
+                    {"idea" in p && (
+                      <div className="flex items-center gap-x-2 gap-y-0.5 lg:flex-wrap xl:flex-nowrap">
+                        <Link href={`/y-tuong/${p.idea.slug}#san-pham-${p.slug}`} className="inline-flex min-h-9 items-center underline-offset-4 hover:text-accent hover:underline focus-visible:outline-2 focus-visible:outline-accent">
+                          {p.idea.title}
+                        </Link>
+                        {reportNiches.includes(p.idea.slug) && (
+                          <Link href={`/y-tuong/${p.idea.slug}/bao-cao`} aria-label={`Báo cáo thị trường ${p.idea.title}`} title="Báo cáo thị trường Việt Nam" className="inline-flex min-h-9 shrink-0 items-center whitespace-nowrap rounded-md px-1.5 text-sm font-semibold text-accent underline-offset-4 hover:bg-accent-soft hover:underline focus-visible:outline-2 focus-visible:outline-accent">
+                            Báo cáo
+                          </Link>
+                        )}
                       </div>
-                      <p className="mt-0.5 max-w-[28ch] text-sm leading-snug text-muted">{p.tagline}</p>
-                    </div>
-                  </div>
-                </td>
-                {showIdea && "idea" in p && (
-                  <td role="cell" className="col-span-2 text-sm text-muted md:px-3 md:py-3.5">
-                    <Link
-                      href={`/y-tuong/${p.idea.slug}`}
-                      className="transition-colors duration-200 hover:text-accent hover:underline hover:underline-offset-4"
-                    >
-                      {p.idea.title}
-                    </Link>
+                    )}
                   </td>
                 )}
-                <td role="cell" className="border-t border-border pt-3 tabular-nums md:border-0 md:px-3 md:py-3.5">
-                  <span aria-hidden="true" className="mb-1 block text-sm text-muted md:hidden">
-                    {p.traffic?.unit === "installs" ? "Lượt cài đặt" : "Lượt truy cập"}
-                  </span>
+                <td role="cell" className={metricCell}>
+                  <span aria-hidden="true" className={cardLabel}>{p.traffic?.unit === "installs" ? "Lượt cài đặt" : "Lượt truy cập"}</span>
                   <WebTraffic product={p} />
                 </td>
-                <td role="cell" className="border-t border-border pt-3 tabular-nums md:border-0 md:px-3 md:py-3.5">
-                  <span aria-hidden="true" className="mb-1 block text-sm text-muted md:hidden">
-                    Revenue
-                  </span>
-                  <PublishedRevenue product={p} />
+                <td role="cell" className={metricCell}>
+                  <span aria-hidden="true" className={cardLabel}>Revenue</span>
+                  <PublishedRevenue product={p} renderMore={(count) => <ProductQuickViewButton product={p} more={count} />} />
                 </td>
-                {p.storeUrls.appStore || p.storeUrls.googlePlay ? (
-                  <td role="cell" className="col-span-2 border-t border-border pt-3 md:border-0 md:px-3 md:py-3.5">
-                    <span className="mb-1 block font-medium md:hidden">Chỉ số cửa hàng</span>
-                    <StoreListings product={p} />
-                  </td>
-                ) : (
-                  <td role="cell" className="hidden text-muted md:table-cell md:px-3 md:py-3.5">—</td>
-                )}
-                <td role="cell" className="col-span-2 md:px-3 md:py-3.5">
-                  <div className="flex flex-wrap items-center justify-between gap-2 md:flex-col md:items-end">
-                    <VisitButton product={p} from={from} />
+                <td role="cell" className={`col-span-2 ${metricCell} ${p.storeUrls.appStore || p.storeUrls.googlePlay ? "" : isTable ? "sr-only lg:not-sr-only" : "sr-only"}`}>
+                  <span aria-hidden="true" className={cardLabel}>Cửa hàng</span>
+                  <StoreListings product={p} />
+                </td>
+                <td role="cell" className={`col-span-2 ${cellPadding}`}>
+                  <div className={`flex flex-wrap items-center gap-x-2 gap-y-1 ${isTable ? "lg:justify-end" : ""}`}>
+                    <VisitButton product={p} from={from} compact />
+                    {renderActions?.(p)}
                     {p.affiliateUrl && <span className="text-sm text-muted">Tiếp thị</span>}
                   </div>
                 </td>
@@ -125,6 +112,6 @@ export function ProductTable({
           </tbody>
         </table>
       </div>
-    </div>
+    </ProductQuickViewRoot>
   );
 }
