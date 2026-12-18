@@ -104,7 +104,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/czat.ai/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 9617,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 2026",
+          "sourceLabel": "Ước tính Untold Startups",
+          "sourceUrl": "https://untoldstartups.com/stories/czat-ai-michal-jaskolski-polish-chatgpt-366k-revenue"
+        }
+      ]
     },
     {
       "slug": "coralflavor",
@@ -127,7 +138,18 @@
       "country": "US",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/coralflavor.com/"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 3747,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 12/2026",
+          "sourceLabel": "Ước tính MRR Ideas",
+          "sourceUrl": "https://mrrideas.com/coralflavor"
+        }
+      ]
     },
     {
       "slug": "chatwith",
@@ -152,7 +174,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/chatwith.tools/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 3915,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính năm 2026",
+          "sourceLabel": "Ước tính ODDIG",
+          "sourceUrl": "https://oddig.com/reports/chatwith-revenue-teardown"
+        }
+      ]
     },
     {
       "slug": "coco",
@@ -175,7 +208,18 @@
       "country": "US",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/textcoco.com/"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 1556,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính năm 2026",
+          "sourceLabel": "Ước tính EarlyLore",
+          "sourceUrl": "https://earlylore.com/products/textcoco.com"
+        }
+      ]
     },
     {
       "slug": "bubblav",

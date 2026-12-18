@@ -232,7 +232,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/vsub.io/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 80000,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 12/2026",
+          "sourceLabel": "Ước tính SoloUnicorn Index",
+          "sourceUrl": "https://solounicornindex.com/c/vsub"
+        }
+      ]
     },
     {
       "slug": "saikyo-llc",
@@ -256,7 +267,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/clipster.gg/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 160000,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 2026",
+          "sourceLabel": "Ước tính Leapd Radar",
+          "sourceUrl": "https://leapdradar.com/"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-12-17"

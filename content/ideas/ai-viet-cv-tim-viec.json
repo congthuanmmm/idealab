@@ -71,7 +71,18 @@
       "country": "IN",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/heynatively.com/"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 7785,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 8/2026",
+          "sourceLabel": "Ước tính Ponicorn",
+          "sourceUrl": "https://ponicorn.com/startups/natively-ai"
+        }
+      ]
     },
     {
       "slug": "aarivi",
@@ -93,7 +104,18 @@
       "screenshots": [],
       "trafficReference": {
         "url": "https://www.similarweb.com/website/aarivi.com/"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 1453,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính cuối năm 2026",
+          "sourceLabel": "Ước tính Agent Money List",
+          "sourceUrl": "https://agentmoneylist.com/ranked/"
+        }
+      ]
     },
     {
       "slug": "resumax-ai",
@@ -159,7 +181,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/rezly.ai/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 800,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính hàng tháng (2026)",
+          "sourceLabel": "Ước tính Leapd Radar",
+          "sourceUrl": "https://leapdradar.com/rezly-ai"
+        }
+      ]
     },
     {
       "slug": "resumehog-com",
@@ -206,7 +239,18 @@
       "country": "SE",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/elev-ai.com/"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 146,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính năm 2026",
+          "sourceLabel": "Ước tính Agent Money List",
+          "sourceUrl": "https://agentmoneylist.com/e/elevate-ai/"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-12-17"

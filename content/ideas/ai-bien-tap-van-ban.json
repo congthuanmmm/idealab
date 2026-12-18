@@ -59,7 +59,18 @@
         "url": "https://www.similarweb.com/website/humanizeaitext.ai/",
         "month": "2026-11"
       },
-      "iconPath": "/icons/humanize-ai-text.png"
+      "iconPath": "/icons/humanize-ai-text.png",
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 31304,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 2026",
+          "sourceLabel": "Ước tính MRR Ideas",
+          "sourceUrl": "https://mrrideas.com/ae-intelligence"
+        }
+      ]
     }
   ]
 }

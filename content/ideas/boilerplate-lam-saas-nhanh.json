@@ -102,7 +102,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/mksaas.com/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 850,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 2026",
+          "sourceLabel": "Ước tính MRRTrack",
+          "sourceUrl": "https://mrrtrack.com/startup/mksaas"
+        }
+      ]
     },
     {
       "slug": "native-templates",
@@ -124,7 +135,18 @@
       "screenshots": [],
       "trafficReference": {
         "url": "https://www.similarweb.com/website/native-templates.com/"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 51387,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính 12 tháng gần nhất",
+          "sourceLabel": "Ước tính BizAcquir",
+          "sourceUrl": "https://bizacquir.com/listing/native-templates"
+        }
+      ]
     },
     {
       "slug": "supastack",
@@ -139,7 +161,18 @@
       "country": "CA",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/supastack.dev/"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 266,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 12/2026",
+          "sourceLabel": "Ước tính SoloUnicorn Index",
+          "sourceUrl": "https://solounicornindex.com/@noah_z_zhang"
+        }
+      ]
     },
     {
       "slug": "nativelaunch",
@@ -162,7 +195,18 @@
       "country": "KZ",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/nativelaunch.dev/"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 354,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính 30 ngày gần nhất",
+          "sourceLabel": "Ước tính iFlow Hub",
+          "sourceUrl": "https://iflow.bot/hub/apps/nativelaunch"
+        }
+      ]
     },
     {
       "slug": "launchrepo",
@@ -186,7 +230,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/launchrepo.dev/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 6100,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 10/2026",
+          "sourceLabel": "Ước tính Agent Money List",
+          "sourceUrl": "https://agentmoneylist.com/e/launchrepo/"
+        }
+      ]
     },
     {
       "slug": "shadcnblocks",

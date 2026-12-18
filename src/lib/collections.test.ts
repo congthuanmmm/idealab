@@ -25,7 +25,7 @@ describe("SEO/GEO collections", () => {
     const revenue = getCollection("saas-app-co-revenue-cong-bo");
     expect(revenue?.mode).toBe("products");
     if (revenue?.mode === "products") {
-      expect(revenue.products).toHaveLength(25);
+      expect(revenue.products).toHaveLength(51);
     }
   });
 });

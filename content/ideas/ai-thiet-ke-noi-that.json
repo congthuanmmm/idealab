@@ -65,12 +65,23 @@
       "country": "GB",
       "storeMetrics": {
         "ios": {
-          "stars": 4.0,
+          "stars": 4,
           "ratingCountDisplay": "4",
           "country": "US",
           "observedAt": "2026-12-14"
         }
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 8385,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 11/2026",
+          "sourceLabel": "Ước tính ODDIG",
+          "sourceUrl": "https://oddig.com/reports/house-goals-revenue-8385-in-november-down-59-from-peak-600000-ask/"
+        }
+      ]
     },
     {
       "slug": "ai-kitchendesign",
@@ -92,7 +103,18 @@
       "screenshots": [],
       "trafficReference": {
         "url": "https://www.similarweb.com/website/kitchendesign.io/"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 1870,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 2026",
+          "sourceLabel": "Ước tính Talk Shop",
+          "sourceUrl": "https://www.letstalkshop.com/marketplace/cb66074"
+        }
+      ]
     },
     {
       "slug": "moodboardly",
@@ -116,7 +138,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/myroomdesigner.ai/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 2184,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 2026",
+          "sourceLabel": "Ước tính Untold Startups",
+          "sourceUrl": "https://untoldstartups.com/startups/moodboardly"
+        }
+      ]
     },
     {
       "slug": "instantinterior-ai",
@@ -140,7 +173,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/instantinteriorai.com/",
         "month": "2026-11"
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 597,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính 30 ngày gần nhất (2026)",
+          "sourceLabel": "Ước tính iFlow Hub",
+          "sourceUrl": "https://iflow.bot/"
+        }
+      ]
     },
     {
       "slug": "decoratly",
@@ -185,7 +229,18 @@
           "country": "VN",
           "observedAt": "2026-12-14"
         }
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 244,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính 30 ngày gần nhất (2026)",
+          "sourceLabel": "Ước tính iFlow Hub",
+          "sourceUrl": "https://hub.iflow.bot/apps/ai-interior-design-homeaura"
+        }
+      ]
     }
   ],
   "updatedAt": "2026-12-17"

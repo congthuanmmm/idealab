@@ -80,7 +80,18 @@
           "observedAt": "2026-12-14",
           "sourceAge": "khoảng 2 tuần trước"
         }
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 3281,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 11/2026",
+          "sourceLabel": "Ước tính MRRTrack",
+          "sourceUrl": "https://mrrtrack.com/saas/indilingo.ai"
+        }
+      ]
     },
     {
       "slug": "hsklord",
@@ -119,12 +130,23 @@
       "screenshots": [],
       "storeMetrics": {
         "ios": {
-          "stars": 5.0,
+          "stars": 5,
           "ratingCountDisplay": "2",
           "country": "VN",
           "observedAt": "2026-12-14"
         }
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 1210,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính năm 2026",
+          "sourceLabel": "Ước tính WhatsTheApp",
+          "sourceUrl": "https://www.whatsthe.app/com.recepsienen.goldlist-method"
+        }
+      ]
     },
     {
       "slug": "language-learning-lingobot",
@@ -175,7 +197,18 @@
           "downloadTier": "100+",
           "observedAt": "2026-12-14"
         }
-      }
+      },
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 69,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 2026",
+          "sourceLabel": "Ước tính WhatsTheApp",
+          "sourceUrl": "https://www.whatsthe.app"
+        }
+      ]
     },
     {
       "slug": "brill",

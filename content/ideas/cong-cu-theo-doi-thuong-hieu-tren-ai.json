@@ -50,7 +50,18 @@
         "url": "https://www.similarweb.com/website/rankprompt.com/",
         "month": "2026-11"
       },
-      "iconPath": "/icons/rank-prompt.png"
+      "iconPath": "/icons/rank-prompt.png",
+      "revenueObservations": [
+        {
+          "kind": "revenue",
+          "amount": 55198,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 2026",
+          "sourceLabel": "Ước tính MRR Ideas",
+          "sourceUrl": "https://mrrideas.com/product/rank-prompt"
+        }
+      ]
     },
     {
       "slug": "era-ai",
@@ -62,7 +73,18 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/tryera.ai/"
       },
-      "iconPath": "/icons/era-ai.png"
+      "iconPath": "/icons/era-ai.png",
+      "revenueObservations": [
+        {
+          "kind": "mrr",
+          "amount": 7221,
+          "currency": "USD",
+          "qualifier": "approximate",
+          "periodLabel": "Ước tính tháng 2026",
+          "sourceLabel": "Ước tính MRRTrack",
+          "sourceUrl": "https://mrrtrack.com/saas/tryera.ai"
+        }
+      ]
     },
     {
       "slug": "promptmonitor-ai-visibility-geo-tracker",
