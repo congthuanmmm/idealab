@@ -52,6 +52,15 @@
   "products": [
     {
       "slug": "postiz",
+      "traffic": {
+        "value": 520190,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/postiz-com",
+        "fetchedAt": "2026-12-14"
+      },
       "name": "Postiz",
       "tagline": "Tự động lên lịch và đăng bài mạng xã hội với AI",
       "kind": "saas",
@@ -92,6 +101,14 @@
     },
     {
       "slug": "post-bridge",
+      "traffic": {
+        "value": 105470,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/post-bridge.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Post Bridge",
       "tagline": "Đăng nội dung cùng lúc trên nhiều mạng xã hội nhanh chóng",
       "kind": "saas",
@@ -124,6 +141,14 @@
     },
     {
       "slug": "podawaa",
+      "traffic": {
+        "value": 41696,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/podawaa.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Podawaa",
       "tagline": "Tăng tương tác và tiếp cận bài đăng LinkedIn bằng AI",
       "kind": "saas",
@@ -150,6 +175,15 @@
     },
     {
       "slug": "liinks",
+      "traffic": {
+        "value": 303850,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/liinks-co",
+        "fetchedAt": "2026-12-14"
+      },
       "name": "Liinks",
       "tagline": "Tạo link bio chuyên nghiệp, liên kết nội dung và mạng xã hội",
       "kind": "saas",
@@ -177,6 +211,15 @@
     },
     {
       "slug": "vsub",
+      "traffic": {
+        "value": 100280,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/vsub-io",
+        "fetchedAt": "2026-12-14"
+      },
       "name": "Vsub",
       "tagline": "Chuyển lời dẫn thành video không cần xuất hiện gương mặt tự động",
       "kind": "saas",
@@ -193,6 +236,14 @@
     },
     {
       "slug": "saikyo-llc",
+      "traffic": {
+        "value": 268564,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/clipster.gg/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Clipster",
       "tagline": "Nền tảng kết nối nhãn hàng với influencer và quản lý chiến dịch",
       "kind": "saas",

@@ -36,6 +36,15 @@
   "products": [
     {
       "slug": "mindtrip",
+      "traffic": {
+        "value": 2160000,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/mindtrip.ai/overview/",
+        "fetchedAt": "2026-12-03"
+      },
       "name": "Mindtrip",
       "tagline": "Lập lịch du lịch bằng AI theo sở thích và bản đồ",
       "kind": "saas",

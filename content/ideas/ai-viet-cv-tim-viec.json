@@ -52,6 +52,14 @@
   "products": [
     {
       "slug": "natively-ai",
+      "traffic": {
+        "value": 8868,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/heynatively.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Natively AI",
       "tagline": "AI đồng hành phỏng vấn, ghi chú và trả lời câu hỏi cuộc gọi thời gian thực",
       "kind": "saas",
@@ -67,6 +75,14 @@
     },
     {
       "slug": "aarivi",
+      "traffic": {
+        "value": 164935,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/aarivi.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Aarivi",
       "tagline": "Tìm việc tự động, gửi email nguội đến nhà sáng lập và theo dõi ứng tuyển",
       "kind": "saas",
@@ -81,6 +97,14 @@
     },
     {
       "slug": "resumax-ai",
+      "traffic": {
+        "value": 35712,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/resumax.ai/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "ResuMax AI",
       "tagline": "Nền tảng AI giúp tạo và tối ưu CV kỹ thuật, luyện phỏng vấn, đàm phán lương",
       "kind": "saas",
@@ -115,6 +139,14 @@
     },
     {
       "slug": "rezly-ai",
+      "traffic": {
+        "value": 41634,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/rezly.ai/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Rezly AI",
       "tagline": "Xây dựng CV chuyên nghiệp, thân thiện ATS, nhanh và miễn phí",
       "kind": "saas",
@@ -131,6 +163,14 @@
     },
     {
       "slug": "resumehog-com",
+      "traffic": {
+        "value": 8429,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/resumehog.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "ResumeHog",
       "tagline": "Tùy chỉnh CV phù hợp từng công việc chỉ với một cú nhấp chuột",
       "kind": "saas",
@@ -147,6 +187,14 @@
     },
     {
       "slug": "elevate-ai",
+      "traffic": {
+        "value": 536,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/elev-ai.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Elevate AI",
       "tagline": "Tạo hồ sơ và thư xin việc chuẩn chỉ trong 60 giây, luyện phỏng vấn AI",
       "kind": "saas",

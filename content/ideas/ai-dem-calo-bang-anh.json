@@ -52,6 +52,14 @@
   "products": [
     {
       "slug": "trackai",
+      "traffic": {
+        "value": 10980,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/trackai.app/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "TrackAI",
       "tagline": "Chụp ảnh bữa ăn, tính calo và dinh dưỡng nhanh, dễ dàng.",
       "kind": "app",
@@ -139,6 +147,14 @@
     },
     {
       "slug": "mahlzait",
+      "traffic": {
+        "value": 5485,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/mahlzait.de/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Mahlzait",
       "tagline": "Ghi lại bữa ăn qua ảnh, video, barcode với dữ liệu dinh dưỡng minh bạch.",
       "kind": "app",
@@ -221,6 +237,14 @@
     },
     {
       "slug": "chefgpt",
+      "traffic": {
+        "value": 30512,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/chefgpt.xyz/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "ChefGPT",
       "tagline": "Giúp theo dõi calo và tạo kế hoạch ăn uống tự động, từ nguyên liệu đến món ăn.",
       "kind": "app",

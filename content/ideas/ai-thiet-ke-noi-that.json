@@ -74,6 +74,14 @@
     },
     {
       "slug": "ai-kitchendesign",
+      "traffic": {
+        "value": 7153,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/kitchendesign.io/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "KitchenDesign",
       "tagline": "Thiết kế lại phòng, không gian hoặc sân ngoài trời từ ảnh với AI",
       "kind": "saas",
@@ -88,6 +96,14 @@
     },
     {
       "slug": "moodboardly",
+      "traffic": {
+        "value": 11774,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/myroomdesigner.ai/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "MoodBoardly",
       "tagline": "Tạo bảng ý tưởng kết hợp thiết kế phòng bằng AI và staging ảo",
       "kind": "saas",
@@ -104,6 +120,14 @@
     },
     {
       "slug": "instantinterior-ai",
+      "traffic": {
+        "value": 9985,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/instantinteriorai.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "InstantInterior AI",
       "tagline": "Biến ảnh phòng thành thiết kế nội thất thanh lịch bằng AI",
       "kind": "saas",
@@ -120,6 +144,14 @@
     },
     {
       "slug": "decoratly",
+      "traffic": {
+        "value": 26499,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/decoratly.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Decoratly",
       "tagline": "Thiết kế lại phòng thực tế với nhiều phong cách mới photorealistic",
       "kind": "saas",

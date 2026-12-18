@@ -35,6 +35,15 @@
   "products": [
     {
       "slug": "datafast",
+      "traffic": {
+        "value": 176500,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/datafa.st/",
+        "fetchedAt": "2026-12-14"
+      },
       "name": "DataFast",
       "tagline": "Phân tích website và nối nguồn truy cập với doanh thu",
       "kind": "saas",

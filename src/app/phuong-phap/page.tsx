@@ -14,7 +14,7 @@ const ITEMS: [string, string][] = [
   ],
   [
     "Lượt truy cập website",
-    "Cột lượt truy cập hiển thị số lượt vào website và kỳ đo khi xác định được. Đường dẫn nguồn đi kèm số liệu để đối chiếu. Sản phẩm chưa có số để hiển thị được ghi là Chưa có số liệu.",
+    "Cột lượt truy cập hiển thị số liệu website ước tính từ nguồn bên thứ ba. Mở Xem nhanh để đối chiếu nguồn và ngày ghi nhận. Số chưa xác định được tháng đo được ghi là Chưa rõ kỳ đo. Dấu gạch ngang nghĩa là chưa có số liệu.",
   ],
   [
     "Doanh thu công bố",

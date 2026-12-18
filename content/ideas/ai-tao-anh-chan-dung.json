@@ -65,6 +65,14 @@
     },
     {
       "slug": "ai-suitup",
+      "traffic": {
+        "value": 12122,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/aisuitup.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "AI SuitUp",
       "tagline": "Biến selfie thành ảnh chân dung chuyên nghiệp dành cho LinkedIn",
       "kind": "saas",
@@ -81,6 +89,14 @@
     },
     {
       "slug": "looktara",
+      "traffic": {
+        "value": 8219,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/looktara.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Looktara",
       "tagline": "Nhiếp ảnh gia AI cá nhân, tạo ảnh chân dung và truyền thông đa năng",
       "kind": "saas",
@@ -97,6 +113,14 @@
     },
     {
       "slug": "aiselfi-es",
+      "traffic": {
+        "value": 16178,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/aiselfi.es/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "aiselfi.es",
       "tagline": "Tải selfie lên, nhận ảnh chụp chuyên nghiệp trong vài phút",
       "kind": "saas",

@@ -18,7 +18,6 @@ describe("content", () => {
     for (const product of products) {
       expect(JSON.stringify(product), product.slug).not.toMatch(/trustmrr/i);
       expect(product.revenueAllTime, product.slug).toBeUndefined();
-      expect(product.traffic, product.slug).toBeUndefined();
       expect(product.iconPath, product.slug).toBeTruthy();
       expect(existsSync(`public${product.iconPath}`), product.slug).toBe(true);
     }
@@ -36,6 +35,21 @@ describe("content", () => {
       { kind: "revenue", amount: 30000, currency: "EUR" },
     ]);
     expect(getProduct("nutria-9e3eaa")).toMatchObject({ name: "Calyra", developer: "Nutria SAS" });
+  });
+  it("publishes sourced web traffic with explicit coverage and measurement periods", () => {
+    const products = listProducts();
+    const traffic = products.flatMap((product) => product.traffic ? [product.traffic] : []);
+    expect(traffic).toHaveLength(47);
+    expect(traffic.filter((item) => item.measuredMonth)).toHaveLength(14);
+    expect(products.filter((product) => monthlyVisits(product) !== null)).toHaveLength(14);
+    for (const item of traffic) {
+      expect(item.unit).toBe("visits");
+      expect(item.value).toBeGreaterThan(0);
+      expect(item.sourceUrl).toMatch(/^https:\/\//);
+      expect(item.period).toBe(item.measuredMonth ? "month" : "unknown");
+    }
+    expect(getProduct("datafast")?.traffic).toMatchObject({ value: 176500, measuredMonth: "2026-11" });
+    expect(getProduct("trackai")?.traffic).toMatchObject({ value: 10980, period: "unknown" });
   });
   it("provides sourced feature descriptions without replacement characters for every product", () => {
     for (const { slug } of listProducts()) {

@@ -37,6 +37,15 @@
   "products": [
     {
       "slug": "poppy-ai",
+      "traffic": {
+        "value": 204020,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/getpoppy-ai",
+        "fetchedAt": "2026-12-03"
+      },
       "name": "Poppy AI",
       "tagline": "Phân tích nội dung tham chiếu và viết kịch bản trên bảng trực quan",
       "kind": "saas",
@@ -56,6 +65,15 @@
     },
     {
       "slug": "arcads",
+      "traffic": {
+        "value": 728600,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/arcads.ai/overview/",
+        "fetchedAt": "2026-12-03"
+      },
       "name": "Arcads",
       "tagline": "Tạo video quảng cáo UGC bằng avatar AI",
       "kind": "saas",
@@ -85,6 +103,15 @@
     },
     {
       "slug": "topview",
+      "traffic": {
+        "value": 2460000,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/topview.ai/overview/",
+        "fetchedAt": "2026-12-03"
+      },
       "name": "Topview",
       "tagline": "Biến ảnh hoặc link sản phẩm thành video quảng cáo",
       "kind": "saas",
@@ -104,6 +131,15 @@
     },
     {
       "slug": "joggai",
+      "traffic": {
+        "value": 200340,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/jogg-ai",
+        "fetchedAt": "2026-12-14"
+      },
       "name": "JoggAI",
       "tagline": "Tạo video giới thiệu sản phẩm với avatar đọc lời thoại",
       "kind": "saas",
@@ -123,6 +159,15 @@
     },
     {
       "slug": "crayo",
+      "traffic": {
+        "value": 335030,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/crayo.ai/overview/",
+        "fetchedAt": "2026-12-03"
+      },
       "name": "Crayo",
       "tagline": "Tạo video ngắn có giọng đọc và phụ đề từ kịch bản",
       "kind": "saas",

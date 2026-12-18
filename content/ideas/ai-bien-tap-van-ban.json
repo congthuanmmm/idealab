@@ -35,6 +35,15 @@
   "products": [
     {
       "slug": "humanize-ai-text",
+      "traffic": {
+        "value": 388580,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/humanizeaitext-ai",
+        "fetchedAt": "2026-12-07"
+      },
       "name": "Humanize AI Text",
       "tagline": "Viết lại đoạn văn để giọng điệu tự nhiên và dễ đọc hơn",
       "kind": "saas",

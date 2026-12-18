@@ -50,6 +50,14 @@
   "products": [
     {
       "slug": "chatdash-llc",
+      "traffic": {
+        "value": 13173,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/chat-dash.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "ChatDash",
       "tagline": "Bảng điều khiển AI chatbot thương hiệu riêng cho agency quản lý tri thức khách hàng.",
       "kind": "saas",
@@ -76,6 +84,14 @@
     },
     {
       "slug": "czat-ai",
+      "traffic": {
+        "value": 31720,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/czat.ai/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Czat.ai",
       "tagline": "Chatbot AI tiếng Ba Lan đa năng trả trước hoặc đăng ký theo gói.",
       "kind": "saas",
@@ -92,6 +108,14 @@
     },
     {
       "slug": "coralflavor",
+      "traffic": {
+        "value": 93008,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/coralflavor.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Coralflavor",
       "tagline": "Chatbot AI riêng tư, mã hóa đầu cuối, ưu tiên tự do thông tin và không thiên kiến.",
       "kind": "saas",
@@ -107,6 +131,15 @@
     },
     {
       "slug": "chatwith",
+      "traffic": {
+        "value": 26260,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/chatwith-tools",
+        "fetchedAt": "2026-12-14"
+      },
       "name": "Chatwith",
       "tagline": "Chatbot AI tuỳ chỉnh trên website, tích hợp 6000+ ứng dụng, không cần code.",
       "kind": "saas",
@@ -123,6 +156,14 @@
     },
     {
       "slug": "coco",
+      "traffic": {
+        "value": 2174,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/textcoco.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Coco",
       "tagline": "Trợ lý chatbot cá nhân trên WhatsApp và Telegram hỗ trợ nhắc việc và ghi chú.",
       "kind": "app",
@@ -138,6 +179,14 @@
     },
     {
       "slug": "bubblav",
+      "traffic": {
+        "value": 481,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/bubblav.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "BubblaV",
       "tagline": "Trợ lý AI hỗ trợ khách hàng đa kênh, chatbot website và soạn câu trả lời tự động cho đội ngũ.",
       "kind": "saas",

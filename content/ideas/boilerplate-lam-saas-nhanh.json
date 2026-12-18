@@ -50,6 +50,14 @@
   "products": [
     {
       "slug": "shipfast",
+      "traffic": {
+        "value": 42400,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/shipfa.st/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "ShipFast",
       "tagline": "Boilerplate NextJS giúp ra mắt startup trong vài ngày nhanh chóng",
       "kind": "saas",
@@ -74,6 +82,14 @@
     },
     {
       "slug": "mksaas",
+      "traffic": {
+        "value": 5386,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/mksaas.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "MkSaaS",
       "tagline": "Boilerplate Next.js đầy đủ cho SaaS AI, tích hợp auth, thanh toán, i18n...",
       "kind": "saas",
@@ -90,6 +106,14 @@
     },
     {
       "slug": "native-templates",
+      "traffic": {
+        "value": 3682,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/native-templates.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Native Templates",
       "tagline": "Bộ template React Native production-ready cho app iOS/Android đa dạng",
       "kind": "app",
@@ -119,6 +143,14 @@
     },
     {
       "slug": "nativelaunch",
+      "traffic": {
+        "value": 2280,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/nativelaunch.dev/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Nativelaunch",
       "tagline": "Starter kit React Native + Expo giúp dev build app nhanh với nhiều tính năng",
       "kind": "app",
@@ -134,6 +166,14 @@
     },
     {
       "slug": "launchrepo",
+      "traffic": {
+        "value": 5941,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/launchrepo.dev/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "LaunchRepo",
       "tagline": "Boilerplate AI agent tự động submit SaaS lên 220+ thư mục launch sản phẩm",
       "kind": "saas",
@@ -150,6 +190,15 @@
     },
     {
       "slug": "shadcnblocks",
+      "traffic": {
+        "value": 124690,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Vaneform",
+        "sourceUrl": "https://vaneform.com/e/shadcnblocks-com",
+        "fetchedAt": "2026-12-14"
+      },
       "name": "Shadcnblocks",
       "tagline": "Thư viện khối giao diện React và Tailwind có thể xem trước và cài vào dự án",
       "kind": "saas",

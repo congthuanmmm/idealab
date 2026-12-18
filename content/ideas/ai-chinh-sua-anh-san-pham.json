@@ -35,6 +35,15 @@
   "products": [
     {
       "slug": "dzine",
+      "traffic": {
+        "value": 837960,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-10",
+        "source": "Semrush",
+        "sourceUrl": "https://www.semrush.com/website/dzine.ai/overview/",
+        "fetchedAt": "2026-12-07"
+      },
       "name": "Dzine",
       "tagline": "Trình chỉnh ảnh AI cho phép khoanh vùng và sửa chi tiết",
       "kind": "saas",

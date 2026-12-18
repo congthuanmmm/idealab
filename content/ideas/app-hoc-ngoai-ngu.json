@@ -51,6 +51,14 @@
   "products": [
     {
       "slug": "indilingo",
+      "traffic": {
+        "value": 57469,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/indilingo.ai/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Indilingo",
       "tagline": "Học 39+ ngôn ngữ với AI luyện nói, bài học cấu trúc và phản hồi cá nhân",
       "kind": "app",
@@ -76,6 +84,14 @@
     },
     {
       "slug": "hsklord",
+      "traffic": {
+        "value": 80097,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/hsklord.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "HSKLord",
       "tagline": "Flashcards giúp nhớ từ vựng HSK tiếng Trung hiệu quả bằng lặp lại cách quãng",
       "kind": "saas",
@@ -125,6 +141,14 @@
     },
     {
       "slug": "verbpal",
+      "traffic": {
+        "value": 9052,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/verbpal.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Verbpal",
       "tagline": "Học chia động từ qua lặp lại cách quãng khoa học, làm như trò chơi",
       "kind": "app",
@@ -155,6 +179,14 @@
     },
     {
       "slug": "brill",
+      "traffic": {
+        "value": 212,
+        "unit": "visits",
+        "period": "unknown",
+        "source": "Similarweb",
+        "sourceUrl": "https://www.similarweb.com/website/brillapp.com/",
+        "fetchedAt": "2026-11-30"
+      },
       "name": "Brill",
       "tagline": "Học từ mới mỗi ngày qua màn hình chính, hỗ trợ 37 ngôn ngữ",
       "kind": "saas",
