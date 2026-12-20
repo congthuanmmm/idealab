@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-20",
   "slug": "ai-tao-video-ngan",
   "title": "AI tạo video ngắn",
   "tagline": "Từ video tham chiếu, kịch bản hoặc ảnh sản phẩm đến clip ngắn cho mạng xã hội.",
@@ -166,18 +166,7 @@
         "url": "https://www.similarweb.com/website/jogg.ai/",
         "month": "2026-11"
       },
-      "iconPath": "/icons/joggai.png",
-      "revenueObservations": [
-        {
-          "kind": "arr",
-          "amount": 770000,
-          "currency": "USD",
-          "qualifier": "approximate",
-          "periodLabel": "Cuối 2025",
-          "sourceLabel": "GetLatka",
-          "sourceUrl": "https://getlatka.com/companies/joggai-avatarx"
-        }
-      ]
+      "iconPath": "/icons/joggai.png"
     },
     {
       "slug": "crayo",

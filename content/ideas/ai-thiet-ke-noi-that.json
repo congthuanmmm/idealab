@@ -70,18 +70,7 @@
           "country": "US",
           "observedAt": "2026-12-14"
         }
-      },
-      "revenueObservations": [
-        {
-          "kind": "revenue",
-          "amount": 8385,
-          "currency": "USD",
-          "qualifier": "approximate",
-          "periodLabel": "Ước tính tháng 11/2026",
-          "sourceLabel": "Ước tính ODDIG",
-          "sourceUrl": "https://oddig.com/reports/house-goals-revenue-8385-in-november-down-59-from-peak-600000-ask/"
-        }
-      ]
+      }
     },
     {
       "slug": "ai-kitchendesign",
@@ -243,5 +232,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-20"
 }

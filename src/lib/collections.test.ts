@@ -21,11 +21,13 @@ describe("SEO/GEO collections", () => {
     }
   });
 
-  it("includes all verified revenue products in the revenue ranking", () => {
+  it("omits the four removed observations from public revenue rankings", () => {
     const revenue = getCollection("saas-app-co-revenue-cong-bo");
     expect(revenue?.mode).toBe("products");
     if (revenue?.mode === "products") {
-      expect(revenue.products).toHaveLength(51);
+      expect(revenue.products).toHaveLength(47);
+      expect(revenue.products.map((p) => p.slug)).not.toContain("mindtrip");
+      expect(revenue.products.map((p) => p.slug)).not.toContain("joggai");
     }
   });
 });

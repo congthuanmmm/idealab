@@ -4,6 +4,21 @@ type Evidence = readonly [sourceUrl: string, ...features: SourcedFeature[]];
 // Mỗi dòng tóm tắt mô tả của nhà phát triển trên URL đi kèm.
 const checkedAt = "2026-12-02";
 const evidence: Readonly<Record<string, Evidence>> = {
+  youform: [
+    "https://youform.com/",
+    "Tạo form từng câu, cho nhúng lên website hoặc chia sẻ qua liên kết.",
+    "Đặt điều kiện để dẫn người điền tới câu hỏi phù hợp với lựa chọn trước đó.",
+  ],
+  "napkin-ai": [
+    "https://www.napkin.ai/",
+    "Chuyển một đoạn văn thành biểu đồ hoặc hình minh họa để chọn và chỉnh sửa.",
+    "Xuất hình ra định dạng phù hợp để dùng trong slide hoặc tài liệu.",
+  ],
+  wanderboat: [
+    "https://www.prnewswire.com/news-releases/wanderboat-launches-the-ultimate-ai-travel-companion-302216693.html",
+    "Tìm nhà hàng, điểm tham quan và sự kiện theo sở thích và điểm đến.",
+    "Lên lịch trình cá nhân dựa trên những gợi ý tìm được.",
+  ],
   shadcnblocks: [
     "https://www.shadcnblocks.com/",
     ["https://www.producthunt.com/products/shadcnblocks-2", "Xem và chọn các khối giao diện đáp ứng cho React, Tailwind và shadcn/ui."],
@@ -401,7 +416,8 @@ export type ProductBrief = {
 export function getProductBrief(slug: string): ProductBrief | null {
   if (!Object.hasOwn(evidence, slug)) return null;
   const [sourceUrl, ...features] = evidence[slug];
-  return { checkedAt, features: features.map((feature) => (
+  const checked = ["youform", "napkin-ai", "wanderboat"].includes(slug) ? "2026-12-20" : checkedAt;
+  return { checkedAt: checked, features: features.map((feature) => (
     typeof feature === "string"
       ? { text: feature, sourceUrl }
       : { text: feature[1], sourceUrl: feature[0] }

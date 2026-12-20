@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-20",
   "slug": "ai-lap-lich-du-lich",
   "title": "AI lập lịch du lịch",
   "tagline": "Gợi ý lịch trình theo sở thích, kèm bản đồ và link đặt dịch vụ.",
@@ -60,18 +60,20 @@
         "url": "https://www.similarweb.com/website/mindtrip.ai/",
         "month": "2026-11"
       },
-      "iconPath": "/icons/mindtrip.png",
-      "revenueObservations": [
-        {
-          "kind": "revenue",
-          "amount": 3600000,
-          "currency": "USD",
-          "qualifier": "approximate",
-          "periodLabel": "Ước tính năm · Tháng 6/2025",
-          "sourceLabel": "GetLatka",
-          "sourceUrl": "https://getlatka.com/companies/mindtrip"
-        }
-      ]
+      "iconPath": "/icons/mindtrip.png"
+    },
+    {
+      "slug": "wanderboat",
+      "name": "Wanderboat",
+      "tagline": "Gợi ý điểm ăn, chơi và xếp thành lịch trình du lịch theo sở thích.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://wanderboat.ai/",
+      "trafficReference": {
+        "url": "https://vaneform.com/e/wanderboat-ai",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/wanderboat.svg"
     }
   ]
 }

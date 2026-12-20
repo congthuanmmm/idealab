@@ -1,0 +1,50 @@
+{
+  "slug": "tao-bieu-mau-tuong-tac",
+  "status": "published",
+  "title": "Tạo biểu mẫu tương tác",
+  "tagline": "Tạo form từng câu, gửi link cho khách và xem phản hồi ở một chỗ.",
+  "emoji": "📝",
+  "color": "blue",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 3,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "high",
+  "sections": {
+    "idea": "Bắt đầu với form nhận brief cho freelancer: tên, dịch vụ cần làm, ngân sách và hạn bàn giao. Cho đổi thứ tự câu hỏi, gửi link và xuất CSV. Chưa cần chữ ký, thanh toán hay hàng chục tích hợp. Form công khai cần giới hạn lượt gửi để chống spam.",
+    "audience": "Freelancer và đội dịch vụ muốn thu đủ thông tin trước cuộc gọi đầu tiên. Giá trị nằm ở việc bớt nhắn hỏi lại, không phải thêm thật nhiều loại câu hỏi.",
+    "retention": "Khách quay lại để sao chép một mẫu cho dự án mới và xem phản hồi. Làm tốt thông báo có phản hồi và cho lưu mẫu trước khi thêm tích hợp. Có thể thử gói trả phí theo số form hoặc số người cùng xử lý phản hồi."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "tạo biểu mẫu tương tác",
+      "conversational form builder",
+      "form nhận brief khách hàng"
+    ]
+  },
+  "products": [
+    {
+      "slug": "youform",
+      "name": "Youform",
+      "tagline": "Tạo biểu mẫu theo từng câu hỏi, gắn lên web và quản lý câu trả lời.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://youform.com/",
+      "trafficReference": {
+        "url": "https://vaneform.com/e/youform-com",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/youform.svg"
+    }
+  ],
+  "updatedAt": "2026-12-20"
+}
