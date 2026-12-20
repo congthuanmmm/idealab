@@ -1,0 +1,49 @@
+{
+  "slug": "tao-so-do-tu-van-ban",
+  "status": "published",
+  "title": "Tạo sơ đồ từ văn bản",
+  "tagline": "Biến một đoạn giải thích thành sơ đồ để chèn vào slide hoặc tài liệu.",
+  "emoji": "🧩",
+  "color": "purple",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 4
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "Chọn một ngách hẹp như sơ đồ quy trình cho người viết hướng dẫn. Người dùng dán đoạn mô tả, sửa tên từng bước rồi tải ảnh. Bản đầu chỉ cần ba mẫu sơ đồ và cho xem trước. Giữ phần chữ chỉnh sửa được thay vì khóa cứng vào ảnh.",
+    "audience": "Người làm slide đào tạo, quản lý viết quy trình và creator cần hình minh họa. Thử với tài liệu thật của một nhóm: sơ đồ có giữ đúng thứ tự và điều kiện trong văn bản không?",
+    "retention": "Người dùng quay lại khi quy trình thay đổi hoặc cần nhiều sơ đồ cùng một kiểu. Có thể cho lưu mẫu màu và sửa lại từ bản cũ. Chỉ tính phí khi người dùng có nhu cầu lặp lại, không chỉ vì họ tạo thử một hình."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "tạo sơ đồ từ văn bản",
+      "text to process diagram",
+      "sơ đồ quy trình AI"
+    ]
+  },
+  "products": [
+    {
+      "slug": "napkin-ai",
+      "name": "Napkin AI",
+      "tagline": "Chuyển văn bản thành sơ đồ và hình minh họa có thể chỉnh sửa.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://www.napkin.ai/",
+      "trafficReference": {
+        "url": "https://vaneform.com/e/napkin-ai",
+        "month": "2026-11"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-20"
+}

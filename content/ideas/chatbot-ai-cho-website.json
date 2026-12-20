@@ -174,18 +174,7 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/chatwith.tools/",
         "month": "2026-11"
-      },
-      "revenueObservations": [
-        {
-          "kind": "mrr",
-          "amount": 3915,
-          "currency": "USD",
-          "qualifier": "approximate",
-          "periodLabel": "Ước tính năm 2026",
-          "sourceLabel": "Ước tính ODDIG",
-          "sourceUrl": "https://oddig.com/reports/chatwith-revenue-teardown"
-        }
-      ]
+      }
     },
     {
       "slug": "coco",
@@ -246,5 +235,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-20"
 }
