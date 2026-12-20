@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { GROUP_KEYS, entryHref, isGroup, loadGroup } from "./camnang";
+import fs from "node:fs";
+import path from "node:path";
+import { GROUP_KEYS, entryHref, isGroup, loadGroup, thumbSrc } from "./camnang";
 import { getIdea } from "./content";
 import catalog from "../../scripts/camnang-catalog.json";
 
@@ -23,6 +25,12 @@ describe("cẩm nang content", () => {
   });
   it("images live under /cam-nang-anh/", () => {
     for (const e of all) for (const i of [e.cover, ...e.sections.map((s) => s.image)]) if (i) expect(i.src.startsWith("/cam-nang-anh/")).toBe(true);
+  });
+  it("every cover has a thumbnail and every image file exists", () => {
+    for (const e of all) {
+      for (const i of [e.cover, ...e.sections.map((s) => s.image)]) if (i) expect(fs.existsSync(path.join("public", i.src)), i.src).toBe(true);
+      if (e.cover) expect(fs.existsSync(path.join("public", thumbSrc(e.cover.src))), e.cover.src).toBe(true);
+    }
   });
   it("isGroup rejects unknown groups", () => {
     expect(isGroup("thuat-ngu")).toBe(true);

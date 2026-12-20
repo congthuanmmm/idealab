@@ -59,6 +59,7 @@ export function entries(group: Group): Entry[] {
   return list;
 }
 
+export const thumbSrc = (src: string) => src.replace(/\.webp$/, "-thumb.webp");
 export const entry = (group: Group, slug: string) => entries(group).find((e) => e.slug === slug);
 export const allEntries = () => GROUP_KEYS.flatMap(entries);
 export const entryHref = (e: { group: Group; slug: string }) => `/cam-nang/${e.group}/${e.slug}`;

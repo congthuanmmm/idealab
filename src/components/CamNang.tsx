@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import { Header } from "@/components/Header";
 import { NicheSelector } from "@/components/NicheSelector";
 import { STEP_COUNT, stepAnchor, stepOfEntry } from "@/lib/bat-dau";
-import { GROUPS, entries, entry, entryHref, relatedEntries, type Group, type Img } from "@/lib/camnang";
+import { GROUPS, entries, entry, entryHref, relatedEntries, thumbSrc, type Group, type Img } from "@/lib/camnang";
 import { getIdea } from "@/lib/content";
 import { SITE_URL } from "@/lib/site";
 
@@ -27,7 +27,7 @@ export function Figure({ img, priority = false }: { img: Img; priority?: boolean
         width={img.width}
         height={img.height}
         priority={priority}
-        sizes="(max-width: 768px) 100vw, 768px"
+        unoptimized
         className="h-auto w-full rounded-xl border border-border bg-card dark:brightness-95"
       />
       {img.caption || img.credit ? (
@@ -337,11 +337,11 @@ export function EntryList({ items }: { items: ReturnType<typeof entries> }) {
           {e.cover ? (
             <div className="overflow-hidden border-b border-border bg-surface-subtle">
               <Image
-                src={e.cover.src}
+                src={thumbSrc(e.cover.src)}
                 alt={e.cover.alt}
                 width={e.cover.width}
                 height={e.cover.height}
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 340px"
+                unoptimized
                 className="aspect-[16/9] w-full object-cover transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.02] dark:brightness-95"
               />
             </div>
