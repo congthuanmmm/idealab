@@ -42,7 +42,8 @@
       "trafficReference": {
         "url": "https://vaneform.com/e/youform-com",
         "month": "2026-11"
-      }
+      },
+      "iconPath": "/icons/youform.svg"
     }
   ],
   "updatedAt": "2026-12-20"

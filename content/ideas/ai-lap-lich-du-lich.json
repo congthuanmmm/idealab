@@ -72,7 +72,8 @@
       "trafficReference": {
         "url": "https://vaneform.com/e/wanderboat-ai",
         "month": "2026-11"
-      }
+      },
+      "iconPath": "/icons/wanderboat.svg"
     }
   ]
 }

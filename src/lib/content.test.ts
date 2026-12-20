@@ -7,27 +7,30 @@ import { monthlyRevenue, monthlyVisits } from "./format";
 
 describe("content", () => {
   it("includes the new products and a single existing Postiz entry", () => {
-    for (const slug of ["postiz", "poppy-ai", "arcads", "topview", "joggai", "crayo", "mindtrip"]) {
+    for (const slug of ["postiz", "poppy-ai", "arcads", "topview", "joggai", "crayo", "mindtrip", "youform", "napkin-ai", "wanderboat"]) {
       expect(listProducts().filter((p) => p.slug === slug), slug).toHaveLength(1);
     }
   });
   it("ships only the reviewed catalog sources for the migration", () => {
     const products = listProducts();
-    expect(listIdeas()).toHaveLength(14);
-    expect(products).toHaveLength(65);
+    expect(listIdeas()).toHaveLength(16);
+    expect(products).toHaveLength(68);
     for (const product of products) {
       expect(JSON.stringify(product), product.slug).not.toMatch(/trustmrr/i);
       expect(product.revenueAllTime, product.slug).toBeUndefined();
       expect(product.iconPath, product.slug).toBeTruthy();
       expect(existsSync(`public${product.iconPath}`), product.slug).toBe(true);
     }
-    expect(products.filter((p) => p.trafficReference)).toHaveLength(58);
-    expect(products.filter((p) => p.trafficReference?.month)).toHaveLength(38);
+    expect(products.filter((p) => p.trafficReference)).toHaveLength(61);
+    expect(products.filter((p) => p.trafficReference?.month)).toHaveLength(41);
     expect(products.filter((p) => p.storeMetrics?.ios)).toHaveLength(8);
     expect(products.filter((p) => p.storeMetrics?.android)).toHaveLength(8);
     expect(products.filter((p) => p.revenue).map((p) => p.slug).sort()).toEqual(["datafast", "shipfast"]);
-    expect(products.filter((p) => p.revenue || p.revenueObservations?.length)).toHaveLength(51);
-    expect(products.reduce((count, p) => count + Number(Boolean(p.revenue)) + (p.revenueObservations?.length ?? 0), 0)).toBe(59);
+    expect(products.filter((p) => p.revenue || p.revenueObservations?.length)).toHaveLength(47);
+    expect(products.reduce((count, p) => count + Number(Boolean(p.revenue)) + (p.revenueObservations?.length ?? 0), 0)).toBe(55);
+    for (const slug of ["mindtrip", "joggai", "house-goals", "chatwith"]) {
+      expect(getProduct(slug)?.revenueObservations, slug).toBeUndefined();
+    }
     expect(getProduct("liinks")?.revenueObservations).toMatchObject([
       { kind: "mrr", amount: 31000, currency: "USD", qualifier: "at_least" },
     ]);

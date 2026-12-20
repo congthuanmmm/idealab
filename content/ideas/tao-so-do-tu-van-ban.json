@@ -42,7 +42,8 @@
       "trafficReference": {
         "url": "https://vaneform.com/e/napkin-ai",
         "month": "2026-11"
-      }
+      },
+      "iconPath": "/icons/napkin-ai.svg"
     }
   ],
   "updatedAt": "2026-12-20"
