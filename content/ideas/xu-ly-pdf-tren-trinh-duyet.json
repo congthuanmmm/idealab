@@ -1,0 +1,64 @@
+{
+  "slug": "xu-ly-pdf-tren-trinh-duyet",
+  "status": "published",
+  "title": "Xử lý PDF trên trình duyệt",
+  "tagline": "Bộ công cụ xử lý PDF ngay trên trình duyệt, ưu tiên riêng tư.",
+  "emoji": "📄",
+  "color": "orange",
+  "platform": "saas",
+  "monetization": [
+    "ads",
+    "one_time"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "Bắt đầu từ ghép, tách và đổi thứ tự trang PDF ngay trong trình duyệt bằng thư viện PDF. Phụ thuộc vào khả năng xử lý file lớn và độ tương thích của định dạng.",
+    "audience": "Nhân viên văn phòng và người làm hồ sơ cần chỉnh sửa PDF mà không muốn tải tài liệu lên máy chủ.",
+    "retention": "Người dùng quay lại mỗi lần làm hồ sơ; phát triển thêm mẫu hoặc tài trợ rõ ràng mà không đưa nội dung tài liệu ra ngoài."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Xử lý PDF trên trình duyệt",
+      "BentoPDF"
+    ]
+  },
+  "products": [
+    {
+      "slug": "bentopdf",
+      "name": "BentoPDF",
+      "tagline": "Bộ công cụ xử lý PDF ngay trên trình duyệt, ưu tiên riêng tư.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://bentopdf.com/",
+      "traffic": {
+        "value": 196300,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/bentopdf.com/",
+        "fetchedAt": "2026-12-23"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/bentopdf.com/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/bentopdf.svg",
+      "research": {
+        "launch": "09/2025",
+        "launchUrl": "https://www.producthunt.com/products/bentopdf",
+        "mvp": "Bắt đầu từ ghép, tách và đổi thứ tự trang PDF ngay trong trình duyệt bằng thư viện PDF. Phụ thuộc vào khả năng xử lý file lớn và độ tương thích của định dạng."
+      }
+    }
+  ],
+  "updatedAt": "2026-12-23"
+}

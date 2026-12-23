@@ -66,7 +66,9 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://postiz.com/",
-      "storeUrls": {},
+      "storeUrls": {
+        "googlePlay": "https://play.google.com/store/apps/details?hl=en-US&id=postiz.com.mob"
+      },
       "iconPath": "/icons/postiz.png",
       "screenshots": [],
       "country": "HK",
@@ -97,17 +99,27 @@
           "sourceLabel": "Blog Postiz",
           "sourceUrl": "https://postiz.com/blog/saas-marketing-strategy-chatgpt-astra-2-2m-arr"
         }
-      ]
+      ],
+      "storeMetrics": {
+        "android": {
+          "downloadTier": "5K+",
+          "stars": 3.4,
+          "reviewCountDisplay": "9",
+          "locale": "en-US",
+          "observedAt": "2026-12-23"
+        }
+      }
     },
     {
       "slug": "post-bridge",
       "traffic": {
-        "value": 105470,
+        "value": 89200,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/post-bridge.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "Post Bridge",
       "tagline": "Đăng nội dung cùng lúc trên nhiều mạng xã hội nhanh chóng",
@@ -142,12 +154,13 @@
     {
       "slug": "podawaa",
       "traffic": {
-        "value": 41696,
+        "value": 45100,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/podawaa.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "Podawaa",
       "tagline": "Tăng tương tác và tiếp cận bài đăng LinkedIn bằng AI",
@@ -243,6 +256,18 @@
           "sourceLabel": "Ước tính SoloUnicorn Index",
           "sourceUrl": "https://solounicornindex.com/c/vsub"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 302531,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 23/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · LemonSqueezy xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/vsub",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
@@ -260,7 +285,9 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://www.clipster.com/",
-      "storeUrls": {},
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/vn/app/clipster-get-paid-for-content/id6746810841"
+      },
       "iconPath": "/icons/saikyo-llc.png",
       "screenshots": [],
       "country": "US",
@@ -278,8 +305,17 @@
           "sourceLabel": "Ước tính Leapd Radar",
           "sourceUrl": "https://leapdradar.com/"
         }
-      ]
+      ],
+      "storeMetrics": {
+        "ios": {
+          "stars": 5,
+          "ratingCountDisplay": "3",
+          "country": "VN",
+          "observedAt": "2026-12-23",
+          "sourceAge": "2 tháng trước"
+        }
+      }
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-23"
 }

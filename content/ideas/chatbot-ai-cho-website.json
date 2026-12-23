@@ -51,12 +51,13 @@
     {
       "slug": "chatdash-llc",
       "traffic": {
-        "value": 13173,
+        "value": 3800,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/chat-dash.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "ChatDash",
       "tagline": "Bảng điều khiển AI chatbot thương hiệu riêng cho agency quản lý tri thức khách hàng.",
@@ -85,19 +86,22 @@
     {
       "slug": "czat-ai",
       "traffic": {
-        "value": 31720,
+        "value": 50000,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/czat.ai/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "Czat.ai",
       "tagline": "Chatbot AI tiếng Ba Lan đa năng trả trước hoặc đăng ký theo gói.",
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://czat.ai/",
-      "storeUrls": {},
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/pl/app/czat-ai-chat-ai-z-gpt/id6823575230"
+      },
       "iconPath": "/icons/czat-ai.png",
       "screenshots": [],
       "country": "PL",
@@ -114,6 +118,18 @@
           "periodLabel": "Ước tính tháng 2026",
           "sourceLabel": "Ước tính Untold Startups",
           "sourceUrl": "https://untoldstartups.com/stories/czat-ai-michal-jaskolski-polish-chatgpt-366k-revenue"
+        }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 377106,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/czat-ai",
+          "checkedAt": "2026-12-23",
+          "estimate": false
         }
       ]
     },
@@ -149,6 +165,18 @@
           "sourceLabel": "Ước tính MRR Ideas",
           "sourceUrl": "https://mrrideas.com/coralflavor"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 22421,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/coralflavor",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
@@ -174,7 +202,19 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/chatwith.tools/",
         "month": "2026-11"
-      }
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 121466,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Paddle xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/chatwith",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
     },
     {
       "slug": "coco",
@@ -208,32 +248,56 @@
           "sourceLabel": "Ước tính EarlyLore",
           "sourceUrl": "https://earlylore.com/products/textcoco.com"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 29713,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/coco",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
       "slug": "bubblav",
       "traffic": {
-        "value": 481,
+        "value": 286,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/bubblav.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "BubblaV",
       "tagline": "Trợ lý AI hỗ trợ khách hàng đa kênh, chatbot website và soạn câu trả lời tự động cho đội ngũ.",
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://www.bubblav.com/",
-      "storeUrls": {},
+      "storeUrls": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.bubblav.mobile",
+        "appStore": "https://apps.apple.com/us/app/bubblav/id6808106546"
+      },
       "iconPath": "/icons/bubblav.png",
       "screenshots": [],
       "country": "SE",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/bubblav.com/",
         "month": "2026-11"
+      },
+      "storeMetrics": {
+        "android": {
+          "downloadTier": "10+",
+          "locale": "Không ghi rõ",
+          "observedAt": "2026-12-23",
+          "sourceAge": "1 tháng trước"
+        }
       }
     }
   ],
-  "updatedAt": "2026-12-20"
+  "updatedAt": "2026-12-23"
 }

@@ -61,6 +61,18 @@
           "sourceLabel": "Ước tính MRR Ideas",
           "sourceUrl": "https://mrrideas.com/product/rank-prompt"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 412893,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/rank-prompt",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
@@ -83,6 +95,18 @@
           "periodLabel": "Ước tính tháng 2026",
           "sourceLabel": "Ước tính MRRTrack",
           "sourceUrl": "https://mrrtrack.com/saas/tryera.ai"
+        }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 50578,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 23/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/era-ai",
+          "checkedAt": "2026-12-23",
+          "estimate": false
         }
       ]
     },
@@ -119,7 +143,19 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/getmentioned.co/"
       },
-      "iconPath": "/icons/getmentioned.png"
+      "iconPath": "/icons/getmentioned.png",
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 18142,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/getmentioned",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
     },
     {
       "slug": "airanq",
@@ -131,7 +167,19 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/airanq.com/"
       },
-      "iconPath": "/icons/airanq.png"
+      "iconPath": "/icons/airanq.png",
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 43,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/airanq",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
     },
     {
       "slug": "showyourbrand",
@@ -146,5 +194,5 @@
       "iconPath": "/icons/showyourbrand.png"
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-23"
 }

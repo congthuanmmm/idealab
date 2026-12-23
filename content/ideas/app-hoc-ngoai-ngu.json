@@ -65,7 +65,7 @@
       "source": "web",
       "homepageUrl": "https://www.indilingo.ai/",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/vn/app/indilingo-learn-any-language/id6754466568",
+        "appStore": "https://apps.apple.com/us/app/indilingo-learn-any-language/id6754466568",
         "googlePlay": "https://play.google.com/store/apps/details?hl=en-US&id=com.indilingo"
       },
       "iconPath": "/icons/indilingo.png",
@@ -79,6 +79,13 @@
           "downloadTier": "50K+",
           "observedAt": "2026-12-14",
           "sourceAge": "khoảng 2 tuần trước"
+        },
+        "ios": {
+          "stars": 4.5,
+          "ratingCountDisplay": "67",
+          "country": "US",
+          "observedAt": "2026-12-23",
+          "sourceAge": "5 ngày trước"
         }
       },
       "revenueObservations": [
@@ -90,6 +97,18 @@
           "periodLabel": "Ước tính tháng 11/2026",
           "sourceLabel": "Ước tính MRRTrack",
           "sourceUrl": "https://mrrtrack.com/saas/indilingo.ai"
+        }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 23095,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · DodoPayment xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/indilingo",
+          "checkedAt": "2026-12-23",
+          "estimate": false
         }
       ]
     },
@@ -108,12 +127,41 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://hsklord.com/",
-      "storeUrls": {},
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/hsklord/id6769130704",
+        "googlePlay": "https://play.google.com/store/apps/details?hl=en-US&id=com.hsklord.hsklord"
+      },
       "iconPath": "/icons/hsklord.png",
       "screenshots": [],
       "country": "CA",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/hsklord.com/"
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 3772,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/hsklord",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ],
+      "storeMetrics": {
+        "ios": {
+          "stars": 1,
+          "ratingCountDisplay": "1",
+          "country": "US",
+          "observedAt": "2026-12-23",
+          "sourceAge": "3 tuần trước"
+        },
+        "android": {
+          "downloadTier": "1K+",
+          "locale": "en-US",
+          "observedAt": "2026-12-23"
+        }
       }
     },
     {
@@ -146,6 +194,18 @@
           "sourceLabel": "Ước tính WhatsTheApp",
           "sourceUrl": "https://www.whatsthe.app/com.recepsienen.goldlist-method"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 14439,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · RevenueCat xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/gold-list",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
@@ -159,17 +219,27 @@
         "appStore": "https://apps.apple.com/vn/app/learn-a-language-lingobot/id6759276996"
       },
       "iconPath": "/icons/language-learning-lingobot.png",
-      "screenshots": []
+      "screenshots": [],
+      "storeMetrics": {
+        "ios": {
+          "stars": 5,
+          "ratingCountDisplay": "2",
+          "country": "VN",
+          "observedAt": "2026-12-23",
+          "sourceAge": "1 tuần trước"
+        }
+      }
     },
     {
       "slug": "verbpal",
       "traffic": {
-        "value": 9052,
+        "value": 14500,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/verbpal.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "Verbpal",
       "tagline": "Học chia động từ qua lặp lại cách quãng khoa học, làm như trò chơi",
@@ -208,6 +278,18 @@
           "sourceLabel": "Ước tính WhatsTheApp",
           "sourceUrl": "https://www.whatsthe.app"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 1378,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · RevenueCat xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/verbpal",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
@@ -230,8 +312,20 @@
       "screenshots": [],
       "trafficReference": {
         "url": "https://www.similarweb.com/website/brillapp.com/"
-      }
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 234,
+          "currency": "USD",
+          "periodLabel": "30 ngày đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · RevenueCat xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/brill",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-23"
 }

@@ -115,17 +115,30 @@
           "sourceLabel": "Ước tính Agent Money List",
           "sourceUrl": "https://agentmoneylist.com/ranked/"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 4681,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · DodoPayment xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/aarivi",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
       "slug": "resumax-ai",
       "traffic": {
-        "value": 35712,
+        "value": 44300,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/resumax.ai/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "ResuMax AI",
       "tagline": "Nền tảng AI giúp tạo và tối ưu CV kỹ thuật, luyện phỏng vấn, đàm phán lương",
@@ -162,12 +175,13 @@
     {
       "slug": "rezly-ai",
       "traffic": {
-        "value": 41634,
+        "value": 67000,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/rezly.ai/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "Rezly AI",
       "tagline": "Xây dựng CV chuyên nghiệp, thân thiện ATS, nhanh và miễn phí",
@@ -192,17 +206,30 @@
           "sourceLabel": "Ước tính Leapd Radar",
           "sourceUrl": "https://leapdradar.com/rezly-ai"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 8487,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/rezly-ai",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
       "slug": "resumehog-com",
       "traffic": {
-        "value": 8429,
+        "value": 8900,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/resumehog.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "ResumeHog",
       "tagline": "Tùy chỉnh CV phù hợp từng công việc chỉ với một cú nhấp chuột",
@@ -216,7 +243,19 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/resumehog.com/",
         "month": "2026-11"
-      }
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 9030,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/resumehog-com",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
     },
     {
       "slug": "elevate-ai",
@@ -250,8 +289,20 @@
           "sourceLabel": "Ước tính Agent Money List",
           "sourceUrl": "https://agentmoneylist.com/e/elevate-ai/"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 1415,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/elevate-ai",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-23"
 }

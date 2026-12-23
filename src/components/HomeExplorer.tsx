@@ -118,7 +118,7 @@ export function HomeExplorer({ ideas, products, initialSearch, guides }: {
   const matchingIdeas = orderedIdeas.filter((idea) => matchesSearch(search, idea.title, idea.tagline, ...idea.keywords.store, ...idea.keywords.google));
   const matchingProducts = orderedProducts.filter((product) => matchesSearch(search, product.name, product.tagline, product.idea.title, product.developer ?? ""));
   const reportNiches = new Set(ideas.filter((idea) => idea.hasReport).map((idea) => idea.slug));
-  const hasRevenue = (product: ProductWithIdea) => Boolean(product.revenue || product.revenueAllTime || product.revenueObservations?.length);
+  const hasRevenue = (product: ProductWithIdea) => Boolean(product.revenue || product.revenueAllTime || product.revenueObservations?.length || product.revenueDetails?.length);
   const hasTraffic = (product: ProductWithIdea) => product.traffic?.unit === "visits";
   const hasStore = (product: ProductWithIdea) => Boolean(product.storeUrls.appStore || product.storeUrls.googlePlay);
   const revenueNiches = new Set(products.filter(hasRevenue).map((product) => product.idea.slug));

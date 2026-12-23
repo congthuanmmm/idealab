@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-23",
   "slug": "ai-lap-lich-du-lich",
   "title": "AI lập lịch du lịch",
   "tagline": "Gợi ý lịch trình theo sở thích, kèm bản đồ và link đặt dịch vụ.",
@@ -37,13 +37,13 @@
     {
       "slug": "mindtrip",
       "traffic": {
-        "value": 2160000,
+        "value": 1000000,
         "unit": "visits",
         "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/mindtrip.ai/overview/",
-        "fetchedAt": "2026-12-03"
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/mindtrip.ai/",
+        "fetchedAt": "2026-12-23"
       },
       "name": "Mindtrip",
       "tagline": "Lập lịch du lịch bằng AI theo sở thích và bản đồ",
@@ -60,7 +60,18 @@
         "url": "https://www.similarweb.com/website/mindtrip.ai/",
         "month": "2026-11"
       },
-      "iconPath": "/icons/mindtrip.png"
+      "iconPath": "/icons/mindtrip.png",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/mindtrip-ai-travel-assistant/id6503107567"
+      },
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.7,
+          "ratingCountDisplay": "911",
+          "country": "US",
+          "observedAt": "2026-12-23"
+        }
+      }
     },
     {
       "slug": "wanderboat",
@@ -73,7 +84,26 @@
         "url": "https://vaneform.com/e/wanderboat-ai",
         "month": "2026-11"
       },
-      "iconPath": "/icons/wanderboat.svg"
+      "iconPath": "/icons/wanderboat.svg",
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/wanderboat-local-guide/id6736818361",
+        "googlePlay": "https://play.google.com/store/apps/details?hl=en-US&id=com.wanderboat.app"
+      },
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.7,
+          "ratingCountDisplay": "328",
+          "country": "US",
+          "observedAt": "2026-12-23"
+        },
+        "android": {
+          "downloadTier": "100K+",
+          "stars": 4.1,
+          "reviewCountDisplay": "410",
+          "locale": "en-US",
+          "observedAt": "2026-12-23"
+        }
+      }
     }
   ]
 }
