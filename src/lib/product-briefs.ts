@@ -4,6 +4,32 @@ type Evidence = readonly [sourceUrl: string, ...features: SourcedFeature[]];
 // Mỗi dòng tóm tắt mô tả của nhà phát triển trên URL đi kèm.
 const checkedAt = "2026-12-02";
 const evidence: Readonly<Record<string, Evidence>> = {
+  "openalternative": [
+    "https://openalternative.co/",
+    "Tìm công cụ mã nguồn mở thay thế phần mềm quen thuộc.",
+    "Duyệt theo danh mục và xác minh thông tin của công cụ.",
+  ],
+  "bentopdf": [
+    "https://www.producthunt.com/products/bentopdf",
+    "Ghép, tách và chú thích tài liệu PDF.",
+    "Xử lý tệp ngay trên thiết bị, không cần tải lên máy chủ.",
+  ],
+  "trupeer": [
+    "https://www.producthunt.com/products/trupeer?launch=1025617",
+    "Tạo video giới thiệu sản phẩm từ bản ghi màn hình.",
+    "Chuyển lời nói và thao tác thành tài liệu hướng dẫn.",
+  ],
+  "react-bits": [
+    "https://dev.to/davidhaz/introducing-react-bits-a-library-of-beautifully-animated-react-ui-components-kcm",
+    "Xem trước các thành phần React có hiệu ứng chuyển động.",
+    "Tùy chỉnh thuộc tính và sao chép mã thành phần vào dự án.",
+  ],
+  "outrank": [
+    "https://www.outrank.so/about",
+    "Tìm từ khóa và tạo lịch nội dung theo chủ đề.",
+    "Soạn bài SEO và kết nối CMS để đưa nội dung lên blog.",
+  ],
+
   youform: [
     "https://youform.com/",
     "Tạo form từng câu, cho nhúng lên website hoặc chia sẻ qua liên kết.",
@@ -416,7 +442,7 @@ export type ProductBrief = {
 export function getProductBrief(slug: string): ProductBrief | null {
   if (!Object.hasOwn(evidence, slug)) return null;
   const [sourceUrl, ...features] = evidence[slug];
-  const checked = ["youform", "napkin-ai", "wanderboat"].includes(slug) ? "2026-12-20" : checkedAt;
+  const checked = ["openalternative", "bentopdf", "trupeer", "react-bits", "outrank"] .includes(slug) ? "2026-12-23" : ["youform", "napkin-ai", "wanderboat"].includes(slug) ? "2026-12-20" : checkedAt;
   return { checkedAt: checked, features: features.map((feature) => (
     typeof feature === "string"
       ? { text: feature, sourceUrl }

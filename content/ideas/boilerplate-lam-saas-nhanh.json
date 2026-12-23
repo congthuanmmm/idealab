@@ -51,12 +51,13 @@
     {
       "slug": "shipfast",
       "traffic": {
-        "value": 42400,
+        "value": 35200,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/shipfa.st/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "ShipFast",
       "tagline": "Boilerplate NextJS giúp ra mắt startup trong vài ngày nhanh chóng",
@@ -83,12 +84,13 @@
     {
       "slug": "mksaas",
       "traffic": {
-        "value": 5386,
+        "value": 6400,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/mksaas.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "MkSaaS",
       "tagline": "Boilerplate Next.js đầy đủ cho SaaS AI, tích hợp auth, thanh toán, i18n...",
@@ -112,6 +114,18 @@
           "periodLabel": "Ước tính tháng 2026",
           "sourceLabel": "Ước tính MRRTrack",
           "sourceUrl": "https://mrrtrack.com/startup/mksaas"
+        }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 110420,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/mksaas",
+          "checkedAt": "2026-12-23",
+          "estimate": false
         }
       ]
     },
@@ -146,6 +160,18 @@
           "sourceLabel": "Ước tính BizAcquir",
           "sourceUrl": "https://bizacquir.com/listing/native-templates"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 89222,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 23/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Polar xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/native-templates",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
@@ -171,6 +197,18 @@
           "periodLabel": "Ước tính tháng 12/2026",
           "sourceLabel": "Ước tính SoloUnicorn Index",
           "sourceUrl": "https://solounicornindex.com/@noah_z_zhang"
+        }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 1368,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/supastack",
+          "checkedAt": "2026-12-23",
+          "estimate": false
         }
       ]
     },
@@ -211,12 +249,13 @@
     {
       "slug": "launchrepo",
       "traffic": {
-        "value": 5941,
+        "value": 5400,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/launchrepo.dev/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "LaunchRepo",
       "tagline": "Boilerplate AI agent tự động submit SaaS lên 220+ thư mục launch sản phẩm",
@@ -240,6 +279,18 @@
           "periodLabel": "Ước tính tháng 10/2026",
           "sourceLabel": "Ước tính Agent Money List",
           "sourceUrl": "https://agentmoneylist.com/e/launchrepo/"
+        }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 6934,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/launchrepo",
+          "checkedAt": "2026-12-23",
+          "estimate": false
         }
       ]
     },
@@ -280,7 +331,34 @@
           "sourceUrl": "https://x.com/ausrobdev/status/2123357705255682125"
         }
       ]
+    },
+    {
+      "slug": "react-bits",
+      "name": "React Bits",
+      "tagline": "Thư viện thành phần React tương tác và hiệu ứng chuyển động có thể tùy biến.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://reactbits.dev/",
+      "traffic": {
+        "value": 1190000,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Semrush (ước tính)",
+        "sourceUrl": "https://www.semrush.com/website/reactbits.dev/overview/",
+        "fetchedAt": "2026-12-23"
+      },
+      "trafficReference": {
+        "url": "https://www.semrush.com/website/reactbits.dev/overview/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/react-bits.svg",
+      "research": {
+        "launch": "2024",
+        "launchUrl": "https://dev.to/davidhaz/introducing-react-bits-a-library-of-beautifully-animated-react-ui-components-kcm",
+        "mvp": "Thiết kế 8–12 hiệu ứng React nguyên bản cho landing page của một ngành, có xem trước, phần tinh chỉnh và sao chép mã. Phụ thuộc vào chất lượng hiệu ứng và hiệu năng trình duyệt, không cần cộng đồng đóng góp."
+      }
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-23"
 }

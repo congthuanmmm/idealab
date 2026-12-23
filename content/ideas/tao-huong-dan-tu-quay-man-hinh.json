@@ -1,0 +1,64 @@
+{
+  "slug": "tao-huong-dan-tu-quay-man-hinh",
+  "status": "published",
+  "title": "Tạo hướng dẫn từ bản ghi màn hình",
+  "tagline": "Chuyển bản ghi thao tác màn hình thành video hướng dẫn và tài liệu.",
+  "emoji": "🎬",
+  "color": "purple",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "Tải video quay màn hình và lời nói, phiên âm rồi tạo tài liệu Markdown với các bước và mốc thời gian. Phụ thuộc vào phiên âm và nhận diện đúng thao tác; chưa cần tự động dựng toàn bộ video.",
+    "audience": "Nhóm hỗ trợ, người làm đào tạo nội bộ, creator hướng dẫn sử dụng phần mềm.",
+    "retention": "Quay lại mỗi khi quy trình hoặc tính năng thay đổi; lưu mẫu hướng dẫn và chỉnh sửa bản cũ."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Tạo hướng dẫn từ bản ghi màn hình",
+      "Trupeer"
+    ]
+  },
+  "products": [
+    {
+      "slug": "trupeer",
+      "name": "Trupeer",
+      "tagline": "Chuyển bản ghi thao tác màn hình thành video hướng dẫn và tài liệu.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://trupeer.ai/",
+      "traffic": {
+        "value": 173000,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/trupeer.ai/",
+        "fetchedAt": "2026-12-23"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/trupeer.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/trupeer.svg",
+      "research": {
+        "launch": "07/09/2024",
+        "launchUrl": "https://www.producthunt.com/products/trupeer?launch=1025617",
+        "mvp": "Tải video quay màn hình và lời nói, phiên âm rồi tạo tài liệu Markdown với các bước và mốc thời gian. Phụ thuộc vào phiên âm và nhận diện đúng thao tác; chưa cần tự động dựng toàn bộ video.",
+        "programUrl": "https://www.trupeer.ai/affiliate"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-23"
+}

@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-23",
   "slug": "ai-tao-video-ngan",
   "title": "AI tạo video ngắn",
   "tagline": "Từ video tham chiếu, kịch bản hoặc ảnh sản phẩm đến clip ngắn cho mạng xã hội.",
@@ -38,13 +38,13 @@
     {
       "slug": "poppy-ai",
       "traffic": {
-        "value": 204020,
+        "value": 206200,
         "unit": "visits",
         "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/getpoppy-ai",
-        "fetchedAt": "2026-12-03"
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/getpoppy.ai/",
+        "fetchedAt": "2026-12-23"
       },
       "name": "Poppy AI",
       "tagline": "Phân tích nội dung tham chiếu và viết kịch bản trên bảng trực quan",
@@ -64,11 +64,11 @@
       "iconPath": "/icons/poppy-ai.png",
       "revenueObservations": [
         {
-          "kind": "mrr",
+          "kind": "revenue",
           "amount": 400000,
           "currency": "USD",
           "qualifier": "approximate",
-          "periodLabel": "Tháng 5/2025",
+          "periodLabel": "Mức doanh thu/tháng công bố 31/05/2025",
           "sourceLabel": "Starter Story",
           "sourceUrl": "https://www.starterstory.com/stories/how-we-built-a-4m-year-ai-content-app"
         }
@@ -77,13 +77,13 @@
     {
       "slug": "arcads",
       "traffic": {
-        "value": 728600,
+        "value": 475900,
         "unit": "visits",
         "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/arcads.ai/overview/",
-        "fetchedAt": "2026-12-03"
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/arcads.ai/",
+        "fetchedAt": "2026-12-23"
       },
       "name": "Arcads",
       "tagline": "Tạo video quảng cáo UGC bằng avatar AI",
@@ -115,13 +115,13 @@
     {
       "slug": "topview",
       "traffic": {
-        "value": 2460000,
+        "value": 1600000,
         "unit": "visits",
         "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/topview.ai/overview/",
-        "fetchedAt": "2026-12-03"
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/topview.ai/",
+        "fetchedAt": "2026-12-23"
       },
       "name": "Topview",
       "tagline": "Biến ảnh hoặc link sản phẩm thành video quảng cáo",
@@ -138,7 +138,19 @@
         "url": "https://www.similarweb.com/website/topview.ai/",
         "month": "2026-11"
       },
-      "iconPath": "/icons/topview.png"
+      "iconPath": "/icons/topview.png",
+      "storeUrls": {
+        "googlePlay": "https://play.google.com/store/apps/details?hl=en-US&id=com.topview.aigc"
+      },
+      "storeMetrics": {
+        "android": {
+          "downloadTier": "100K+",
+          "stars": 2.9,
+          "reviewCountDisplay": "155",
+          "locale": "en-US",
+          "observedAt": "2026-12-23"
+        }
+      }
     },
     {
       "slug": "joggai",
@@ -171,13 +183,13 @@
     {
       "slug": "crayo",
       "traffic": {
-        "value": 335030,
+        "value": 320800,
         "unit": "visits",
         "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/crayo.ai/overview/",
-        "fetchedAt": "2026-12-03"
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/crayo.ai/",
+        "fetchedAt": "2026-12-23"
       },
       "name": "Crayo",
       "tagline": "Tạo video ngắn có giọng đọc và phụ đề từ kịch bản",
@@ -204,7 +216,10 @@
           "sourceLabel": "Phỏng vấn founder",
           "sourceUrl": "https://www.youtube.com/watch?v=9IfpbkoYqqo&t=211s"
         }
-      ]
+      ],
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/vn/app/crayo-ai-video-editor/id6810797758"
+      }
     },
     {
       "slug": "vid-ai",

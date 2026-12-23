@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-23",
   "slug": "ai-chinh-sua-anh-san-pham",
   "title": "AI chỉnh sửa ảnh sản phẩm",
   "tagline": "Khoanh vùng để đổi phông nền mà không phải dựng lại cả ảnh.",
@@ -36,13 +36,13 @@
     {
       "slug": "dzine",
       "traffic": {
-        "value": 837960,
+        "value": 539600,
         "unit": "visits",
         "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Semrush",
-        "sourceUrl": "https://www.semrush.com/website/dzine.ai/overview/",
-        "fetchedAt": "2026-12-07"
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/dzine.ai/",
+        "fetchedAt": "2026-12-23"
       },
       "name": "Dzine",
       "tagline": "Trình chỉnh ảnh AI cho phép khoanh vùng và sửa chi tiết",

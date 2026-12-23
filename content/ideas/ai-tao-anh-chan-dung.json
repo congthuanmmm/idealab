@@ -61,17 +61,30 @@
       "country": "US",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/fastpassphoto.com/"
-      }
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 64294,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/fpp",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
     },
     {
       "slug": "ai-suitup",
       "traffic": {
-        "value": 12122,
+        "value": 8600,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/aisuitup.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "AI SuitUp",
       "tagline": "Biến selfie thành ảnh chân dung chuyên nghiệp dành cho LinkedIn",
@@ -85,17 +98,30 @@
       "trafficReference": {
         "url": "https://www.similarweb.com/website/aisuitup.com/",
         "month": "2026-11"
-      }
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 649976,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/ai-suitup",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
     },
     {
       "slug": "looktara",
       "traffic": {
-        "value": 8219,
+        "value": 8400,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/looktara.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "Looktara",
       "tagline": "Nhiếp ảnh gia AI cá nhân, tạo ảnh chân dung và truyền thông đa năng",
@@ -125,12 +151,13 @@
     {
       "slug": "aiselfi-es",
       "traffic": {
-        "value": 16178,
+        "value": 17600,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/aiselfi.es/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "aiselfi.es",
       "tagline": "Tải selfie lên, nhận ảnh chụp chuyên nghiệp trong vài phút",
@@ -184,8 +211,20 @@
       "country": "US",
       "trafficReference": {
         "url": "https://www.similarweb.com/website/novaheadshot.com/"
-      }
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 12610,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/novaheadshot",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-23"
 }

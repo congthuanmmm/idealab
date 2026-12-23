@@ -1,0 +1,76 @@
+{
+  "slug": "danh-muc-phan-mem-ma-nguon-mo",
+  "status": "published",
+  "title": "Danh mục công cụ mã nguồn mở",
+  "tagline": "Danh mục công cụ mã nguồn mở thay thế phần mềm phổ biến.",
+  "emoji": "🗂️",
+  "color": "blue",
+  "platform": "saas",
+  "monetization": [
+    "ads",
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "Tạo danh mục 30 công cụ cho một nhóm người dùng, phân loại, tìm kiếm và trang so sánh; cần duy trì dữ liệu và nội dung có ích, không cần mạng lưới lớn.",
+    "audience": "Nhà phát triển và đội nhỏ muốn thay thế phần mềm trả phí bằng lựa chọn tự lưu trữ hoặc mã nguồn mở.",
+    "retention": "Cập nhật công cụ mới, thay đổi giấy phép và chức năng. Có thể thu phí vị trí tài trợ được ghi nhãn."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Danh mục công cụ mã nguồn mở",
+      "OpenAlternative"
+    ]
+  },
+  "products": [
+    {
+      "slug": "openalternative",
+      "name": "OpenAlternative",
+      "tagline": "Danh mục công cụ mã nguồn mở thay thế phần mềm phổ biến.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://openalternative.co/",
+      "traffic": {
+        "value": 517900,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/openalternative.co/",
+        "fetchedAt": "2026-12-23"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/openalternative.co/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/openalternative.svg",
+      "research": {
+        "launch": "03/2024",
+        "launchUrl": "https://piotrkulpinski.com/posts/openalternative-launch/",
+        "mvp": "Tạo danh mục 30 công cụ cho một nhóm người dùng, phân loại, tìm kiếm và trang so sánh; cần duy trì dữ liệu và nội dung có ích, không cần mạng lưới lớn."
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 57361,
+          "currency": "USD",
+          "periodLabel": "Doanh thu gộp năm 2025",
+          "sourceLabel": "Piotr Kulpinski (founder)",
+          "sourceUrl": "https://piotrkulpinski.com/posts/2025-year-in-review/",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-23"
+}

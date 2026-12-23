@@ -60,7 +60,7 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
   const relatedGuides = entriesForIdea(idea.slug);
   const relatedNiches = listIdeas().filter((item) => item.slug !== idea.slug && item.platform === idea.platform).slice(0, 3);
   const trafficCount = products.filter((product) => product.traffic?.unit === "visits").length;
-  const revenueCount = products.filter((product) => productRevenue(product).length > 0).length;
+  const revenueCount = products.filter((product) => productRevenue(product).length > 0 || product.revenueDetails?.length).length;
   const from = `/y-tuong/${idea.slug}`;
 
   const jsonLd = {
@@ -254,9 +254,11 @@ export default async function IdeaPage({ params }: { params: Promise<{ slug: str
                               <a className="underline underline-offset-4 transition-colors hover:text-foreground" href={research.launchUrl}>
                                 Ra mắt {research.launch}
                               </a>
-                              <a className="underline underline-offset-4 transition-colors hover:text-foreground" href={research.programUrl}>
-                                Chương trình hoa hồng
-                              </a>
+                              {research.programUrl && (
+                                <a className="underline underline-offset-4 transition-colors hover:text-foreground" href={research.programUrl}>
+                                  Chương trình hoa hồng
+                                </a>
+                              )}
                               {revenueAllTime && (
                                 <a className="text-accent underline underline-offset-4 hover:text-accent-hover" href={revenueAllTime.sourceUrl}>
                                   {revenueAllTime.sourceLabel} · {viDate(revenueAllTime.publishedAt)}

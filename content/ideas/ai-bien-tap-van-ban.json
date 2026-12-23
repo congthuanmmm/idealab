@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-23",
   "slug": "ai-bien-tap-van-ban",
   "title": "AI biên tập văn bản",
   "tagline": "Chỉnh giọng văn và đối chiếu với bản gốc trước khi dùng.",
@@ -36,13 +36,13 @@
     {
       "slug": "humanize-ai-text",
       "traffic": {
-        "value": 388580,
+        "value": 597500,
         "unit": "visits",
         "period": "month",
-        "measuredMonth": "2026-10",
-        "source": "Vaneform",
-        "sourceUrl": "https://vaneform.com/e/humanizeaitext-ai",
-        "fetchedAt": "2026-12-07"
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/humanizeaitext.ai/",
+        "fetchedAt": "2026-12-23"
       },
       "name": "Humanize AI Text",
       "tagline": "Viết lại đoạn văn để giọng điệu tự nhiên và dễ đọc hơn",

@@ -48,7 +48,11 @@ export function PublishedRevenue({ product, detail = false, renderMore }: {
   renderMore?: (count: number) => ReactNode;
 }) {
   const observations = productRevenue(product);
-  if (!observations.length) return <MissingMetric label="Chưa có nguồn" />;
+  const supplementary = product.revenueDetails ?? [];
+  if (!observations.length && !supplementary.length) return <MissingMetric label="Chưa có nguồn" />;
+  if (!detail && !observations.length) {
+    return <div className="text-xs text-muted">Số liệu riêng {renderMore?.(supplementary.length)}</div>;
+  }
   return (
     <div className="space-y-1.5">
       {(detail ? observations : observations.slice(0, 1)).map((observation, index) => (
@@ -58,7 +62,7 @@ export function PublishedRevenue({ product, detail = false, renderMore }: {
               {observation.qualifier === "approximate" && "≈ "}
               {exactNumber.format(observation.amount)}{observation.qualifier === "at_least" && "+"} {observation.currency}
             </span>
-            {index === 0 && observations.length > 1 && renderMore?.(observations.length - 1)}
+            {index === 0 && observations.length + supplementary.length > 1 && renderMore?.(observations.length + supplementary.length - 1)}
           </div>
           <div className="mt-0.5 truncate text-[11.5px] leading-snug text-muted">{observation.typeLabel} · {observation.periodLabel}</div>
           {detail && (
@@ -69,6 +73,20 @@ export function PublishedRevenue({ product, detail = false, renderMore }: {
               )}
             </div>
           )}
+        </div>
+      ))}
+      {detail && supplementary.map((observation, index) => (
+        <div key={`extra-${index}`} className="border-t border-border/70 pt-1.5">
+          <div className="font-mono text-[12px] font-semibold tabular-nums text-foreground">
+            {observation.estimate && "≈ "}{exactNumber.format(observation.amount)} {observation.currency}
+          </div>
+          <div className="text-[11.5px] leading-snug text-muted">
+            {observation.kind === "revenue" ? (observation.estimate ? "Revenue ước tính" : "Doanh thu") : observation.kind.toUpperCase()} · {observation.periodLabel} · Không dùng xếp hạng
+          </div>
+          <div className="mt-1 text-xs text-muted">
+            <SourceLink href={observation.sourceUrl}>{observation.sourceLabel}</SourceLink>
+            {" · Kiểm tra "}<time dateTime={observation.checkedAt}>{viDate(observation.checkedAt)}</time>
+          </div>
         </div>
       ))}
     </div>
@@ -101,14 +119,15 @@ export function StoreListings({ product, detail = false }: { product: Product; d
         </li>
       )}
       {googlePlay && (
-        <li className={`text-muted ${detail ? "" : "truncate whitespace-nowrap"}`}>
+        <li className="text-muted break-words">
           {detail ? <SourceLink href={googlePlay}>Google Play</SourceLink> : <span className="font-medium text-foreground">{android ? "Android" : "Google Play"}</span>}
           {android && (
             <>
-              <span className="font-mono tabular-nums"> · {android.downloadTier}{detail ? " lượt tải tích lũy" : ""}</span>
+              {android.stars !== undefined && <span className="font-mono tabular-nums"> · {exactNumber.format(android.stars)}★{android.reviewCountDisplay && ` (${android.reviewCountDisplay}${detail ? " đánh giá" : ""})`}</span>}
+              {android.downloadTier && <span className="font-mono tabular-nums"> · {android.downloadTier}{detail ? " lượt tải tích lũy" : ""}</span>}
               {detail && (
                 <div className="text-xs text-muted">
-                  <time dateTime={android.observedAt}>{viDate(android.observedAt)}</time>
+                  {android.locale && `${android.locale} · `}<time dateTime={android.observedAt}>{viDate(android.observedAt)}</time>
                   {android.sourceAge && ` · Bản xem ${android.sourceAge}`}
                 </div>
               )}

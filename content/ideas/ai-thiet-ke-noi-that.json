@@ -65,12 +65,24 @@
       "country": "GB",
       "storeMetrics": {
         "ios": {
-          "stars": 4,
-          "ratingCountDisplay": "4",
+          "stars": 3.4,
+          "ratingCountDisplay": "5",
           "country": "US",
-          "observedAt": "2026-12-14"
+          "observedAt": "2026-12-23"
         }
-      }
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 67192,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 23/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · RevenueCat xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/house-goals",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
     },
     {
       "slug": "ai-kitchendesign",
@@ -108,12 +120,13 @@
     {
       "slug": "moodboardly",
       "traffic": {
-        "value": 11774,
+        "value": 7800,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/myroomdesigner.ai/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "MoodBoardly",
       "tagline": "Tạo bảng ý tưởng kết hợp thiết kế phòng bằng AI và staging ảo",
@@ -138,17 +151,30 @@
           "sourceLabel": "Ước tính Untold Startups",
           "sourceUrl": "https://untoldstartups.com/startups/moodboardly"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 127709,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/moodboardly",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
       "slug": "instantinterior-ai",
       "traffic": {
-        "value": 9985,
+        "value": 6300,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/instantinteriorai.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "InstantInterior AI",
       "tagline": "Biến ảnh phòng thành thiết kế nội thất thanh lịch bằng AI",
@@ -173,17 +199,30 @@
           "sourceLabel": "Ước tính iFlow Hub",
           "sourceUrl": "https://iflow.bot/"
         }
+      ],
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 18913,
+          "currency": "USD",
+          "periodLabel": "Lũy kế đến 22/12/2026",
+          "sourceLabel": "TrustMRR (nguồn dự phòng) · Stripe xác minh",
+          "sourceUrl": "https://trustmrr.com/startup/instantinterior-ai",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
       ]
     },
     {
       "slug": "decoratly",
       "traffic": {
-        "value": 26499,
+        "value": 32600,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/decoratly.com/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "Decoratly",
       "tagline": "Thiết kế lại phòng thực tế với nhiều phong cách mới photorealistic",
@@ -232,5 +271,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-20"
+  "updatedAt": "2026-12-23"
 }

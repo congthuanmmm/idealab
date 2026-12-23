@@ -4,6 +4,7 @@ import { getProduct, ideaStats, listIdeas, listProducts, parseIdeas, visitRel } 
 import { recordClick, resolveVisit } from "./redirect";
 import { getProductBrief } from "./product-briefs";
 import { monthlyRevenue, monthlyVisits } from "./format";
+import { revenueComparableUsd } from "./product-metrics";
 
 describe("content", () => {
   it("includes the new products and a single existing Postiz entry", () => {
@@ -13,18 +14,25 @@ describe("content", () => {
   });
   it("ships only the reviewed catalog sources for the migration", () => {
     const products = listProducts();
-    expect(listIdeas()).toHaveLength(16);
-    expect(products).toHaveLength(68);
+    expect(listIdeas()).toHaveLength(20);
+    expect(products).toHaveLength(73);
     for (const product of products) {
-      expect(JSON.stringify(product), product.slug).not.toMatch(/trustmrr/i);
+      const { revenueDetails, ...rankable } = product;
+      expect(JSON.stringify(rankable), product.slug).not.toMatch(/trustmrr/i);
+      for (const item of revenueDetails ?? []) {
+        if (/trustmrr/i.test(item.sourceLabel)) {
+          expect(item.sourceLabel).toContain("TrustMRR (nguồn dự phòng)");
+          expect(item.sourceUrl).toMatch(/^https:\/\/trustmrr\.com\/startup\//);
+        }
+      }
       expect(product.revenueAllTime, product.slug).toBeUndefined();
       expect(product.iconPath, product.slug).toBeTruthy();
       expect(existsSync(`public${product.iconPath}`), product.slug).toBe(true);
     }
-    expect(products.filter((p) => p.trafficReference)).toHaveLength(61);
-    expect(products.filter((p) => p.trafficReference?.month)).toHaveLength(41);
-    expect(products.filter((p) => p.storeMetrics?.ios)).toHaveLength(8);
-    expect(products.filter((p) => p.storeMetrics?.android)).toHaveLength(8);
+    expect(products.filter((p) => p.trafficReference)).toHaveLength(66);
+    expect(products.filter((p) => p.trafficReference?.month)).toHaveLength(46);
+    expect(products.filter((p) => p.storeMetrics?.ios)).toHaveLength(15);
+    expect(products.filter((p) => p.storeMetrics?.android)).toHaveLength(13);
     expect(products.filter((p) => p.revenue).map((p) => p.slug).sort()).toEqual(["datafast", "shipfast"]);
     expect(products.filter((p) => p.revenue || p.revenueObservations?.length)).toHaveLength(47);
     expect(products.reduce((count, p) => count + Number(Boolean(p.revenue)) + (p.revenueObservations?.length ?? 0), 0)).toBe(55);
@@ -42,9 +50,9 @@ describe("content", () => {
   it("publishes sourced web traffic with explicit coverage and measurement periods", () => {
     const products = listProducts();
     const traffic = products.flatMap((product) => product.traffic ? [product.traffic] : []);
-    expect(traffic).toHaveLength(47);
-    expect(traffic.filter((item) => item.measuredMonth)).toHaveLength(14);
-    expect(products.filter((product) => monthlyVisits(product) !== null)).toHaveLength(14);
+    expect(traffic).toHaveLength(52);
+    expect(traffic.filter((item) => item.measuredMonth)).toHaveLength(40);
+    expect(products.filter((product) => monthlyVisits(product) !== null)).toHaveLength(40);
     for (const item of traffic) {
       expect(item.unit).toBe("visits");
       expect(item.value).toBeGreaterThan(0);
@@ -52,7 +60,19 @@ describe("content", () => {
       expect(item.period).toBe(item.measuredMonth ? "month" : "unknown");
     }
     expect(getProduct("datafast")?.traffic).toMatchObject({ value: 176500, measuredMonth: "2026-11" });
-    expect(getProduct("trackai")?.traffic).toMatchObject({ value: 10980, period: "unknown" });
+    expect(getProduct("trackai")?.traffic).toMatchObject({ value: 10800, period: "month", measuredMonth: "2026-11" });
+  });
+  it("keeps new historical and fallback revenue details outside numeric rankings", () => {
+    expect(listProducts().filter((p) => p.revenueDetails?.length)).toHaveLength(30);
+    const open = getProduct("openalternative")!;
+    expect(open.revenueDetails?.[0]).toMatchObject({ amount: 57361, kind: "revenue" });
+    expect(revenueComparableUsd(open)).toBeNull();
+    for (const p of listProducts().filter((p) => p.revenueDetails?.length)) {
+      expect(revenueComparableUsd(p)).toBe(revenueComparableUsd({ ...p, revenueDetails: undefined }));
+    }
+    expect(getProduct("wanderboat")?.storeMetrics?.android).toMatchObject({
+      stars: 4.1, reviewCountDisplay: "410", downloadTier: "100K+",
+    });
   });
   it("provides sourced feature descriptions without replacement characters for every product", () => {
     for (const { slug } of listProducts()) {

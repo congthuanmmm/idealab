@@ -1,0 +1,76 @@
+{
+  "slug": "lap-ke-hoach-va-viet-bai-seo",
+  "status": "published",
+  "title": "Lập kế hoạch và viết bài SEO",
+  "tagline": "Tìm từ khóa và lập kế hoạch, soạn, xuất bản bài SEO theo lịch.",
+  "emoji": "📝",
+  "color": "green",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "Chọn một loại website, nhập chủ đề và từ khóa, tạo đề cương, cho người dùng chỉnh và gửi bản nháp vào WordPress. Phụ thuộc dữ liệu từ khóa và chất lượng biên tập, không cần xây mạng trao đổi backlink.",
+    "audience": "Chủ website nhỏ, cửa hàng online và người làm nội dung cần lịch viết đều đặn.",
+    "retention": "Lưu chủ đề, lịch nội dung và mẫu giọng văn; giúp cập nhật bài cũ theo kết quả tìm kiếm."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Lập kế hoạch và viết bài SEO",
+      "Outrank"
+    ]
+  },
+  "products": [
+    {
+      "slug": "outrank",
+      "name": "Outrank",
+      "tagline": "Tìm từ khóa và lập kế hoạch, soạn, xuất bản bài SEO theo lịch.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://outrank.so/",
+      "traffic": {
+        "value": 129100,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/outrank.so/",
+        "fetchedAt": "2026-12-23"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/outrank.so/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/outrank.svg",
+      "research": {
+        "launch": "2024–01/2025 (Product Hunt 20/01/2025)",
+        "launchUrl": "https://www.producthunt.com/products/outrank?launch=outrank",
+        "mvp": "Chọn một loại website, nhập chủ đề và từ khóa, tạo đề cương, cho người dùng chỉnh và gửi bản nháp vào WordPress. Phụ thuộc dữ liệu từ khóa và chất lượng biên tập, không cần xây mạng trao đổi backlink.",
+        "programUrl": "https://www.outrank.so/affiliate-program"
+      },
+      "revenueDetails": [
+        {
+          "kind": "mrr",
+          "amount": 250000,
+          "currency": "USD",
+          "periodLabel": "Cuối năm 2025 (bài tổng kết năm)",
+          "sourceLabel": "Tibo Maker (founder)",
+          "sourceUrl": "https://www.tmaker.io/blog/5-6x-revenue-growth-in-1-year-my-2025-review",
+          "checkedAt": "2026-12-23",
+          "estimate": false
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-23"
+}

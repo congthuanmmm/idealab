@@ -41,7 +41,10 @@ export const productSchema = z.object({
       sourceAge: z.string().optional(),
     }).optional(),
     android: z.object({
-      downloadTier: z.string().regex(/^\d+(?:[.,]\d+)?[KMB]?\+$/),
+      downloadTier: z.string().regex(/^\d+(?:[.,]\d+)?[KMB]?\+$/).optional(),
+      stars: z.number().min(1).max(5).optional(),
+      reviewCountDisplay: z.string().regex(/^\d+(?:[.,]\d+)?[KMB]?$/).optional(),
+      locale: z.string().optional(),
       observedAt: z.iso.date(),
       sourceAge: z.string().optional(),
     }).optional(),
@@ -65,10 +68,21 @@ export const productSchema = z.object({
     sourceLabel: z.string().min(1),
     sourceUrl: webUrl,
   })).optional(),
+  // Detail-only observations have no monthly ranking semantics.
+  revenueDetails: z.array(z.object({
+    kind: z.enum(["revenue", "mrr", "arr"]),
+    amount: z.number().nonnegative(),
+    currency: z.enum(["USD", "EUR"]),
+    periodLabel: z.string().min(1),
+    sourceLabel: z.string().min(1),
+    sourceUrl: webUrl,
+    checkedAt: z.iso.date(),
+    estimate: z.boolean(),
+  })).optional(),
   research: z.object({
     launch: z.string(),
     launchUrl: webUrl,
-    programUrl: webUrl,
+    programUrl: webUrl.optional(),
     mvp: z.string(),
   }).optional(),
 });

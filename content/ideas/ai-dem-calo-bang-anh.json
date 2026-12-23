@@ -53,12 +53,13 @@
     {
       "slug": "trackai",
       "traffic": {
-        "value": 10980,
+        "value": 10800,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/trackai.app/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "TrackAI",
       "tagline": "Chụp ảnh bữa ăn, tính calo và dinh dưỡng nhanh, dễ dàng.",
@@ -67,7 +68,7 @@
       "homepageUrl": "https://trackai.app/",
       "storeUrls": {
         "appStore": "https://apps.apple.com/pl/app/calorie-counter-trackai/id6740784584",
-        "googlePlay": "https://play.google.com/store/apps/details?id=com.yashchuk.trackai"
+        "googlePlay": "https://play.google.com/store/apps/details?gl=us&id=com.yashchuk.trackai"
       },
       "iconPath": "/icons/trackai.png",
       "screenshots": [],
@@ -79,13 +80,18 @@
       "storeMetrics": {
         "ios": {
           "stars": 4.7,
-          "ratingCountDisplay": "648",
+          "ratingCountDisplay": "650",
           "country": "PL",
-          "observedAt": "2026-12-14"
+          "observedAt": "2026-12-23",
+          "sourceAge": "2 ngày trước"
         },
         "android": {
           "downloadTier": "100K+",
-          "observedAt": "2026-12-14"
+          "stars": 4.8,
+          "reviewCountDisplay": "5.48K",
+          "locale": "US",
+          "observedAt": "2026-12-23",
+          "sourceAge": "5 ngày trước"
         }
       },
       "revenueObservations": [
@@ -148,12 +154,13 @@
     {
       "slug": "mahlzait",
       "traffic": {
-        "value": 5485,
+        "value": 6700,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/mahlzait.de/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "Mahlzait",
       "tagline": "Ghi lại bữa ăn qua ảnh, video, barcode với dữ liệu dinh dưỡng minh bạch.",
@@ -162,7 +169,7 @@
       "homepageUrl": "https://www.mahlzait.de/",
       "storeUrls": {
         "appStore": "https://apps.apple.com/us/app/calorie-counter-ai-mahlzait/id6747400456",
-        "googlePlay": "https://play.google.com/store/apps/details?id=com.promptit.mytemple"
+        "googlePlay": "https://play.google.com/store/apps/details?gl=de&id=com.promptit.mytemple"
       },
       "iconPath": "/icons/mahlzait.png",
       "screenshots": [],
@@ -173,8 +180,10 @@
       "storeMetrics": {
         "android": {
           "downloadTier": "10K+",
-          "observedAt": "2026-12-14",
-          "sourceAge": "khoảng 3 ngày trước"
+          "stars": 4.7,
+          "reviewCountDisplay": "222",
+          "locale": "DE",
+          "observedAt": "2026-12-23"
         }
       },
       "revenueObservations": [
@@ -204,7 +213,7 @@
       "source": "app_store",
       "homepageUrl": "https://apps.apple.com/vn/app/fitcal-calorie-counter/id6739812257",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/vn/app/fitcal-calorie-counter/id6739812257",
+        "appStore": "https://apps.apple.com/us/app/fitcal-calorie-counter/id6739812257",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.lucasqueiroga.fitcal"
       },
       "iconPath": "/icons/fitcal.png",
@@ -214,6 +223,13 @@
         "android": {
           "downloadTier": "100K+",
           "observedAt": "2026-12-14"
+        },
+        "ios": {
+          "stars": 4.7,
+          "ratingCountDisplay": "135",
+          "country": "US",
+          "observedAt": "2026-12-23",
+          "sourceAge": "2 ngày trước"
         }
       },
       "revenueObservations": [
@@ -238,12 +254,13 @@
     {
       "slug": "chefgpt",
       "traffic": {
-        "value": 30512,
+        "value": 20300,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/chefgpt.xyz/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-23"
       },
       "name": "ChefGPT",
       "tagline": "Giúp theo dõi calo và tạo kế hoạch ăn uống tự động, từ nguyên liệu đến món ăn.",
@@ -332,5 +349,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-23"
 }
