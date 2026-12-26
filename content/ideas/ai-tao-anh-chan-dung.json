@@ -55,7 +55,9 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://www.fastpassphoto.com/",
-      "storeUrls": {},
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/fastpassphoto/id6788581192"
+      },
       "iconPath": "/icons/fpp.png",
       "screenshots": [],
       "country": "US",
@@ -226,5 +228,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-26"
 }

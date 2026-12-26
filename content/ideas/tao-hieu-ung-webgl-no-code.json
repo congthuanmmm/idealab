@@ -1,0 +1,63 @@
+{
+  "slug": "tao-hieu-ung-webgl-no-code",
+  "status": "published",
+  "title": "Tạo hiệu ứng tương tác WebGL",
+  "tagline": "Tùy chỉnh nền chuyển động và xuất đoạn nhúng cho website.",
+  "emoji": "✨",
+  "color": "purple",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 3,
+    "max": 6
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: vài mẫu shader/gradient tự thiết kế, chỉnh tham số trực quan, xem trước và xuất đoạn nhúng. Phụ thuộc vào WebGL, tương thích trình duyệt và hiệu năng GPU; không cần dựng nguyên editor hoàn chỉnh.",
+    "audience": "Web designer, freelancer và người build landing page.",
+    "retention": "Lưu bộ hiệu ứng và tạo biến thể mới cho mỗi dự án."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Tạo hiệu ứng tương tác WebGL",
+      "Unicorn Studio"
+    ]
+  },
+  "products": [
+    {
+      "slug": "unicorn-studio",
+      "name": "Unicorn Studio",
+      "tagline": "Thiết kế đồ họa chuyển động tương tác WebGL và nhúng vào website.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://www.unicorn.studio/",
+      "traffic": {
+        "value": 119230,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Semrush (ước tính)",
+        "sourceUrl": "https://www.semrush.com/website/unicorn.studio/overview/",
+        "fetchedAt": "2026-12-26"
+      },
+      "trafficReference": {
+        "url": "https://www.semrush.com/website/unicorn.studio/overview/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/unicorn-studio.svg",
+      "research": {
+        "launch": "05/2025 (open beta; bản mời từ 2024)",
+        "launchUrl": "https://www.linkedin.com/posts/joshua-windatt_unicornstudio-webdesign-nocode-activity-7326519265421893633-NB95",
+        "mvp": "MVP: vài mẫu shader/gradient tự thiết kế, chỉnh tham số trực quan, xem trước và xuất đoạn nhúng. Phụ thuộc vào WebGL, tương thích trình duyệt và hiệu năng GPU; không cần dựng nguyên editor hoàn chỉnh."
+      }
+    }
+  ],
+  "updatedAt": "2026-12-26"
+}

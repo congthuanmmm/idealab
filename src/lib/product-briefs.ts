@@ -4,6 +4,12 @@ type Evidence = readonly [sourceUrl: string, ...features: SourcedFeature[]];
 // Mỗi dòng tóm tắt mô tả của nhà phát triển trên URL đi kèm.
 const checkedAt = "2026-12-02";
 const evidence: Readonly<Record<string, Evidence>> = {
+  "autoshorts": ["https://www.producthunt.com/products/autoshorts-ai", "Sinh video riêng từ chủ đề hoặc mô tả đã chọn.", "Hẹn lịch và đăng video lên tài khoản mạng xã hội kết nối."],
+  "superx": ["https://www.producthunt.com/products/superx?launch=superx", "Soạn và xếp lịch bài viết cho X.", "Tìm cảm hứng theo nội dung thịnh hành và theo dõi phân tích."],
+  "raphael-ai": ["https://raphael.app/about", "Nhập mô tả để sinh hình ảnh từ các mô hình AI.", "Chọn mô hình và dùng credit để truy cập các tùy chọn cao cấp."],
+  "cap": ["https://cap.so/blog/cap-public-beta-launch", "Ghi màn hình, webcam và mic ngay từ trình duyệt.", "Tạo link chia sẻ và nhận bình luận hoặc phản ứng của người xem."],
+  "unicorn-studio": ["https://www.unicorn.studio/", "Thiết kế đồ họa chuyển động và hiệu ứng tương tác trực quan.", "Xuất cảnh đồ họa để nhúng vào website hoặc làm nội dung hình ảnh."],
+
   "openalternative": [
     "https://openalternative.co/",
     "Tìm công cụ mã nguồn mở thay thế phần mềm quen thuộc.",
@@ -442,7 +448,7 @@ export type ProductBrief = {
 export function getProductBrief(slug: string): ProductBrief | null {
   if (!Object.hasOwn(evidence, slug)) return null;
   const [sourceUrl, ...features] = evidence[slug];
-  const checked = ["openalternative", "bentopdf", "trupeer", "react-bits", "outrank"] .includes(slug) ? "2026-12-23" : ["youform", "napkin-ai", "wanderboat"].includes(slug) ? "2026-12-20" : checkedAt;
+  const checked = ["autoshorts", "superx", "raphael-ai", "cap", "unicorn-studio"].includes(slug) ? "2026-12-26" : ["openalternative", "bentopdf", "trupeer", "react-bits", "outrank"] .includes(slug) ? "2026-12-23" : ["youform", "napkin-ai", "wanderboat"].includes(slug) ? "2026-12-20" : checkedAt;
   return { checkedAt: checked, features: features.map((feature) => (
     typeof feature === "string"
       ? { text: feature, sourceUrl }

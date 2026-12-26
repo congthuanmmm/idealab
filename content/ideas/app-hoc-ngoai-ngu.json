@@ -82,10 +82,10 @@
         },
         "ios": {
           "stars": 4.5,
-          "ratingCountDisplay": "67",
+          "ratingCountDisplay": "68",
           "country": "US",
-          "observedAt": "2026-12-23",
-          "sourceAge": "5 ngày trước"
+          "observedAt": "2026-12-26",
+          "sourceAge": "2 ngày trước"
         }
       },
       "revenueObservations": [
@@ -151,11 +151,11 @@
       ],
       "storeMetrics": {
         "ios": {
-          "stars": 1,
-          "ratingCountDisplay": "1",
+          "stars": 3.7,
+          "ratingCountDisplay": "3",
           "country": "US",
-          "observedAt": "2026-12-23",
-          "sourceAge": "3 tuần trước"
+          "observedAt": "2026-12-26",
+          "sourceAge": "2 ngày trước"
         },
         "android": {
           "downloadTier": "1K+",
@@ -307,7 +307,9 @@
       "kind": "saas",
       "source": "web",
       "homepageUrl": "https://www.brillapp.com/",
-      "storeUrls": {},
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/brill-language-at-first-sight/id1597979986"
+      },
       "iconPath": "/icons/brill.png",
       "screenshots": [],
       "trafficReference": {
@@ -324,8 +326,16 @@
           "checkedAt": "2026-12-23",
           "estimate": false
         }
-      ]
+      ],
+      "storeMetrics": {
+        "ios": {
+          "stars": 3.9,
+          "ratingCountDisplay": "31",
+          "country": "US",
+          "observedAt": "2026-12-26"
+        }
+      }
     }
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-26"
 }

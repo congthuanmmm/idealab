@@ -1,0 +1,67 @@
+{
+  "slug": "quay-man-hinh-va-chia-se",
+  "status": "published",
+  "title": "Quay màn hình và chia sẻ video",
+  "tagline": "Ghi thao tác, sau đó chia sẻ qua link hoặc tải video xuống.",
+  "emoji": "📹",
+  "color": "blue",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: dùng API ghi màn hình của trình duyệt, nén và tải lên object storage, phát qua link với quyền riêng tư. Phụ thuộc vào khả năng capture và chi phí lưu trữ/băng thông.",
+    "audience": "Đội hỗ trợ, freelancer, giáo viên và nhóm làm việc từ xa.",
+    "retention": "Quay bản hướng dẫn mới và cập nhật video theo mỗi thay đổi."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Quay màn hình và chia sẻ video",
+      "Cap"
+    ]
+  },
+  "products": [
+    {
+      "slug": "cap",
+      "name": "Cap",
+      "tagline": "Quay màn hình hoặc webcam và chia sẻ video qua đường dẫn.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://cap.so/",
+      "traffic": {
+        "value": 304100,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/cap.so/",
+        "fetchedAt": "2026-12-26"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/cap.so/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/cap.svg",
+      "research": {
+        "launch": "25/04/2024 (public beta)",
+        "launchUrl": "https://cap.so/blog/cap-public-beta-launch",
+        "mvp": "MVP: dùng API ghi màn hình của trình duyệt, nén và tải lên object storage, phát qua link với quyền riêng tư. Phụ thuộc vào khả năng capture và chi phí lưu trữ/băng thông.",
+        "programUrl": "https://partners.dub.co/cap"
+      },
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/cap-screen-recorder/id6793919856"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-26"
+}

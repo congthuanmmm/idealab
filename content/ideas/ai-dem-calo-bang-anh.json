@@ -80,18 +80,18 @@
       "storeMetrics": {
         "ios": {
           "stars": 4.7,
-          "ratingCountDisplay": "650",
+          "ratingCountDisplay": "651",
           "country": "PL",
-          "observedAt": "2026-12-23",
-          "sourceAge": "2 ngày trước"
+          "observedAt": "2026-12-26",
+          "sourceAge": "hôm qua"
         },
         "android": {
           "downloadTier": "100K+",
           "stars": 4.8,
-          "reviewCountDisplay": "5.48K",
+          "reviewCountDisplay": "5.54K",
           "locale": "US",
-          "observedAt": "2026-12-23",
-          "sourceAge": "5 ngày trước"
+          "observedAt": "2026-12-26",
+          "sourceAge": "hôm qua"
         }
       },
       "revenueObservations": [
@@ -131,13 +131,16 @@
       "storeMetrics": {
         "ios": {
           "stars": 4.7,
-          "ratingCountDisplay": "172",
+          "ratingCountDisplay": "176",
           "country": "US",
-          "observedAt": "2026-12-14"
+          "observedAt": "2026-12-26"
         },
         "android": {
           "downloadTier": "100K+",
-          "observedAt": "2026-12-14"
+          "stars": 4.7,
+          "reviewCountDisplay": "6.86K",
+          "locale": "Không ghi rõ (trang tiếng Anh)",
+          "observedAt": "2026-12-26"
         }
       },
       "revenueObservations": [
@@ -189,17 +192,17 @@
       "revenueObservations": [
         {
           "kind": "revenue",
-          "amount": 8332,
+          "amount": 9133,
           "currency": "USD",
-          "periodLabel": "28 ngày đến 17/12/2026",
+          "periodLabel": "28 ngày đến 23/12/2026",
           "sourceLabel": "Verified Revenues",
           "sourceUrl": "https://verifiedrevenues.app/apps/1129224b-d9ce-489b-9849-804f79fbf3d4"
         },
         {
           "kind": "mrr",
-          "amount": 3590,
+          "amount": 3781,
           "currency": "USD",
-          "periodLabel": "Ảnh chụp 17/12/2026",
+          "periodLabel": "Ảnh chụp 23/12/2026",
           "sourceLabel": "Verified Revenues",
           "sourceUrl": "https://verifiedrevenues.app/apps/1129224b-d9ce-489b-9849-804f79fbf3d4"
         }
@@ -222,7 +225,10 @@
       "storeMetrics": {
         "android": {
           "downloadTier": "100K+",
-          "observedAt": "2026-12-14"
+          "stars": 4.8,
+          "reviewCountDisplay": "10.6K",
+          "locale": "Không ghi rõ (trang tiếng Anh)",
+          "observedAt": "2026-12-26"
         },
         "ios": {
           "stars": 4.7,
@@ -235,17 +241,17 @@
       "revenueObservations": [
         {
           "kind": "revenue",
-          "amount": 607.05,
+          "amount": 464.71,
           "currency": "USD",
-          "periodLabel": "28 ngày đến 17/12/2026",
+          "periodLabel": "28 ngày đến 26/12/2026",
           "sourceLabel": "Verified Revenues",
           "sourceUrl": "https://verifiedrevenues.app/apps/a70145ed-93e2-45be-ad29-e878aa3aed0c"
         },
         {
           "kind": "mrr",
-          "amount": 3646,
+          "amount": 3514,
           "currency": "USD",
-          "periodLabel": "Ảnh chụp 17/12/2026",
+          "periodLabel": "Ảnh chụp 26/12/2026",
           "sourceLabel": "Verified Revenues",
           "sourceUrl": "https://verifiedrevenues.app/apps/a70145ed-93e2-45be-ad29-e878aa3aed0c"
         }
@@ -280,14 +286,17 @@
       "storeMetrics": {
         "ios": {
           "stars": 4.4,
-          "ratingCountDisplay": "246",
+          "ratingCountDisplay": "248",
           "country": "US",
-          "observedAt": "2026-12-14",
+          "observedAt": "2026-12-26",
           "sourceAge": "hôm qua"
         },
         "android": {
           "downloadTier": "100K+",
-          "observedAt": "2026-12-14"
+          "stars": 4.0,
+          "reviewCountDisplay": "2.2K",
+          "locale": "Không ghi rõ (trang tiếng Anh)",
+          "observedAt": "2026-12-26"
         }
       },
       "revenueObservations": [
@@ -331,8 +340,10 @@
         },
         "android": {
           "downloadTier": "10K+",
-          "observedAt": "2026-12-14",
-          "sourceAge": "khoảng 3 ngày trước"
+          "stars": 4.4,
+          "reviewCountDisplay": "1.22K",
+          "locale": "Không ghi rõ (trang tiếng Anh)",
+          "observedAt": "2026-12-26"
         }
       },
       "developer": "Promi LLC",
@@ -349,5 +360,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-26"
 }
