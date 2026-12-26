@@ -273,12 +273,13 @@
     {
       "slug": "saikyo-llc",
       "traffic": {
-        "value": 268564,
+        "value": 46000,
         "unit": "visits",
-        "period": "unknown",
-        "source": "Similarweb",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
         "sourceUrl": "https://www.similarweb.com/website/clipster.gg/",
-        "fetchedAt": "2026-11-30"
+        "fetchedAt": "2026-12-26"
       },
       "name": "Clipster",
       "tagline": "Nền tảng kết nối nhãn hàng với influencer và quản lý chiến dịch",
@@ -286,7 +287,8 @@
       "source": "web",
       "homepageUrl": "https://www.clipster.com/",
       "storeUrls": {
-        "appStore": "https://apps.apple.com/vn/app/clipster-get-paid-for-content/id6746810841"
+        "appStore": "https://apps.apple.com/vn/app/clipster-get-paid-for-content/id6746810841",
+        "googlePlay": "https://play.google.com/store/apps/details?hl=en-US&id=gg.clipster"
       },
       "iconPath": "/icons/saikyo-llc.png",
       "screenshots": [],
@@ -313,9 +315,57 @@
           "country": "VN",
           "observedAt": "2026-12-23",
           "sourceAge": "2 tháng trước"
+        },
+        "android": {
+          "downloadTier": "100K+",
+          "stars": 4.5,
+          "reviewCountDisplay": "9.72K",
+          "locale": "en-US",
+          "observedAt": "2026-12-26",
+          "sourceAge": "2 ngày trước"
         }
       }
+    },
+    {
+      "slug": "superx",
+      "name": "SuperX",
+      "tagline": "Soạn và lên lịch nội dung X, theo dõi hiệu suất và tìm cảm hứng.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://superx.so/",
+      "traffic": {
+        "value": 132200,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/superx.so/",
+        "fetchedAt": "2026-12-26"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/superx.so/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/superx.svg",
+      "research": {
+        "launch": "2024–2025 (extension 2024, bản web 2025)",
+        "launchUrl": "https://www.tmaker.io/blog/ready-for-growth-on-x",
+        "mvp": "MVP: soạn, lên lịch và thống kê bài của một tài khoản X qua API chính thức. Quyền truy cập và chi phí API X là phụ thuộc chính. Traffic toàn domain gồm công cụ miễn phí, không phải lượt dùng gói trả phí.",
+        "programUrl": "https://superx.so/affiliates"
+      },
+      "revenueDetails": [
+        {
+          "kind": "mrr",
+          "amount": 14000,
+          "currency": "USD",
+          "periodLabel": "Cuối năm 2025 (tổng kết 09/01/2026)",
+          "sourceLabel": "Tibo Maker (founder)",
+          "sourceUrl": "https://www.tmaker.io/blog/5-6x-revenue-growth-in-1-year-my-2025-review",
+          "checkedAt": "2026-12-26",
+          "estimate": false
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-26"
 }

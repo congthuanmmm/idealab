@@ -61,16 +61,16 @@
       "revenueDetails": [
         {
           "kind": "mrr",
-          "amount": 250000,
+          "amount": 300000,
           "currency": "USD",
-          "periodLabel": "Cuối năm 2025 (bài tổng kết năm)",
+          "periodLabel": "Mốc công bố 21/05/2026",
           "sourceLabel": "Tibo Maker (founder)",
-          "sourceUrl": "https://www.tmaker.io/blog/5-6x-revenue-growth-in-1-year-my-2025-review",
-          "checkedAt": "2026-12-23",
+          "sourceUrl": "https://www.tmaker.io/blog/internet-money-is-lonely-here-s-the-fix",
+          "checkedAt": "2026-12-26",
           "estimate": false
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-26"
 }

@@ -43,8 +43,20 @@
         "url": "https://vaneform.com/e/youform-com",
         "month": "2026-11"
       },
-      "iconPath": "/icons/youform.svg"
+      "iconPath": "/icons/youform.svg",
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 65000,
+          "currency": "USD",
+          "periodLabel": "Dưới 10 tháng kể từ đợt ra mắt chính thức 02/2024",
+          "sourceLabel": "Abhishek (founder), AMA",
+          "sourceUrl": "https://www.reddit.com/r/SaaS/comments/1ic788f/typeform_alternative_i_made_has_crossed_65000_in/",
+          "checkedAt": "2026-12-26",
+          "estimate": false
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-20"
+  "updatedAt": "2026-12-26"
 }

@@ -1,0 +1,63 @@
+{
+  "slug": "ai-tao-anh-tu-van-ban",
+  "status": "published",
+  "title": "AI tạo ảnh từ văn bản",
+  "tagline": "Tạo hình minh họa theo mô tả và lưu bộ ảnh của từng dự án.",
+  "emoji": "🎨",
+  "color": "pink",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 4
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "high",
+  "sections": {
+    "idea": "MVP: nhập prompt, chọn tỷ lệ và mô hình qua API công khai, lưu và tải ảnh. Dùng hạn mức tạo ảnh, không cố tái tạo mô hình miễn phí không giới hạn vì chi phí GPU.",
+    "audience": "Người bán hàng, designer và creator cần hình ảnh minh họa nhanh.",
+    "retention": "Dùng lại mô tả, style và album khi sản xuất nội dung mới."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "AI tạo ảnh từ văn bản",
+      "Raphael AI"
+    ]
+  },
+  "products": [
+    {
+      "slug": "raphael-ai",
+      "name": "Raphael AI",
+      "tagline": "Tạo ảnh từ mô tả bằng nhiều mô hình AI trên trình duyệt.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://raphael.app/",
+      "traffic": {
+        "value": 2300000,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/raphael.app/",
+        "fetchedAt": "2026-12-26"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/raphael.app/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/raphael-ai.svg",
+      "research": {
+        "launch": "01/2025",
+        "launchUrl": "https://raphael.app/about",
+        "mvp": "MVP: nhập prompt, chọn tỷ lệ và mô hình qua API công khai, lưu và tải ảnh. Dùng hạn mức tạo ảnh, không cố tái tạo mô hình miễn phí không giới hạn vì chi phí GPU."
+      }
+    }
+  ],
+  "updatedAt": "2026-12-26"
+}
