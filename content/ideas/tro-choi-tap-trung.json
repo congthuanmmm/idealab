@@ -1,0 +1,64 @@
+{
+  "slug": "tro-choi-tap-trung",
+  "status": "published",
+  "title": "Trò chơi tăng tập trung",
+  "tagline": "Dùng bộ đếm thời gian và phần thưởng để duy trì thói quen.",
+  "emoji": "⏱️",
+  "color": "green",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: bộ đếm phiên tập trung, mục tiêu cá nhân và bộ sưu tập nhân vật minh họa nguyên bản theo điểm kinh nghiệm. Cần thiết kế phần thưởng, chống gian lận và lưu tiến độ; không cần cộng đồng nhiều người ở bản đầu.",
+    "audience": "Sinh viên, freelancer và người làm việc tại nhà.",
+    "retention": "Tích lũy điểm, hoàn thành mục tiêu và mở khóa vật phẩm."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Trò chơi tăng tập trung",
+      "Focumon"
+    ]
+  },
+  "products": [
+    {
+      "slug": "focumon",
+      "name": "Focumon",
+      "tagline": "Biến thời gian học và làm việc thành trò chơi thu thập nhân vật.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://www.focumon.com/",
+      "traffic": {
+        "value": 292720,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Semrush (ước tính)",
+        "sourceUrl": "https://www.semrush.com/website/focumon.com/overview/",
+        "fetchedAt": "2026-12-29"
+      },
+      "trafficReference": {
+        "url": "https://www.semrush.com/website/focumon.com/overview/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/focumon.svg",
+      "research": {
+        "launch": "2024 (mốc công bố Product Hunt 17/08/2024)",
+        "launchUrl": "https://www.producthunt.com/leaderboard/daily/2024/8/17",
+        "mvp": "MVP: bộ đếm phiên tập trung, mục tiêu cá nhân và bộ sưu tập nhân vật minh họa nguyên bản theo điểm kinh nghiệm. Cần thiết kế phần thưởng, chống gian lận và lưu tiến độ; không cần cộng đồng nhiều người ở bản đầu.",
+        "programUrl": "https://www.focumon.com/affiliate_program"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-29"
+}

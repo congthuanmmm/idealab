@@ -1,0 +1,82 @@
+{
+  "slug": "ai-on-tap-tu-tai-lieu",
+  "status": "published",
+  "title": "AI ôn tập từ tài liệu",
+  "tagline": "Chuyển tài liệu học thành bộ câu hỏi và thẻ ghi nhớ.",
+  "emoji": "📚",
+  "color": "blue",
+  "platform": "both",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: tải PDF hoặc ghi chú, trích văn bản, dùng LLM tạo thẻ ghi nhớ và câu hỏi có dẫn nguồn, lưu tiến độ ôn. Phụ thuộc OCR, chất lượng câu hỏi và chi phí API; chưa cần mô phỏng 3D.",
+    "audience": "Học sinh, sinh viên và người ôn thi.",
+    "retention": "Ôn mỗi ngày, dùng lại bộ thẻ và theo dõi chủ đề yếu."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "AI ôn tập từ tài liệu",
+      "Studley AI"
+    ]
+  },
+  "products": [
+    {
+      "slug": "studley",
+      "name": "Studley AI",
+      "tagline": "Tạo flashcard, bài kiểm tra và gia sư từ tài liệu học.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://www.studley.ai/",
+      "traffic": {
+        "value": 1100000,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/studley.ai/",
+        "fetchedAt": "2026-12-29"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/studley.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/studley.svg",
+      "research": {
+        "launch": "2025 (nhóm sáng lập nói đã hoạt động một năm trong video công bố 2 triệu người dùng năm 2026)",
+        "launchUrl": "https://www.youtube.com/watch?v=bkFdt-8npFk",
+        "mvp": "MVP: tải PDF hoặc ghi chú, trích văn bản, dùng LLM tạo thẻ ghi nhớ và câu hỏi có dẫn nguồn, lưu tiến độ ôn. Phụ thuộc OCR, chất lượng câu hỏi và chi phí API; chưa cần mô phỏng 3D."
+      },
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/studley-ai-study-tutor/id6744783834",
+        "googlePlay": "https://play.google.com/store/apps/details?hl=en&id=ai.studley.app"
+      },
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.7,
+          "ratingCountDisplay": "4.8K",
+          "country": "US",
+          "observedAt": "2026-12-29"
+        },
+        "android": {
+          "downloadTier": "1M+",
+          "locale": "Không ghi rõ (trang tiếng Anh)",
+          "observedAt": "2026-12-29",
+          "stars": 4.6,
+          "reviewCountDisplay": "114K"
+        }
+      }
+    }
+  ],
+  "updatedAt": "2026-12-29"
+}

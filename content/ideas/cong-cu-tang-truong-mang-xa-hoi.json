@@ -311,18 +311,16 @@
       "storeMetrics": {
         "ios": {
           "stars": 5,
-          "ratingCountDisplay": "3",
+          "ratingCountDisplay": "4",
           "country": "VN",
-          "observedAt": "2026-12-23",
-          "sourceAge": "2 tháng trước"
+          "observedAt": "2026-12-29"
         },
         "android": {
           "downloadTier": "100K+",
-          "stars": 4.5,
-          "reviewCountDisplay": "9.72K",
           "locale": "en-US",
-          "observedAt": "2026-12-26",
-          "sourceAge": "2 ngày trước"
+          "observedAt": "2026-12-29",
+          "stars": 4.5,
+          "reviewCountDisplay": "9.83K"
         }
       }
     },
@@ -367,5 +365,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26"
+  "updatedAt": "2026-12-29"
 }

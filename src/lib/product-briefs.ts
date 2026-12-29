@@ -4,6 +4,13 @@ type Evidence = readonly [sourceUrl: string, ...features: SourcedFeature[]];
 // Mỗi dòng tóm tắt mô tả của nhà phát triển trên URL đi kèm.
 const checkedAt = "2026-12-02";
 const evidence: Readonly<Record<string, Evidence>> = {
+  "studley": ["https://www.studley.ai/", "Chuyển PDF, bài ghi âm và ghi chú thành bộ tài liệu học.", "Tạo thẻ ghi nhớ, câu hỏi luyện tập và theo dõi tiến độ ôn thi."],
+  "focumon": ["https://www.focumon.com/about", "Bắt đầu phiên tập trung và nghỉ giải lao linh hoạt.", "Tích lũy phần thưởng và kinh nghiệm để thu thập, nâng cấp nhân vật."],
+  "t3-chat": ["https://t3.chat/faq", "Trò chuyện với các mô hình AI khác nhau trong cùng giao diện.", "Quản lý hạn mức sử dụng và dùng khóa API riêng khi cần."],
+  "kuse": ["https://www.kuse.ai/", "Gom tài liệu và ghi chú trên bảng làm việc AI.", "Dùng nguồn trong dự án để tạo báo cáo, tài liệu và bản trình bày."],
+  "storyshort": ["https://storyshort.ai/about", "Tạo video ngắn hoàn chỉnh từ ý tưởng.", "Lên lịch để vận hành kênh video ngắn với các mẫu nội dung."],
+  "laper": ["https://laper.ai/our-story", "Soạn kịch bản với định dạng cảnh và lời thoại.", "Quản lý nội dung theo nhân vật, địa điểm và sử dụng AI trong bản thảo."],
+
   "autoshorts": ["https://www.producthunt.com/products/autoshorts-ai", "Sinh video riêng từ chủ đề hoặc mô tả đã chọn.", "Hẹn lịch và đăng video lên tài khoản mạng xã hội kết nối."],
   "superx": ["https://www.producthunt.com/products/superx?launch=superx", "Soạn và xếp lịch bài viết cho X.", "Tìm cảm hứng theo nội dung thịnh hành và theo dõi phân tích."],
   "raphael-ai": ["https://raphael.app/about", "Nhập mô tả để sinh hình ảnh từ các mô hình AI.", "Chọn mô hình và dùng credit để truy cập các tùy chọn cao cấp."],
@@ -448,7 +455,7 @@ export type ProductBrief = {
 export function getProductBrief(slug: string): ProductBrief | null {
   if (!Object.hasOwn(evidence, slug)) return null;
   const [sourceUrl, ...features] = evidence[slug];
-  const checked = ["autoshorts", "superx", "raphael-ai", "cap", "unicorn-studio"].includes(slug) ? "2026-12-26" : ["openalternative", "bentopdf", "trupeer", "react-bits", "outrank"] .includes(slug) ? "2026-12-23" : ["youform", "napkin-ai", "wanderboat"].includes(slug) ? "2026-12-20" : checkedAt;
+  const checked = ["studley", "focumon", "t3-chat", "kuse", "storyshort", "laper"].includes(slug) ? "2026-12-29" : ["autoshorts", "superx", "raphael-ai", "cap", "unicorn-studio"].includes(slug) ? "2026-12-26" : ["openalternative", "bentopdf", "trupeer", "react-bits", "outrank"] .includes(slug) ? "2026-12-23" : ["youform", "napkin-ai", "wanderboat"].includes(slug) ? "2026-12-20" : checkedAt;
   return { checkedAt: checked, features: features.map((feature) => (
     typeof feature === "string"
       ? { text: feature, sourceUrl }

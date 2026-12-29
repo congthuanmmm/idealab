@@ -1,0 +1,75 @@
+{
+  "slug": "khong-gian-lam-viec-ai-tu-tai-lieu",
+  "status": "published",
+  "title": "Không gian làm việc AI từ tài liệu",
+  "tagline": "Gom nguồn và tạo báo cáo trong một bảng trực quan.",
+  "emoji": "🗂️",
+  "color": "blue",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: tạo bảng nguồn gồm tài liệu và ghi chú, hỏi đáp theo tài liệu bằng tìm kiếm ngữ nghĩa và xuất một báo cáo có nguồn. Phụ thuộc xử lý tệp và độ chính xác trích dẫn; không cần tích hợp hàng nghìn dịch vụ hay agent tự trị.",
+    "audience": "Nhóm nhỏ, chuyên viên tư vấn, người làm nội dung.",
+    "retention": "Tái sử dụng nguồn và bố cục báo cáo theo từng dự án."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Không gian làm việc AI từ tài liệu",
+      "Kuse"
+    ]
+  },
+  "products": [
+    {
+      "slug": "kuse",
+      "name": "Kuse",
+      "tagline": "Bảng làm việc trực quan gom tài liệu, ghi chú và đầu ra AI.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://www.kuse.ai/",
+      "traffic": {
+        "value": 123400,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/kuse.ai/",
+        "fetchedAt": "2026-12-29"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/kuse.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/kuse.svg",
+      "research": {
+        "launch": "Có giới thiệu công khai 11/2024; Product Hunt 15/08/2025",
+        "launchUrl": "https://www.linkedin.com/posts/kusehq_ai-keeps-getting-better-shouldnt-the-way-activity-7262495640054546432-qbTz",
+        "mvp": "MVP: tạo bảng nguồn gồm tài liệu và ghi chú, hỏi đáp theo tài liệu bằng tìm kiếm ngữ nghĩa và xuất một báo cáo có nguồn. Phụ thuộc xử lý tệp và độ chính xác trích dẫn; không cần tích hợp hàng nghìn dịch vụ hay agent tự trị."
+      },
+      "revenueDetails": [
+        {
+          "kind": "arr",
+          "amount": 9000000,
+          "currency": "USD",
+          "periodLabel": "ARR công bố 15/08/2025 (không phải tiền thực thu)",
+          "sourceLabel": "Thông cáo của Kuse.ai",
+          "sourceUrl": "https://www.einpresswire.com/article/839443808/kuse-ai-reaches-9m-arr-in-60-days-led-by-21-year-old-growth-lead",
+          "checkedAt": "2026-12-29",
+          "estimate": false
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-29"
+}

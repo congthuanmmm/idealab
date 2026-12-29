@@ -1,0 +1,63 @@
+{
+  "slug": "ai-soan-kich-ban-phim",
+  "status": "published",
+  "title": "AI soạn kịch bản phim",
+  "tagline": "Viết, định dạng và quản lý các cảnh phim trong một trình soạn thảo.",
+  "emoji": "🎬",
+  "color": "orange",
+  "platform": "saas",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: trình soạn thảo kịch bản có cấu trúc cảnh, lời thoại và danh sách nhân vật, dùng LLM gợi ý chỉnh đoạn được chọn, xuất bản thảo. Cần hiểu quy cách kịch bản và kiểm soát chi phí token; chưa cần đồng biên tập thời gian thực hoặc tạo phim.",
+    "audience": "Biên kịch, đạo diễn và nhà sản xuất video.",
+    "retention": "Cập nhật nhân vật và các cảnh theo bản thảo."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "AI soạn kịch bản phim",
+      "Laper"
+    ]
+  },
+  "products": [
+    {
+      "slug": "laper",
+      "name": "Laper",
+      "tagline": "Soạn kịch bản phim và quản lý cảnh, nhân vật với AI.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://laper.ai/",
+      "traffic": {
+        "value": 100200,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/laper.ai/",
+        "fetchedAt": "2026-12-29"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/laper.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/laper.svg",
+      "research": {
+        "launch": "Beta có mã mời 12/2025; mở bản chính thức 05/2026",
+        "launchUrl": "https://www.aitntnews.com/newDetail.html?newId=20858",
+        "mvp": "MVP: trình soạn thảo kịch bản có cấu trúc cảnh, lời thoại và danh sách nhân vật, dùng LLM gợi ý chỉnh đoạn được chọn, xuất bản thảo. Cần hiểu quy cách kịch bản và kiểm soát chi phí token; chưa cần đồng biên tập thời gian thực hoặc tạo phim."
+      }
+    }
+  ],
+  "updatedAt": "2026-12-29"
+}
