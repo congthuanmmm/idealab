@@ -87,11 +87,10 @@
         },
         "android": {
           "downloadTier": "100K+",
-          "stars": 4.8,
-          "reviewCountDisplay": "5.54K",
           "locale": "US",
-          "observedAt": "2026-12-26",
-          "sourceAge": "hôm qua"
+          "observedAt": "2026-12-29",
+          "stars": 4.8,
+          "reviewCountDisplay": "5.65K"
         }
       },
       "revenueObservations": [
@@ -131,16 +130,16 @@
       "storeMetrics": {
         "ios": {
           "stars": 4.7,
-          "ratingCountDisplay": "176",
+          "ratingCountDisplay": "177",
           "country": "US",
-          "observedAt": "2026-12-26"
+          "observedAt": "2026-12-29"
         },
         "android": {
           "downloadTier": "100K+",
-          "stars": 4.7,
-          "reviewCountDisplay": "6.86K",
           "locale": "Không ghi rõ (trang tiếng Anh)",
-          "observedAt": "2026-12-26"
+          "observedAt": "2026-12-29",
+          "stars": 4.7,
+          "reviewCountDisplay": "6.99K"
         }
       },
       "revenueObservations": [
@@ -183,10 +182,10 @@
       "storeMetrics": {
         "android": {
           "downloadTier": "10K+",
-          "stars": 4.7,
-          "reviewCountDisplay": "222",
           "locale": "DE",
-          "observedAt": "2026-12-23"
+          "observedAt": "2026-12-29",
+          "stars": 4.8,
+          "reviewCountDisplay": "230"
         }
       },
       "revenueObservations": [
@@ -286,10 +285,9 @@
       "storeMetrics": {
         "ios": {
           "stars": 4.4,
-          "ratingCountDisplay": "248",
+          "ratingCountDisplay": "249",
           "country": "US",
-          "observedAt": "2026-12-26",
-          "sourceAge": "hôm qua"
+          "observedAt": "2026-12-29"
         },
         "android": {
           "downloadTier": "100K+",
@@ -360,5 +358,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26"
+  "updatedAt": "2026-12-29"
 }

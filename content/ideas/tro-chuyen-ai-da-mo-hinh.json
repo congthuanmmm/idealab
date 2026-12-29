@@ -1,0 +1,73 @@
+{
+  "slug": "tro-chuyen-ai-da-mo-hinh",
+  "status": "published",
+  "title": "Trò chuyện AI đa mô hình",
+  "tagline": "Chọn mô hình phù hợp trong cùng giao diện chat.",
+  "emoji": "💬",
+  "color": "purple",
+  "platform": "both",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: giao diện hội thoại có chọn giữa hai API LLM, lưu lịch sử cục bộ và đồng bộ theo tài khoản. Phụ thuộc hạn mức, chi phí token và độ trễ của nhà cung cấp.",
+    "audience": "Người dùng nhiều trợ lý AI, lập trình viên và creator.",
+    "retention": "Lưu cuộc trò chuyện và đổi mô hình khi nhu cầu thay đổi."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Trò chuyện AI đa mô hình",
+      "T3 Chat"
+    ]
+  },
+  "products": [
+    {
+      "slug": "t3-chat",
+      "name": "T3 Chat",
+      "tagline": "Một giao diện nhanh cho nhiều mô hình AI qua API.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://t3.chat/",
+      "traffic": {
+        "value": 238900,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/t3.chat/",
+        "fetchedAt": "2026-12-29"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/t3.chat/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/t3-chat.svg",
+      "research": {
+        "launch": "01/2025 (video công bố của founder)",
+        "launchUrl": "https://www.youtube.com/watch?v=QLvIoi2s1zY",
+        "mvp": "MVP: giao diện hội thoại có chọn giữa hai API LLM, lưu lịch sử cục bộ và đồng bộ theo tài khoản. Phụ thuộc hạn mức, chi phí token và độ trễ của nhà cung cấp."
+      },
+      "storeUrls": {
+        "googlePlay": "https://play.google.com/store/apps/details?hl=en&id=com.t3.chat"
+      },
+      "storeMetrics": {
+        "android": {
+          "downloadTier": "1K+",
+          "locale": "Không ghi rõ (trang tiếng Anh)",
+          "observedAt": "2026-12-29"
+        }
+      }
+    }
+  ],
+  "updatedAt": "2026-12-29"
+}

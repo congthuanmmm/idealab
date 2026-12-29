@@ -82,10 +82,9 @@
         },
         "ios": {
           "stars": 4.5,
-          "ratingCountDisplay": "68",
+          "ratingCountDisplay": "69",
           "country": "US",
-          "observedAt": "2026-12-26",
-          "sourceAge": "2 ngày trước"
+          "observedAt": "2026-12-29"
         }
       },
       "revenueObservations": [
@@ -337,5 +336,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26"
+  "updatedAt": "2026-12-29"
 }
