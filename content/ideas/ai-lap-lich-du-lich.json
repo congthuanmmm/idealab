@@ -13,7 +13,7 @@
     "US"
   ],
   "competition": "high",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "slug": "ai-lap-lich-du-lich",
   "title": "AI lập lịch du lịch",
   "tagline": "Gợi ý lịch trình theo sở thích, kèm bản đồ và link đặt dịch vụ.",
@@ -67,9 +67,9 @@
       "storeMetrics": {
         "ios": {
           "stars": 4.7,
-          "ratingCountDisplay": "917",
+          "ratingCountDisplay": "924",
           "country": "US",
-          "observedAt": "2026-12-29"
+          "observedAt": "2027-01-01"
         }
       }
     },
@@ -92,16 +92,16 @@
       "storeMetrics": {
         "ios": {
           "stars": 4.7,
-          "ratingCountDisplay": "348",
+          "ratingCountDisplay": "356",
           "country": "US",
-          "observedAt": "2026-12-29"
+          "observedAt": "2027-01-01"
         },
         "android": {
           "downloadTier": "100K+",
           "locale": "en-US",
-          "observedAt": "2026-12-29",
+          "observedAt": "2027-01-01",
           "stars": 4.1,
-          "reviewCountDisplay": "416"
+          "reviewCountDisplay": "419"
         }
       }
     }

@@ -1,0 +1,83 @@
+{
+  "slug": "tro-choi-do-dia-ly",
+  "status": "published",
+  "title": "Trò chơi đố địa lý",
+  "tagline": "Đoán địa điểm trên bản đồ theo câu hỏi mỗi ngày.",
+  "emoji": "🗺️",
+  "color": "green",
+  "platform": "both",
+  "monetization": [
+    "ads",
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 1,
+    "max": 3
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: mỗi ngày 5 câu hỏi thể thao do mình biên soạn, người chơi đánh dấu trên bản đồ và chấm điểm theo khoảng cách; chia sẻ điểm. Phụ thuộc bản đồ công khai có giấy phép và nội dung câu hỏi có nguồn; không cần mạng xã hội hay bảng xếp hạng đông người để chơi.",
+    "audience": "Người yêu thể thao, lịch sử và địa lý.",
+    "retention": "Chuỗi ngày chơi và câu hỏi mới mỗi ngày."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Trò chơi đố địa lý",
+      "GeoSports (GeoGames)"
+    ]
+  },
+  "products": [
+    {
+      "slug": "geosports",
+      "name": "GeoSports (GeoGames)",
+      "tagline": "Đố vui địa lý thể thao hằng ngày; số liệu cửa hàng của app GeoGames chung.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://geosports.app/",
+      "traffic": {
+        "value": 597100,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/geosports.app/",
+        "fetchedAt": "2027-01-01"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/geosports.app/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/geosports.svg",
+      "research": {
+        "launch": "05/2026 (founder chia sẻ đợt ra mắt)",
+        "launchUrl": "https://www.linkedin.com/posts/frank27_15-days-ago-i-launched-a-daily-sports-geography-activity-7462628749595860992-7_WJ",
+        "mvp": "MVP: mỗi ngày 5 câu hỏi thể thao do mình biên soạn, người chơi đánh dấu trên bản đồ và chấm điểm theo khoảng cách; chia sẻ điểm. Phụ thuộc bản đồ công khai có giấy phép và nội dung câu hỏi có nguồn; không cần mạng xã hội hay bảng xếp hạng đông người để chơi."
+      },
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/geogames-daily-challenges/id6783482745",
+        "googlePlay": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.rhinostudios.geogames"
+      },
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.9,
+          "ratingCountDisplay": "840",
+          "country": "US",
+          "observedAt": "2027-01-01"
+        },
+        "android": {
+          "stars": 4.9,
+          "reviewCountDisplay": "67",
+          "downloadTier": "1K+",
+          "locale": "US (trang tiếng Anh)",
+          "observedAt": "2027-01-01"
+        }
+      }
+    }
+  ],
+  "updatedAt": "2027-01-01"
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "ai-ghi-chu-giong-noi",
+  "status": "published",
+  "title": "AI ghi chú giọng nói",
+  "tagline": "Chuyển ghi âm thành ghi chú có thể tìm kiếm và hỏi đáp.",
+  "emoji": "🎙️",
+  "color": "purple",
+  "platform": "both",
+  "monetization": [
+    "subscription"
+  ],
+  "devTimeWeeks": {
+    "min": 2,
+    "max": 5
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: ghi âm trên web, dùng API chuyển giọng nói thành văn bản, tóm tắt và tìm kiếm trong ghi chú cá nhân. Phụ thuộc chi phí nhận dạng âm thanh, độ chính xác và quyền riêng tư; bắt đầu với ghi chú cá nhân, không tự ghi âm người khác.",
+    "audience": "Creator, người làm việc tri thức và nhóm nhỏ.",
+    "retention": "Thư viện ghi chú cá nhân tăng giá trị khi dùng thường xuyên."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "AI ghi chú giọng nói",
+      "Voicenotes"
+    ]
+  },
+  "products": [
+    {
+      "slug": "voicenotes",
+      "name": "Voicenotes",
+      "tagline": "Ghi âm, chuyển giọng nói thành văn bản và hỏi lại ghi chú bằng AI.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://voicenotes.com/",
+      "traffic": {
+        "value": 123400,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/voicenotes.com/",
+        "fetchedAt": "2027-01-01"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/voicenotes.com/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/voicenotes.svg",
+      "research": {
+        "launch": "04/2024 (release notes; Product Hunt 13/05/2024)",
+        "launchUrl": "https://help.voicenotes.com/en/articles/9220745-release-notes",
+        "mvp": "MVP: ghi âm trên web, dùng API chuyển giọng nói thành văn bản, tóm tắt và tìm kiếm trong ghi chú cá nhân. Phụ thuộc chi phí nhận dạng âm thanh, độ chính xác và quyền riêng tư; bắt đầu với ghi chú cá nhân, không tự ghi âm người khác.",
+        "programUrl": "https://refer.voicenotes.com/signup"
+      },
+      "storeUrls": {
+        "appStore": "https://apps.apple.com/us/app/voicenotes-ai-notes-meetings/id6483293628",
+        "googlePlay": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.app.voicenotes"
+      },
+      "storeMetrics": {
+        "ios": {
+          "stars": 4.8,
+          "ratingCountDisplay": "7.4K",
+          "country": "US",
+          "observedAt": "2027-01-01"
+        },
+        "android": {
+          "stars": 3.9,
+          "reviewCountDisplay": "2.73K",
+          "downloadTier": "100K+",
+          "locale": "US (trang tiếng Anh)",
+          "observedAt": "2027-01-01"
+        }
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 100000,
+          "currency": "USD",
+          "periodLabel": "Doanh thu thuê bao lũy kế đến thời điểm bài báo 13/05/2024; công ty tự công bố",
+          "sourceLabel": "TechCrunch dẫn số liệu công ty",
+          "sourceUrl": "https://techcrunch.com/2024/05/13/buymeacoffees-founder-has-built-an-ai-powered-voice-note-app/",
+          "checkedAt": "2027-01-01",
+          "estimate": false
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2027-01-01"
+}

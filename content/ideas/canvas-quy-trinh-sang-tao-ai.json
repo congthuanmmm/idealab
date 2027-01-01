@@ -1,0 +1,65 @@
+{
+  "slug": "canvas-quy-trinh-sang-tao-ai",
+  "status": "published",
+  "title": "Canvas quy trình sáng tạo AI",
+  "tagline": "Nối các bước tạo ảnh thành workflow trực quan.",
+  "emoji": "🎨",
+  "color": "pink",
+  "platform": "saas",
+  "monetization": [
+    "subscription",
+    "one_time"
+  ],
+  "devTimeWeeks": {
+    "min": 3,
+    "max": 6
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: canvas có nút prompt, nút tạo ảnh qua API, nút chọn biến thể và nối kết quả giữa các bước; lưu workflow. Chi phí tạo media, xử lý job và kiểm soát quyền ảnh quan trọng; không cần mô hình riêng hay hệ thống cộng tác toàn doanh nghiệp.",
+    "audience": "Designer, creator và nhóm marketing nhỏ.",
+    "retention": "Lưu và tái sử dụng workflow cho nhiều chiến dịch."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Canvas quy trình sáng tạo AI",
+      "FLORA"
+    ]
+  },
+  "products": [
+    {
+      "slug": "flora-ai",
+      "name": "FLORA",
+      "tagline": "Canvas nối các nút AI để tạo và sửa tư liệu hình ảnh, video.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://flora.ai/",
+      "traffic": {
+        "value": 405000,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/flora.ai/",
+        "fetchedAt": "2027-01-01"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/flora.ai/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/flora-ai.svg",
+      "research": {
+        "launch": "03/2025 (công ty xác nhận launch; có alpha 08/2024)",
+        "launchUrl": "https://flora.ai/careers",
+        "mvp": "MVP: canvas có nút prompt, nút tạo ảnh qua API, nút chọn biến thể và nối kết quả giữa các bước; lưu workflow. Chi phí tạo media, xử lý job và kiểm soát quyền ảnh quan trọng; không cần mô hình riêng hay hệ thống cộng tác toàn doanh nghiệp.",
+        "programUrl": "https://flora.ai/partners"
+      }
+    }
+  ],
+  "updatedAt": "2027-01-01"
+}
