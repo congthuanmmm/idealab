@@ -318,9 +318,9 @@
         "android": {
           "downloadTier": "100K+",
           "locale": "en-US",
-          "observedAt": "2026-12-29",
-          "stars": 4.5,
-          "reviewCountDisplay": "9.83K"
+          "observedAt": "2027-01-01",
+          "stars": 4.6,
+          "reviewCountDisplay": "10.5K"
         }
       }
     },
@@ -365,5 +365,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2027-01-01"
 }

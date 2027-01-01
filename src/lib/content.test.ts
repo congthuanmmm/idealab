@@ -8,14 +8,14 @@ import { revenueComparableUsd } from "./product-metrics";
 
 describe("content", () => {
   it("includes the new products and a single existing Postiz entry", () => {
-    for (const slug of ["postiz", "poppy-ai", "arcads", "topview", "joggai", "crayo", "mindtrip", "youform", "napkin-ai", "wanderboat", "studley", "focumon", "t3-chat", "kuse", "storyshort", "laper"]) {
+    for (const slug of ["postiz", "poppy-ai", "arcads", "topview", "joggai", "crayo", "mindtrip", "youform", "napkin-ai", "wanderboat", "studley", "focumon", "t3-chat", "kuse", "storyshort", "laper", "geosports", "sheets-resume", "llm-gateway", "voicenotes", "flora-ai"]) {
       expect(listProducts().filter((p) => p.slug === slug), slug).toHaveLength(1);
     }
   });
   it("ships only the reviewed catalog sources for the migration", () => {
     const products = listProducts();
-    expect(listIdeas()).toHaveLength(28);
-    expect(products).toHaveLength(84);
+    expect(listIdeas()).toHaveLength(32);
+    expect(products).toHaveLength(89);
     for (const product of products) {
       const { revenueDetails, ...rankable } = product;
       expect(JSON.stringify(rankable), product.slug).not.toMatch(/trustmrr/i);
@@ -29,10 +29,10 @@ describe("content", () => {
       expect(product.iconPath, product.slug).toBeTruthy();
       expect(existsSync(`public${product.iconPath}`), product.slug).toBe(true);
     }
-    expect(products.filter((p) => p.trafficReference)).toHaveLength(77);
-    expect(products.filter((p) => p.trafficReference?.month)).toHaveLength(57);
-    expect(products.filter((p) => p.storeMetrics?.ios)).toHaveLength(18);
-    expect(products.filter((p) => p.storeMetrics?.android)).toHaveLength(17);
+    expect(products.filter((p) => p.trafficReference)).toHaveLength(82);
+    expect(products.filter((p) => p.trafficReference?.month)).toHaveLength(62);
+    expect(products.filter((p) => p.storeMetrics?.ios)).toHaveLength(20);
+    expect(products.filter((p) => p.storeMetrics?.android)).toHaveLength(19);
     expect(products.filter((p) => p.revenue).map((p) => p.slug).sort()).toEqual(["datafast", "shipfast"]);
     expect(products.filter((p) => p.revenue || p.revenueObservations?.length)).toHaveLength(47);
     expect(products.reduce((count, p) => count + Number(Boolean(p.revenue)) + (p.revenueObservations?.length ?? 0), 0)).toBe(55);
@@ -50,9 +50,9 @@ describe("content", () => {
   it("publishes sourced web traffic with explicit coverage and measurement periods", () => {
     const products = listProducts();
     const traffic = products.flatMap((product) => product.traffic ? [product.traffic] : []);
-    expect(traffic).toHaveLength(63);
-    expect(traffic.filter((item) => item.measuredMonth)).toHaveLength(52);
-    expect(products.filter((product) => monthlyVisits(product) !== null)).toHaveLength(52);
+    expect(traffic).toHaveLength(68);
+    expect(traffic.filter((item) => item.measuredMonth)).toHaveLength(57);
+    expect(products.filter((product) => monthlyVisits(product) !== null)).toHaveLength(57);
     for (const item of traffic) {
       expect(item.unit).toBe("visits");
       expect(item.value).toBeGreaterThan(0);
@@ -63,13 +63,13 @@ describe("content", () => {
     expect(getProduct("trackai")?.traffic).toMatchObject({ value: 10800, period: "month", measuredMonth: "2026-11" });
   });
   it("keeps new historical and fallback revenue details outside numeric rankings", () => {
-    expect(listProducts().filter((p) => p.revenueDetails?.length)).toHaveLength(36);
+    expect(listProducts().filter((p) => p.revenueDetails?.length)).toHaveLength(39);
     const open = getProduct("openalternative")!;
     expect(open.revenueDetails?.[0]).toMatchObject({ amount: 57361, kind: "revenue" });
     expect(revenueComparableUsd(open)).toBeNull();
     expect(getProduct("kuse")?.revenueDetails?.[0]).toMatchObject({ kind: "arr", amount: 9000000 });
     expect(getProduct("storyshort")?.revenueDetails?.[0]).toMatchObject({ kind: "revenue", amount: 20000 });
-    for (const slug of ["kuse", "storyshort", "laper"]) expect(revenueComparableUsd(getProduct(slug)!)).toBeNull();
+    for (const slug of ["kuse", "storyshort", "laper", "llm-gateway", "sheets-resume", "voicenotes"]) expect(revenueComparableUsd(getProduct(slug)!)).toBeNull();
     expect(getProduct("studley")?.storeMetrics).toMatchObject({
       ios: { stars: 4.7, ratingCountDisplay: "4.8K", country: "US" },
       android: { stars: 4.6, reviewCountDisplay: "114K", downloadTier: "1M+" },
@@ -78,7 +78,7 @@ describe("content", () => {
       expect(revenueComparableUsd(p)).toBe(revenueComparableUsd({ ...p, revenueDetails: undefined }));
     }
     expect(getProduct("wanderboat")?.storeMetrics?.android).toMatchObject({
-      stars: 4.1, reviewCountDisplay: "416", downloadTier: "100K+",
+      stars: 4.1, reviewCountDisplay: "419", downloadTier: "100K+",
     });
   });
   it("provides sourced feature descriptions without replacement characters for every product", () => {

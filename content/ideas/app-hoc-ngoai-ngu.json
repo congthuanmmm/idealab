@@ -82,9 +82,9 @@
         },
         "ios": {
           "stars": 4.5,
-          "ratingCountDisplay": "69",
+          "ratingCountDisplay": "70",
           "country": "US",
-          "observedAt": "2026-12-29"
+          "observedAt": "2027-01-01"
         }
       },
       "revenueObservations": [
@@ -336,5 +336,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2027-01-01"
 }

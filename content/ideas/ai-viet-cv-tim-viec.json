@@ -302,7 +302,46 @@
           "estimate": false
         }
       ]
+    },
+    {
+      "slug": "sheets-resume",
+      "name": "Sheets Resume",
+      "tagline": "Tạo CV và thư xin việc theo thông tin ứng viên.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://sheetsresume.com/",
+      "traffic": {
+        "value": 119800,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/sheetsresume.com/",
+        "fetchedAt": "2027-01-01"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/sheetsresume.com/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/sheets-resume.svg",
+      "research": {
+        "launch": "08/2024 (founder kể lại 21/03/2025)",
+        "launchUrl": "https://www.starterstory.com/stories/sheets-resume",
+        "mvp": "MVP: nhập kinh nghiệm, AI đề xuất cách diễn đạt trung thực, chọn mẫu CV và xuất PDF. Phụ thuộc chất lượng mẫu, bảo mật dữ liệu ứng viên, chi phí LLM; không cần kho việc làm độc quyền."
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 30000,
+          "currency": "USD",
+          "periodLabel": "Trên 30.000 USD/tháng theo founder, công bố 21/03/2025; số liệu lịch sử",
+          "sourceLabel": "Colin McIntosh, phỏng vấn Starter Story (tự công bố)",
+          "sourceUrl": "https://www.starterstory.com/stories/sheets-resume",
+          "checkedAt": "2027-01-01",
+          "estimate": false
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2027-01-01"
 }

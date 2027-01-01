@@ -1,0 +1,76 @@
+{
+  "slug": "cong-api-ai-da-mo-hinh",
+  "status": "published",
+  "title": "Cổng API AI đa mô hình",
+  "tagline": "Một API để điều phối và theo dõi nhiều nhà cung cấp.",
+  "emoji": "🔌",
+  "color": "blue",
+  "platform": "saas",
+  "monetization": [
+    "subscription",
+    "one_time"
+  ],
+  "devTimeWeeks": {
+    "min": 3,
+    "max": 6
+  },
+  "markets": [
+    "VN",
+    "US"
+  ],
+  "competition": "medium",
+  "sections": {
+    "idea": "MVP: bộ chuyển tiếp tương thích OpenAI cho hai nhà cung cấp, khóa API theo dự án, log số token và hạn mức chi phí. Dùng khóa của khách để hạn chế rủi ro tài chính; phải bảo mật khóa, xử lý lỗi, giới hạn tốc độ và không huấn luyện mô hình.",
+    "audience": "Lập trình viên và nhóm làm ứng dụng AI.",
+    "retention": "Tích hợp vào ứng dụng, theo dõi chi phí và chất lượng theo thời gian."
+  },
+  "keywords": {
+    "store": [],
+    "google": [
+      "Cổng API AI đa mô hình",
+      "LLM Gateway"
+    ]
+  },
+  "products": [
+    {
+      "slug": "llm-gateway",
+      "name": "LLM Gateway",
+      "tagline": "Gộp nhiều API AI qua một điểm kết nối và bảng theo dõi chi phí.",
+      "kind": "saas",
+      "source": "web",
+      "homepageUrl": "https://llmgateway.io/",
+      "traffic": {
+        "value": 130700,
+        "unit": "visits",
+        "period": "month",
+        "measuredMonth": "2026-11",
+        "source": "Similarweb (ước tính)",
+        "sourceUrl": "https://www.similarweb.com/website/llmgateway.io/",
+        "fetchedAt": "2027-01-01"
+      },
+      "trafficReference": {
+        "url": "https://www.similarweb.com/website/llmgateway.io/",
+        "month": "2026-11"
+      },
+      "iconPath": "/icons/llm-gateway.svg",
+      "research": {
+        "launch": "03/07/2025 (đợt công bố Product Hunt; vận hành từ 05/2025)",
+        "launchUrl": "https://www.producthunt.com/products/llm-gateway",
+        "mvp": "MVP: bộ chuyển tiếp tương thích OpenAI cho hai nhà cung cấp, khóa API theo dự án, log số token và hạn mức chi phí. Dùng khóa của khách để hạn chế rủi ro tài chính; phải bảo mật khóa, xử lý lỗi, giới hạn tốc độ và không huấn luyện mô hình."
+      },
+      "revenueDetails": [
+        {
+          "kind": "revenue",
+          "amount": 1220000,
+          "currency": "USD",
+          "periodLabel": "Lũy kế khoảng 16 tháng đến 18/09/2026, gross gồm cả credit trả trước và DevPass; không phải lợi nhuận",
+          "sourceLabel": "Ismail Ghallou, số liệu Stripe do founder tự công bố (không xác minh độc lập)",
+          "sourceUrl": "https://smakosh.com/blog/llm-gateway-flat-rate-economics",
+          "checkedAt": "2027-01-01",
+          "estimate": false
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2027-01-01"
+}

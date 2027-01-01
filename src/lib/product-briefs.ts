@@ -445,6 +445,31 @@ const evidence: Readonly<Record<string, Evidence>> = {
     "Theo dõi hằng tuần — Kiểm tra thương hiệu xuất hiện trong câu trả lời của ChatGPT, Claude, Perplexity và Gemini.",
     "Kiểm tra trích dẫn — Xem thương hiệu có được dẫn nguồn và nhận gợi ý cải thiện độ hiện diện.",
   ],
+  "geosports": [
+    "https://apps.apple.com/us/app/geogames-daily-challenges/id6783482745",
+    "Đố vui hàng ngày — Đọc câu hỏi, thả ghim trên bản đồ và nhận điểm theo độ gần đáp án.",
+    "Chia sẻ kết quả — So sánh điểm với bạn bè. App GeoGames bao gồm GeoSports, GeoHistory và GeoFooty; chỉ số cửa hàng là của toàn app.",
+  ],
+  "sheets-resume": [
+    "https://sheetsresume.com/",
+    "Tạo CV — Dùng bộ mẫu và AI để soạn hồ sơ dựa trên kinh nghiệm ứng viên.",
+    "Thư xin việc và phỏng vấn — Dùng công cụ tạo cover letter và luyện phỏng vấn theo CV.",
+  ],
+  "llm-gateway": [
+    "https://llmgateway.io/",
+    "API thống nhất — Chuyển yêu cầu qua nhiều nhà cung cấp mô hình từ cùng giao diện tương thích.",
+    "Theo dõi chi phí — Xem số token và chi phí từng yêu cầu, quản lý khóa theo dự án.",
+  ],
+  "voicenotes": [
+    "https://voicenotes.com/",
+    "Ghi và chuyển âm thanh thành chữ — Lưu ghi âm, nội dung chuyển chữ và các ý chính cùng nhau.",
+    "Hỏi AI — Tìm lại chi tiết trong ghi chú hoặc chuyển chúng thành bản tóm tắt.",
+  ],
+  "flora-ai": [
+    "https://flora.ai/",
+    "Canvas theo nút — Nối các bước tạo tư liệu và tạo biến thể trên cùng một không gian.",
+    "Workflow sáng tạo — Dùng nhiều mô hình tạo ảnh và video, tổ chức lại các bước tạo nội dung.",
+  ],
 };
 
 export type ProductBrief = {
@@ -455,7 +480,7 @@ export type ProductBrief = {
 export function getProductBrief(slug: string): ProductBrief | null {
   if (!Object.hasOwn(evidence, slug)) return null;
   const [sourceUrl, ...features] = evidence[slug];
-  const checked = ["studley", "focumon", "t3-chat", "kuse", "storyshort", "laper"].includes(slug) ? "2026-12-29" : ["autoshorts", "superx", "raphael-ai", "cap", "unicorn-studio"].includes(slug) ? "2026-12-26" : ["openalternative", "bentopdf", "trupeer", "react-bits", "outrank"] .includes(slug) ? "2026-12-23" : ["youform", "napkin-ai", "wanderboat"].includes(slug) ? "2026-12-20" : checkedAt;
+  const checked = ["geosports", "sheets-resume", "llm-gateway", "voicenotes", "flora-ai"].includes(slug) ? "2027-01-01" : ["studley", "focumon", "t3-chat", "kuse", "storyshort", "laper"].includes(slug) ? "2026-12-29" : ["autoshorts", "superx", "raphael-ai", "cap", "unicorn-studio"].includes(slug) ? "2026-12-26" : ["openalternative", "bentopdf", "trupeer", "react-bits", "outrank"] .includes(slug) ? "2026-12-23" : ["youform", "napkin-ai", "wanderboat"].includes(slug) ? "2026-12-20" : checkedAt;
   return { checkedAt: checked, features: features.map((feature) => (
     typeof feature === "string"
       ? { text: feature, sourceUrl }
